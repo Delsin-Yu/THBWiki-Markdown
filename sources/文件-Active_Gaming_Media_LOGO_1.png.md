@@ -1,6 +1,6 @@
 # 文件:Active_Gaming_Media_LOGO_1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\86\ns6%3AActive_Gaming_Media_LOGO_1%2Epng.html -->
+<!-- source html: file/8/86/ns6%3AActive_Gaming_Media_LOGO_1%2Epng.html -->
 
 企业LOGO
 

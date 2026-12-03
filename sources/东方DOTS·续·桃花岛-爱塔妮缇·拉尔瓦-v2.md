@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/爱塔妮缇·拉尔瓦/v2
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\63\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%88%B1%E5%A1%94%E5%A6%AE%E7%BC%87%C2%B7%E6%8B%89%E5%B0%94%E7%93%A6%2Fv2.html -->
+<!-- source html: main/6/63/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%88%B1%E5%A1%94%E5%A6%AE%E7%BC%87%C2%B7%E6%8B%89%E5%B0%94%E7%93%A6%2Fv2.html -->
 
 东方DOTS玩家社群
 
@@ -8,7 +8,7 @@
 拉尔瓦拥有2套技能组，不同的技能组其天赋树也不同。在游戏开始后没有加技能点的情况下可以输入“-larva2”来切换到特殊技能组。一旦切换或者分配技能点，本局游戏就不能再更换技能组。
   
  *该设计者仍在频繁修改此英雄，故不展示* 
- ** 
+
   
 
 

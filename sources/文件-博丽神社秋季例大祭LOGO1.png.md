@@ -1,6 +1,6 @@
 # 文件:博丽神社秋季例大祭LOGO1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3A%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E7%A7%8B%E5%AD%A3%E4%BE%8B%E5%A4%A7%E7%A5%ADLOGO1%2Epng.html -->
+<!-- source html: file/3/32/ns6%3A%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E7%A7%8B%E5%AD%A3%E4%BE%8B%E5%A4%A7%E7%A5%ADLOGO1%2Epng.html -->
 
 博丽神社例大祭 | 博丽神社秋季例大祭 | 活动LOGO
 

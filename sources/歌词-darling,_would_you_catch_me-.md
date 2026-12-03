@@ -1,6 +1,6 @@
 # 歌词:darling,_would_you_catch_me?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\f\f2\ns512%3Adarling%2C_would_you_catch_me%3F.html -->
+<!-- source html: main/f/f2/ns512%3Adarling%2C_would_you_catch_me%3F.html -->
 
 ShibayanRecords | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词
 

@@ -1,6 +1,6 @@
 # 文件:THD2魂魄妖梦_04_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d1\ns6%3ATHD2%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6_04_new%2Epng.html -->
+<!-- source html: file/d/d1/ns6%3ATHD2%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6_04_new%2Epng.html -->
 
 东方DOTS玩家社群
 

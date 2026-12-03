@@ -1,6 +1,6 @@
 # 文件:GRIFFON东方迷你篇秋穰子-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bf\ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E7%A7%8B%E7%A9%B0%E5%AD%90-1%2Ejpg.html -->
+<!-- source html: file/b/bf/ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E7%A7%8B%E7%A9%B0%E5%AD%90-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 秋穰子
 

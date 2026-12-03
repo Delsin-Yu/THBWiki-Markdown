@@ -1,6 +1,6 @@
 # 文件:T's_System_琪露诺-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a1\ns6%3AT%27s_System_%E7%90%AA%E9%9C%B2%E8%AF%BA-2%2Ejpg.html -->
+<!-- source html: file/a/a1/ns6%3AT%27s_System_%E7%90%AA%E9%9C%B2%E8%AF%BA-2%2Ejpg.html -->
 
 T's_System | 模型预览图片 | 琪露诺
 

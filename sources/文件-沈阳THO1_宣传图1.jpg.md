@@ -1,6 +1,6 @@
 # 文件:沈阳THO1_宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1d\ns6%3A%E6%B2%88%E9%98%B3THO1_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/1/1d/ns6%3A%E6%B2%88%E9%98%B3THO1_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 東方冴樂凜
 

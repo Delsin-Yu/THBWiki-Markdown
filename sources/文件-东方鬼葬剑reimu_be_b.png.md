@@ -1,6 +1,6 @@
 # 文件:东方鬼葬剑reimu_be_b.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b8\ns6%3A%E4%B8%9C%E6%96%B9%E9%AC%BC%E8%91%AC%E5%89%91reimu_be_b%2Epng.html -->
+<!-- source html: file/b/b8/ns6%3A%E4%B8%9C%E6%96%B9%E9%AC%BC%E8%91%AC%E5%89%91reimu_be_b%2Epng.html -->
 
 東方邪星章製作チーム
 

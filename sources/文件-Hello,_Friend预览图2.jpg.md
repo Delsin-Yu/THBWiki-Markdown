@@ -1,6 +1,6 @@
 # 文件:Hello,_Friend预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\74\ns6%3AHello%2C_Friend%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/7/74/ns6%3AHello%2C_Friend%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 じゃんだらりん。 | 同人志预览图片
 

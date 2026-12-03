@@ -1,6 +1,6 @@
 # 文件:GRIFFON东方迷你篇十六夜咲夜-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bd\ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
+<!-- source html: file/b/bd/ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
 
 东方迷你篇 | 十六夜咲夜 | 模型预览图片
 

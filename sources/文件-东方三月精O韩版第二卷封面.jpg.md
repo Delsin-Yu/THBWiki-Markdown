@@ -1,6 +1,6 @@
 # 文件:东方三月精O韩版第二卷封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c0\ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEO%E9%9F%A9%E7%89%88%E7%AC%AC%E4%BA%8C%E5%8D%B7%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/c/c0/ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEO%E9%9F%A9%E7%89%88%E7%AC%AC%E4%BA%8C%E5%8D%B7%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 东方三月精_～_Oriental_Sacred_Place. | 韩版官方书籍
 

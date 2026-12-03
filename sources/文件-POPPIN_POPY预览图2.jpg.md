@@ -1,6 +1,6 @@
 # 文件:POPPIN_POPY预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0a\ns6%3APOPPIN_POPY%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/0/0a/ns6%3APOPPIN_POPY%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 ひよこ缶 | 同人志预览图片
 

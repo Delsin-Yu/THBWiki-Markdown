@@ -1,6 +1,6 @@
 # 文件:パチュこあChange预览图3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c4\ns6%3A%E3%83%91%E3%83%81%E3%83%A5%E3%81%93%E3%81%82Change%E9%A2%84%E8%A7%88%E5%9B%BE3%2Epng.html -->
+<!-- source html: file/c/c4/ns6%3A%E3%83%91%E3%83%81%E3%83%A5%E3%81%93%E3%81%82Change%E9%A2%84%E8%A7%88%E5%9B%BE3%2Epng.html -->
 
 同人志预览图片 | 踏月
 

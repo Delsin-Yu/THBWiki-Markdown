@@ -1,6 +1,6 @@
 # 文件:妖妖梦妖梦SC效果.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e5\ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6%E5%A6%96%E6%A2%A6SC%E6%95%88%E6%9E%9C%2Ejpg.html -->
+<!-- source html: file/e/e5/ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6%E5%A6%96%E6%A2%A6SC%E6%95%88%E6%9E%9C%2Ejpg.html -->
 
 东方妖妖梦
 

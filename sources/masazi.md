@@ -1,6 +1,6 @@
 # Gemin’n_M
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\5\5e\ns0%3AGemin%E2%80%99n_M.html -->
+<!-- source html: main/5/5e/ns0%3AGemin%E2%80%99n_M.html -->
 
 现实人物
 
@@ -9,7 +9,7 @@
 
 ## 基本信息
 
-<table><tbody><tr><th colspan="3">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> Gemin’n M </td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;">无所属社团</div></td></tr><tr><td class="label"><b>职位</b></td><td>演唱，作词</td></tr><tr><td class="label"><b>参与社团</b></td><td><a href="./俺++(Includeore).md" title="俺++(Includeore)">俺++(Includeore)</a> （演唱）<br><a href="./音召缶.md" title="音召缶">音召缶</a> （演唱，作词）</td></tr></tbody></table>
+<table><tbody><tr><th colspan="2">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> Gemin’n M </td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;">无所属社团</div></td></tr><tr><td class="label"><b>职位</b></td><td>演唱，作词</td></tr><tr><td class="label"><b>参与社团</b></td><td><a href="./俺++(Includeore).md" title="俺++(Includeore)">俺++(Includeore)</a> （演唱）<br><a href="./音召缶.md" title="音召缶">音召缶</a> （演唱，作词）</td></tr></tbody></table>
 
 Gemin’n M（人物） - 现实人物
 

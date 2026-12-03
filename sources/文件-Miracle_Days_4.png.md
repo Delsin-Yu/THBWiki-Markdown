@@ -1,11 +1,12 @@
 # 文件:Miracle_Days_4.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\52\ns6%3AMiracle_Days_4%2Epng.html -->
+<!-- source html: file/5/52/ns6%3AMiracle_Days_4%2Epng.html -->
 
 Miracle_Days
 
 ```
 Illustration by すりごま（モツクラブ[[1]](http://motuclub.blog.fc2.com/)） 源地址：[[2]](http://gensami.web.fc2.com/sozai/top_sanae.png)
+
 ```
 
 

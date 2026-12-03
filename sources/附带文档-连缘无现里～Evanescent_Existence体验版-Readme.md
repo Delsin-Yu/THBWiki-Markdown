@@ -1,6 +1,6 @@
 # 附带文档:连缘无现里～Evanescent_Existence&连缘蛇丛剑～Earthen_Miraculous_Sword体验版/Readme
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\e\e9\ns506%3A%E8%BF%9E%E7%BC%98%E6%97%A0%E7%8E%B0%E9%87%8C%EF%BD%9EEvanescent_Existence%26%E8%BF%9E%E7%BC%98%E8%9B%87%E4%B8%9B%E5%89%91%EF%BD%9EEarthen_Miraculous_Sword%E4%BD%93%E9%AA%8C%E7%89%88%2FReadme.html -->
+<!-- source html: main/e/e9/ns506%3A%E8%BF%9E%E7%BC%98%E6%97%A0%E7%8E%B0%E9%87%8C%EF%BD%9EEvanescent_Existence%26%E8%BF%9E%E7%BC%98%E8%9B%87%E4%B8%9B%E5%89%91%EF%BD%9EEarthen_Miraculous_Sword%E4%BD%93%E9%AA%8C%E7%89%88%2FReadme.html -->
 
 使用了翻译表的页面
 

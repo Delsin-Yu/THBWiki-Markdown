@@ -1,6 +1,6 @@
 # 文件:THD2上白泽慧音2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7b\ns6%3ATHD2%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B32%2Epng.html -->
+<!-- source html: file/7/7b/ns6%3ATHD2%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B32%2Epng.html -->
 
 东方DOTS玩家社群
 

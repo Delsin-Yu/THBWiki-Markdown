@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/比那名居天子
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\72\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90.html -->
+<!-- source html: main/7/72/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90.html -->
 
 AvalonStudioOfficial
 
@@ -709,24 +709,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2动物信使.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2雾雨魔力瓶.png.md) [](./文件-THD2衰人卡.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2元素秘法石.png.md) [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2爱人卡.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2冰精跳跃装置.png.md) [](./文件-THD2奇迹之星.png.md) [](./文件-THD2侦查守卫.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2香霖的礼服.png.md) [](./文件-THD2替身人偶.png.md) [](./文件-THD2油库里之杖.png.md) [](./文件-THD2花之领主阳伞.png.md) [](./文件-THD2思兼生命智慧.png.md) [](./文件-THD2鬼神镣铐.png.md) [](./文件-THD2花毒的连衣裙.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2速融的核聚变棒.png.md)
+
 ```
 
 

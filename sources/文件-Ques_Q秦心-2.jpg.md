@@ -1,6 +1,6 @@
 # 文件:Ques_Q秦心-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1a\ns6%3AQues_Q%E7%A7%A6%E5%BF%83-2%2Ejpg.html -->
+<!-- source html: file/1/1a/ns6%3AQues_Q%E7%A7%A6%E5%BF%83-2%2Ejpg.html -->
 
 Ques_Q | 模型预览图片 | 秦心
 

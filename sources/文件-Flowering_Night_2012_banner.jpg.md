@@ -1,6 +1,6 @@
 # 文件:Flowering_Night_2012_banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5f\ns6%3AFlowering_Night_2012_banner%2Ejpg.html -->
+<!-- source html: file/5/5f/ns6%3AFlowering_Night_2012_banner%2Ejpg.html -->
 
 Flowering_Night（活动） | 活动Banner
 

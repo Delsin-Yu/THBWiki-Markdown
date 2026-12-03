@@ -1,6 +1,6 @@
 # White_Canvas事件/声明
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\db\ns0%3AWhite_Canvas%E4%BA%8B%E4%BB%B6%2F%E5%A3%B0%E6%98%8E.html -->
+<!-- source html: main/d/db/ns0%3AWhite_Canvas%E4%BA%8B%E4%BB%B6%2F%E5%A3%B0%E6%98%8E.html -->
 
 东方相关事件 | 使用了翻译表的页面
 

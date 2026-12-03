@@ -1,6 +1,6 @@
 # 文件:八云馆Yakumobar／汤系列钥匙扣预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\17\ns6%3A%E5%85%AB%E4%BA%91%E9%A6%86Yakumobar%EF%BC%8F%E6%B1%A4%E7%B3%BB%E5%88%97%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/1/17/ns6%3A%E5%85%AB%E4%BA%91%E9%A6%86Yakumobar%EF%BC%8F%E6%B1%A4%E7%B3%BB%E5%88%97%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 八云馆Yakumobar | 周边预览图片
 

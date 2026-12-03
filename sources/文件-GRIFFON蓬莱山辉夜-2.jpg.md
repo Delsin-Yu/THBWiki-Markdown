@@ -1,6 +1,6 @@
 # 文件:GRIFFON蓬莱山辉夜-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\85\ns6%3AGRIFFON%E8%93%AC%E8%8E%B1%E5%B1%B1%E8%BE%89%E5%A4%9C-2%2Ejpg.html -->
+<!-- source html: file/8/85/ns6%3AGRIFFON%E8%93%AC%E8%8E%B1%E5%B1%B1%E8%BE%89%E5%A4%9C-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 蓬莱山辉夜
 

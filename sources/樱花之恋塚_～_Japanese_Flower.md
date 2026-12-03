@@ -1,6 +1,6 @@
 # 樱花之恋塚_～_Flower_of_Japan
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b2\ns0%3A%E6%A8%B1%E8%8A%B1%E4%B9%8B%E6%81%8B%E5%A1%9A_%EF%BD%9E_Flower_of_Japan.html -->
+<!-- source html: main/b/b2/ns0%3A%E6%A8%B1%E8%8A%B1%E4%B9%8B%E6%81%8B%E5%A1%9A_%EF%BD%9E_Flower_of_Japan.html -->
 
 由 ZUN 创作的官方曲目，原名 桜花之恋塚　～ Flower of Japan
 

@@ -1,6 +1,6 @@
 # 文件:东方春谣祭LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\81\ns6%3A%E4%B8%9C%E6%96%B9%E6%98%A5%E8%B0%A3%E7%A5%ADLOGO%2Ejpg.html -->
+<!-- source html: file/8/81/ns6%3A%E4%B8%9C%E6%96%B9%E6%98%A5%E8%B0%A3%E7%A5%ADLOGO%2Ejpg.html -->
 
 東方冴樂凜
 

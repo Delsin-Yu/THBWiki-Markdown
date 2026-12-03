@@ -1,6 +1,6 @@
 # 文件:THD-Kogasa.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c5\ns6%3ATHD-Kogasa%2Ejpg.html -->
+<!-- source html: file/c/c5/ns6%3ATHD-Kogasa%2Ejpg.html -->
 
 东方DOTS制作组
 

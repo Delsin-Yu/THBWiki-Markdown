@@ -1,6 +1,6 @@
 # 文件:東方SKYSTAGE_3D画面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4c\ns6%3A%E6%9D%B1%E6%96%B9SKYSTAGE_3D%E7%94%BB%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/4/4c/ns6%3A%E6%9D%B1%E6%96%B9SKYSTAGE_3D%E7%94%BB%E9%9D%A2%2Ejpg.html -->
 
 大往生
 

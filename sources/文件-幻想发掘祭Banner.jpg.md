@@ -1,6 +1,6 @@
 # 文件:幻想发掘祭Banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c4\ns6%3A%E5%B9%BB%E6%83%B3%E5%8F%91%E6%8E%98%E7%A5%ADBanner%2Ejpg.html -->
+<!-- source html: file/c/c4/ns6%3A%E5%B9%BB%E6%83%B3%E5%8F%91%E6%8E%98%E7%A5%ADBanner%2Ejpg.html -->
 
 幻想发掘祭 | 活动Banner
 

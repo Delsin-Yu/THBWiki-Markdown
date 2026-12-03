@@ -1,6 +1,6 @@
 # 文件:THD2莉格露·奈特巴格.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\76\ns6%3ATHD2%E8%8E%89%E6%A0%BC%E9%9C%B2%C2%B7%E5%A5%88%E7%89%B9%E5%B7%B4%E6%A0%BC%2Epng.html -->
+<!-- source html: file/7/76/ns6%3ATHD2%E8%8E%89%E6%A0%BC%E9%9C%B2%C2%B7%E5%A5%88%E7%89%B9%E5%B7%B4%E6%A0%BC%2Epng.html -->
 
 THD2
 

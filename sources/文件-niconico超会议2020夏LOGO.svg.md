@@ -1,6 +1,6 @@
 # 文件:niconico超会议2020夏LOGO.svg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\23\ns6%3Aniconico%E8%B6%85%E4%BC%9A%E8%AE%AE2020%E5%A4%8FLOGO%2Esvg.html -->
+<!-- source html: file/2/23/ns6%3Aniconico%E8%B6%85%E4%BC%9A%E8%AE%AE2020%E5%A4%8FLOGO%2Esvg.html -->
 
 niconico超会议 | 活动LOGO
 

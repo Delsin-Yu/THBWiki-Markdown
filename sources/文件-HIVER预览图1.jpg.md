@@ -1,6 +1,6 @@
 # 文件:HIVER预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\63\ns6%3AHIVER%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/6/63/ns6%3AHIVER%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 あとりえ四季 | 同人志预览图片
 

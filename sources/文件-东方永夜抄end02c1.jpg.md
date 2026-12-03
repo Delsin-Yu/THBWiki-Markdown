@@ -1,6 +1,6 @@
 # 文件:东方永夜抄end02c1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\be\ns6%3A%E4%B8%9C%E6%96%B9%E6%B0%B8%E5%A4%9C%E6%8A%84end02c1%2Ejpg.html -->
+<!-- source html: file/b/be/ns6%3A%E4%B8%9C%E6%96%B9%E6%B0%B8%E5%A4%9C%E6%8A%84end02c1%2Ejpg.html -->
 
 东方永夜抄结局图
 

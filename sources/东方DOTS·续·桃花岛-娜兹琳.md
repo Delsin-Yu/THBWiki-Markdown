@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/娜兹琳
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\44\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%A8%9C%E5%85%B9%E7%90%B3.html -->
+<!-- source html: main/4/44/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%A8%9C%E5%85%B9%E7%90%B3.html -->
 
 东方DOTS玩家社群
 
@@ -862,12 +862,14 @@
 ### 核心装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2龙星.png.md) [](./文件-THD2花之领主阳伞.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2冰精完美钻石.png.md) [](./文件-THD2月兔粉碎巨刃.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2七曜魔女斗篷.png.md) [](./文件-THD2光龙雷云钻.png.md) [](./文件-THD2风神羽翼.png.md) [](./文件-THD2死神之大镰刀.png.md) [](./文件-THD2油库里之杖.png.md)
+
 ```
 
 

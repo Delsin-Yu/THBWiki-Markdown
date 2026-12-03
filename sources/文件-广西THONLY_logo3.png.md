@@ -1,6 +1,6 @@
 # 文件:广西THONLY_logo3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3A%E5%B9%BF%E8%A5%BFTHONLY_logo3%2Epng.html -->
+<!-- source html: file/3/32/ns6%3A%E5%B9%BF%E8%A5%BFTHONLY_logo3%2Epng.html -->
 
 幻想桂风颂 | 活动LOGO
 

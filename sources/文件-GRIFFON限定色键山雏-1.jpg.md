@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色键山雏-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\35\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E9%94%AE%E5%B1%B1%E9%9B%8F-1%2Ejpg.html -->
+<!-- source html: file/3/35/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E9%94%AE%E5%B1%B1%E9%9B%8F-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 键山雏
 

@@ -1,6 +1,6 @@
 # 文件:sellcookie.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\70\ns6%3Asellcookie%2Epng.html -->
+<!-- source html: file/7/70/ns6%3Asellcookie%2Epng.html -->
 
 曲奇
 

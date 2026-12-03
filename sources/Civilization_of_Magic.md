@@ -1,6 +1,6 @@
 # 同归于尽
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\3d\ns0%3A%E5%90%8C%E5%BD%92%E4%BA%8E%E5%B0%BD.html -->
+<!-- source html: main/3/3d/ns0%3A%E5%90%8C%E5%BD%92%E4%BA%8E%E5%B0%BD.html -->
 
 由 ZUN 创作的官方曲目，原名 死なばもろとも
 
@@ -162,7 +162,7 @@ Theme of 地狱巡回                                               ZUN
 
 ### 分析考据
   
- **死なばもろとも ** 
+ **死なばもろとも** 
   
 同归于尽
   

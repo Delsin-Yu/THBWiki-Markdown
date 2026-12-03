@@ -1,6 +1,6 @@
 # 文件:IAEA标志.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f7\ns6%3AIAEA%E6%A0%87%E5%BF%97%2Ejpg.html -->
+<!-- source html: file/f/f7/ns6%3AIAEA%E6%A0%87%E5%BF%97%2Ejpg.html -->
 
 灵乌路空
 

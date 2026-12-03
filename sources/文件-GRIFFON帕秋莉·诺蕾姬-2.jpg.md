@@ -1,6 +1,6 @@
 # 文件:GRIFFON帕秋莉·诺蕾姬-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fb\ns6%3AGRIFFON%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-2%2Ejpg.html -->
+<!-- source html: file/f/fb/ns6%3AGRIFFON%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-2%2Ejpg.html -->
 
 GRIFFON | 帕秋莉·诺蕾姬 | 模型预览图片
 

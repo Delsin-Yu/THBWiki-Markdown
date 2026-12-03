@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/星熊勇仪
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\7c\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%98%9F%E7%86%8A%E5%8B%87%E4%BB%AA.html -->
+<!-- source html: main/7/7c/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%98%9F%E7%86%8A%E5%8B%87%E4%BB%AA.html -->
 
 东方DOTS玩家社群
 
@@ -728,6 +728,7 @@
 ### 出门装备
 ```
 [](./文件-THD2天狗护符.png.md) [](./文件-THD2四叶草.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2坏人卡.png.md)
+
 ```
 
   
@@ -748,6 +749,7 @@
 ### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2星星挂坠.png.md) [](./文件-THD2高阶魔法书.png.md)
+
 ```
 
   
@@ -762,6 +764,7 @@
 ### 核心装备
 ```
 [](./文件-THD2替身人偶.png.md)    [](./文件-THD2完美跳跃装置.png.md) [](./文件-THD2河童推进装置.png.md) [](./文件-THD2轻飘飘的布.png.md)
+
 ```
 
   
@@ -782,6 +785,7 @@
 ### 可选装备
 ```
 [](./文件-THD2龙星.png.md) [](./文件-THD2万宝槌.png.md)[](./文件-THD2碎骨笛.png.md) [](./文件-THD2风神羽翼.png.md) [](./文件-THD2绯想剑.png.md)[](./文件-THD2亡灵送行提灯.png.md)
+
 ```
 
   

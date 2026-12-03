@@ -1,6 +1,6 @@
 # 文件:Special_Topping预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e4\ns6%3ASpecial_Topping%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/e/e4/ns6%3ASpecial_Topping%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 ちどりあし | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:空想AntiquePhonographer预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4c\ns6%3A%E7%A9%BA%E6%83%B3AntiquePhonographer%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/4/4c/ns6%3A%E7%A9%BA%E6%83%B3AntiquePhonographer%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 airdrop | 同人志预览图片
 

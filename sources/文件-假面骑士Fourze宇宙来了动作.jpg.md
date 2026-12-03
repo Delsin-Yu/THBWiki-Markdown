@@ -1,6 +1,6 @@
 # 文件:假面骑士Fourze宇宙来了动作.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d7\ns6%3A%E5%81%87%E9%9D%A2%E9%AA%91%E5%A3%ABFourze%E5%AE%87%E5%AE%99%E6%9D%A5%E4%BA%86%E5%8A%A8%E4%BD%9C%2Ejpg.html -->
+<!-- source html: file/d/d7/ns6%3A%E5%81%87%E9%9D%A2%E9%AA%91%E5%A3%ABFourze%E5%AE%87%E5%AE%99%E6%9D%A5%E4%BA%86%E5%8A%A8%E4%BD%9C%2Ejpg.html -->
 
 哆来咪·苏伊特
 

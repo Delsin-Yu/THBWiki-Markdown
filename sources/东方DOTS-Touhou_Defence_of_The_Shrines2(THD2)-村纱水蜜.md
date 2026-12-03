@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/村纱水蜜
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\d3\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C.html -->
+<!-- source html: main/d/d3/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C.html -->
 
 AvalonStudioOfficial
 
@@ -717,24 +717,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
  [](./文件-THD2木盾.png.md) [](./文件-THD2四叶草.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2雾雨魔力瓶.png.md) [](./文件-THD2衰人卡.png.md) [](./文件-THD2好人卡.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2初阶魔法书.png.md) [](./文件-THD2侦查守卫.png.md)
+
 ```
 
 
 ### 核心装备
 ```
  [](./文件-THD2魔力扫把.png.md) [](./文件-THD2红魔火箭1级.png.md) [](./文件-THD2油库里之杖.png.md) [](./文件-THD2月面之弓弦.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2不明的秒计时.png.md) [](./文件-THD2月兔粉碎巨刃.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2死神之大镰刀.png.md) [](./文件-THD2楼观剑.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2光龙雷云钻.png.md)
+
 ```
 
 

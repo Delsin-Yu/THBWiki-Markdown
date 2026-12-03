@@ -1,6 +1,6 @@
 # 文件:莫名其Myon的一日LOGO.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\aa\ns6%3A%E8%8E%AB%E5%90%8D%E5%85%B6Myon%E7%9A%84%E4%B8%80%E6%97%A5LOGO%2Egif.html -->
+<!-- source html: file/a/aa/ns6%3A%E8%8E%AB%E5%90%8D%E5%85%B6Myon%E7%9A%84%E4%B8%80%E6%97%A5LOGO%2Egif.html -->
 
 活动LOGO | 莫名其Myon的一日
 

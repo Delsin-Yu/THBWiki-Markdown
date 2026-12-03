@@ -1,6 +1,6 @@
 # 文件:Ao-kazura.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\41\ns6%3AAo-kazura%2Ejpg.html -->
+<!-- source html: file/4/41/ns6%3AAo-kazura%2Ejpg.html -->
 
 红美铃
 

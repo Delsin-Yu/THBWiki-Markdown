@@ -1,6 +1,6 @@
 # 文件:4gamer_22.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7a\ns6%3A4gamer_22%2Ejpeg.html -->
+<!-- source html: file/7/7a/ns6%3A4gamer_22%2Ejpeg.html -->
 
 东方永夜抄
 

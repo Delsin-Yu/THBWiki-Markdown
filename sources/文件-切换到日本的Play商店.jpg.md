@@ -1,6 +1,6 @@
 # 文件:切换到日本的Play商店.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5d\ns6%3A%E5%88%87%E6%8D%A2%E5%88%B0%E6%97%A5%E6%9C%AC%E7%9A%84Play%E5%95%86%E5%BA%97%2Ejpg.html -->
+<!-- source html: file/5/5d/ns6%3A%E5%88%87%E6%8D%A2%E5%88%B0%E6%97%A5%E6%9C%AC%E7%9A%84Play%E5%95%86%E5%BA%97%2Ejpg.html -->
 
 授权商业二次创作手机游戏
 

@@ -1,11 +1,12 @@
 # 绯想天符录_WEATHER_LIGHT
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\c\c4\ns0%3A%E7%BB%AF%E6%83%B3%E5%A4%A9%E7%AC%A6%E5%BD%95_WEATHER_LIGHT.html -->
+<!-- source html: main/c/c4/ns0%3A%E7%BB%AF%E6%83%B3%E5%A4%A9%E7%AC%A6%E5%BD%95_WEATHER_LIGHT.html -->
 
 东方绯想天 | 官方周边 | 绯想天符录 | 黄昏边境
 
 本页是关于东方Project  
  **相关实体周边 (未找到链接)** 的词条
+
 ## 概述
   
 <big> **绯想天符录 WEATHER LIGHT** </big>
@@ -29,6 +30,7 @@
   
 由黄昏边境制作的卡牌套装，收录了15张[东方绯想天](./东方绯想天.md)的符卡实体卡牌，卡面由[alphes](./Alphes.md)绘制。
   
+
 
 
 ## 内容

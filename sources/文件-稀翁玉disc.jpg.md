@@ -1,6 +1,6 @@
 # 文件:稀翁玉disc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1f\ns6%3A%E7%A8%80%E7%BF%81%E7%8E%89disc%2Ejpg.html -->
+<!-- source html: file/1/1f/ns6%3A%E7%A8%80%E7%BF%81%E7%8E%89disc%2Ejpg.html -->
 
 稀翁玉
 

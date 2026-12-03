@@ -1,6 +1,6 @@
 # 文件:秋霜玉disc1b.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2e\ns6%3A%E7%A7%8B%E9%9C%9C%E7%8E%89disc1b%2Epng.html -->
+<!-- source html: file/2/2e/ns6%3A%E7%A7%8B%E9%9C%9C%E7%8E%89disc1b%2Epng.html -->
 
 秋霜玉
 

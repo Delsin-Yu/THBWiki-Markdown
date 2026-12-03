@@ -1,6 +1,6 @@
 # 文件:东深见闻录／发光id卡／第一批预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b3\ns6%3A%E4%B8%9C%E6%B7%B1%E8%A7%81%E9%97%BB%E5%BD%95%EF%BC%8F%E5%8F%91%E5%85%89id%E5%8D%A1%EF%BC%8F%E7%AC%AC%E4%B8%80%E6%89%B9%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/b/b3/ns6%3A%E4%B8%9C%E6%B7%B1%E8%A7%81%E9%97%BB%E5%BD%95%EF%BC%8F%E5%8F%91%E5%85%89id%E5%8D%A1%EF%BC%8F%E7%AC%AC%E4%B8%80%E6%89%B9%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 东深见闻录 | 周边预览图片
 

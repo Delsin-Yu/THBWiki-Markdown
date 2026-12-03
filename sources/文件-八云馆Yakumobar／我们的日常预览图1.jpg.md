@@ -1,6 +1,6 @@
 # 文件:八云馆Yakumobar／我们的日常预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e0\ns6%3A%E5%85%AB%E4%BA%91%E9%A6%86Yakumobar%EF%BC%8F%E6%88%91%E4%BB%AC%E7%9A%84%E6%97%A5%E5%B8%B8%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/e0/ns6%3A%E5%85%AB%E4%BA%91%E9%A6%86Yakumobar%EF%BC%8F%E6%88%91%E4%BB%AC%E7%9A%84%E6%97%A5%E5%B8%B8%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 八云馆Yakumobar | 周边预览图片
 

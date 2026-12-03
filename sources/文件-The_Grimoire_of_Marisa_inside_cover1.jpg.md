@@ -1,6 +1,6 @@
 # 文件:The_Grimoire_of_Marisa_inside_cover1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\48\ns6%3AThe_Grimoire_of_Marisa_inside_cover1%2Ejpg.html -->
+<!-- source html: file/4/48/ns6%3AThe_Grimoire_of_Marisa_inside_cover1%2Ejpg.html -->
 
 魔理沙的魔法书
 

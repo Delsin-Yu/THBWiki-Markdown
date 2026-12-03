@@ -1,6 +1,6 @@
 # 歌词:Kill_myself?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\d1\ns512%3AKill_myself%3F.html -->
+<!-- source html: main/d/d1/ns512%3AKill_myself%3F.html -->
 
 CielArc | Spoo_and_Nick | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 英文歌词
 

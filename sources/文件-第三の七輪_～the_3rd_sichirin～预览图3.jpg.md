@@ -1,6 +1,6 @@
 # 文件:第三の七輪_～the_3rd_sichirin～预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dc\ns6%3A%E7%AC%AC%E4%B8%89%E3%81%AE%E4%B8%83%E8%BC%AA_%EF%BD%9Ethe_3rd_sichirin%EF%BD%9E%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/d/dc/ns6%3A%E7%AC%AC%E4%B8%89%E3%81%AE%E4%B8%83%E8%BC%AA_%EF%BD%9Ethe_3rd_sichirin%EF%BD%9E%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 七輪大社 | 同人志预览图片
 

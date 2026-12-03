@@ -1,6 +1,6 @@
 # 文件:无现里凤联薮雨GoodEnding3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e6\ns6%3A%E6%97%A0%E7%8E%B0%E9%87%8C%E5%87%A4%E8%81%94%E8%96%AE%E9%9B%A8GoodEnding3%2Epng.html -->
+<!-- source html: file/e/e6/ns6%3A%E6%97%A0%E7%8E%B0%E9%87%8C%E5%87%A4%E8%81%94%E8%96%AE%E9%9B%A8GoodEnding3%2Epng.html -->
 
 トリック・ノスタルジー | 连缘无现里
 

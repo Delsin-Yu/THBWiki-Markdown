@@ -1,6 +1,6 @@
 # 文件:Vampire_Party预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\45\ns6%3AVampire_Party%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/4/45/ns6%3AVampire_Party%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 がらくたロケット | 同人志预览图片
 

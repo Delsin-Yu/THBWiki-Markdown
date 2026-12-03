@@ -1,6 +1,6 @@
 # 文件:すい～と・らぴーぬbanner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\90\ns6%3A%E3%81%99%E3%81%84%EF%BD%9E%E3%81%A8%E3%83%BB%E3%82%89%E3%81%B4%E3%83%BC%E3%81%ACbanner%2Ejpg.html -->
+<!-- source html: file/9/90/ns6%3A%E3%81%99%E3%81%84%EF%BD%9E%E3%81%A8%E3%83%BB%E3%82%89%E3%81%B4%E3%83%BC%E3%81%ACbanner%2Ejpg.html -->
 
 すい～と・らぴーぬ | 社团LOGO
 

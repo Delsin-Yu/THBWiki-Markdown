@@ -1,6 +1,6 @@
 # 文件:Akisamebanner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4f\ns6%3AAkisamebanner%2Ejpg.html -->
+<!-- source html: file/4/4f/ns6%3AAkisamebanner%2Ejpg.html -->
 
 幻想侵入 | 社团LOGO
 

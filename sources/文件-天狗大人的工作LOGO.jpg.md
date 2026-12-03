@@ -1,6 +1,6 @@
 # 文件:天狗大人的工作LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8c\ns6%3A%E5%A4%A9%E7%8B%97%E5%A4%A7%E4%BA%BA%E7%9A%84%E5%B7%A5%E4%BD%9CLOGO%2Ejpg.html -->
+<!-- source html: file/8/8c/ns6%3A%E5%A4%A9%E7%8B%97%E5%A4%A7%E4%BA%BA%E7%9A%84%E5%B7%A5%E4%BD%9CLOGO%2Ejpg.html -->
 
 Project-D | 天狗大人的工作 | 活动LOGO
 

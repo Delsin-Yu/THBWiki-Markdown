@@ -1,6 +1,6 @@
 # 文件:snapshots-screenshot_2x.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7f\ns6%3Asnapshots-screenshot_2x%2Epng.html -->
+<!-- source html: file/7/7f/ns6%3Asnapshots-screenshot_2x%2Epng.html -->
 
 授权商业二次创作手机游戏
 

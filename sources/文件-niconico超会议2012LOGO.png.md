@@ -1,6 +1,6 @@
 # 文件:niconico超会议2012LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d6\ns6%3Aniconico%E8%B6%85%E4%BC%9A%E8%AE%AE2012LOGO%2Epng.html -->
+<!-- source html: file/d/d6/ns6%3Aniconico%E8%B6%85%E4%BC%9A%E8%AE%AE2012LOGO%2Epng.html -->
 
 niconico超会议 | 活动LOGO
 

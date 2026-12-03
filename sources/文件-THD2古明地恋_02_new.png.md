@@ -1,6 +1,6 @@
 # 文件:THD2古明地恋_02_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b5\ns6%3ATHD2%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B_02_new%2Epng.html -->
+<!-- source html: file/b/b5/ns6%3ATHD2%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B_02_new%2Epng.html -->
 
 东方DOTS玩家社群
 

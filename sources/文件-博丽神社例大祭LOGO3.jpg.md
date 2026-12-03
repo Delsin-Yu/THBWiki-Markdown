@@ -1,6 +1,6 @@
 # 文件:博丽神社例大祭LOGO3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5f\ns6%3A%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E4%BE%8B%E5%A4%A7%E7%A5%ADLOGO3%2Ejpg.html -->
+<!-- source html: file/5/5f/ns6%3A%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E4%BE%8B%E5%A4%A7%E7%A5%ADLOGO3%2Ejpg.html -->
 
 博丽神社例大祭
 

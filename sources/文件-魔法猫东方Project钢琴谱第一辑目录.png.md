@@ -1,6 +1,6 @@
 # 文件:魔法猫东方Project钢琴谱第一辑目录.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\13\ns6%3A%E9%AD%94%E6%B3%95%E7%8C%AB%E4%B8%9C%E6%96%B9Project%E9%92%A2%E7%90%B4%E8%B0%B1%E7%AC%AC%E4%B8%80%E8%BE%91%E7%9B%AE%E5%BD%95%2Epng.html -->
+<!-- source html: file/1/13/ns6%3A%E9%AD%94%E6%B3%95%E7%8C%AB%E4%B8%9C%E6%96%B9Project%E9%92%A2%E7%90%B4%E8%B0%B1%E7%AC%AC%E4%B8%80%E8%BE%91%E7%9B%AE%E5%BD%95%2Epng.html -->
 
 同人志预览图片 | 恆萃工坊 | 魔法貓音樂工作室
 

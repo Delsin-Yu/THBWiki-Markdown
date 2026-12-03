@@ -1,6 +1,6 @@
 # 文件:THD2露米娅_02_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4e\ns6%3ATHD2%E9%9C%B2%E7%B1%B3%E5%A8%85_02_new%2Epng.html -->
+<!-- source html: file/4/4e/ns6%3ATHD2%E9%9C%B2%E7%B1%B3%E5%A8%85_02_new%2Epng.html -->
 
 东方DOTS玩家社群
 

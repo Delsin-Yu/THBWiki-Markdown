@@ -1,6 +1,6 @@
 # 文件:THD2露米娅EX.02_.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b9\ns6%3ATHD2%E9%9C%B2%E7%B1%B3%E5%A8%85EX%2E02_%2Ejpg.html -->
+<!-- source html: file/b/b9/ns6%3ATHD2%E9%9C%B2%E7%B1%B3%E5%A8%85EX%2E02_%2Ejpg.html -->
 
 东方DOTS玩家社群
 

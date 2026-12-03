@@ -1,6 +1,6 @@
 # 文件:东方LiveParty.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0a\ns6%3A%E4%B8%9C%E6%96%B9LiveParty%2Ejpg.html -->
+<!-- source html: file/0/0a/ns6%3A%E4%B8%9C%E6%96%B9LiveParty%2Ejpg.html -->
 
 东方LiveParty
 

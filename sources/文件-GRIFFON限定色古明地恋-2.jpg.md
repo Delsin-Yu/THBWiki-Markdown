@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色古明地恋-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f9\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-2%2Ejpg.html -->
+<!-- source html: file/f/f9/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-2%2Ejpg.html -->
 
 GRIFFON | 古明地恋 | 模型预览图片
 

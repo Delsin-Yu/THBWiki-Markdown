@@ -1,6 +1,6 @@
 # 文件:公式站intro000.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\43\ns6%3A%E5%85%AC%E5%BC%8F%E7%AB%99intro000%2Egif.html -->
+<!-- source html: file/4/43/ns6%3A%E5%85%AC%E5%BC%8F%E7%AB%99intro000%2Egif.html -->
 
 幻乐团官网
 

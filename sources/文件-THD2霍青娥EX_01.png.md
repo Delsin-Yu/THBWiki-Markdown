@@ -1,6 +1,6 @@
 # 文件:THD2霍青娥EX_01.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d4\ns6%3ATHD2%E9%9C%8D%E9%9D%92%E5%A8%A5EX_01%2Epng.html -->
+<!-- source html: file/d/d4/ns6%3ATHD2%E9%9C%8D%E9%9D%92%E5%A8%A5EX_01%2Epng.html -->
 
 东方DOTS玩家社群
 

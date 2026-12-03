@@ -1,6 +1,6 @@
 # 文件:THD2八云紫.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8e\ns6%3ATHD2%E5%85%AB%E4%BA%91%E7%B4%AB%2Epng.html -->
+<!-- source html: file/8/8e/ns6%3ATHD2%E5%85%AB%E4%BA%91%E7%B4%AB%2Epng.html -->
 
 AvalonStudioOfficial
 

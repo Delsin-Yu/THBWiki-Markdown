@@ -1,6 +1,6 @@
 # 文件:青岛THOLOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1c\ns6%3A%E9%9D%92%E5%B2%9BTHOLOGO%2Ejpg.html -->
+<!-- source html: file/1/1c/ns6%3A%E9%9D%92%E5%B2%9BTHOLOGO%2Ejpg.html -->
 
 幻想半日谈 | 活动LOGO
 

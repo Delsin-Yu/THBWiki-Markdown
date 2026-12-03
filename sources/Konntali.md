@@ -1,6 +1,6 @@
 # Konntali_Records
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\1d\ns0%3AKonntali_Records.html -->
+<!-- source html: main/1/1d/ns0%3AKonntali_Records.html -->
 
 现实人物
 
@@ -9,7 +9,7 @@
 
 ## 基本信息
 
-<table><tbody><tr><th colspan="3">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> Konntali Records </td></tr><tr><td class="label"><b>别名</b></td><td>Konntali</td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;">无所属社团</div></td></tr><tr><td class="label"><b>职位</b></td><td>编曲，作曲</td></tr><tr><td class="label"><b>参与社团</b></td><td><a class="mw-selflink selflink">Konntali Records</a> （编曲）<br><a href="./LTEDTX.md" title="LTEDTX">LTEDTX</a> （作曲）<br><a href="./Liberal_Spark.md" title="Liberal Spark">Liberal Spark</a> （编曲）<br><a href="./Structure_Sound.md" title="Structure Sound">Structure Sound</a> （编曲）<br><a href="./Violet_Delta.md" title="Violet Delta">Violet Delta</a> （编曲）</td></tr><tr><td class="label"><b>个人页面</b></td><td><table border="0" cellspacing="0" cellpadding="0"><tbody><tr><td><b>Twitter</b></td><td><a rel="nofollow" class="external free" href="https://twitter.com/konntality">https://twitter.com/konntality</a></td></tr><tr><td><b>Soundcloud</b></td><td><a rel="nofollow" class="external free" href="https://soundcloud.com/konntali">https://soundcloud.com/konntali</a></td></tr></tbody></table></td></tr></tbody></table>
+<table><tbody><tr><th colspan="2">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> Konntali Records </td></tr><tr><td class="label"><b>别名</b></td><td>Konntali</td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;">无所属社团</div></td></tr><tr><td class="label"><b>职位</b></td><td>编曲，作曲</td></tr><tr><td class="label"><b>参与社团</b></td><td><a class="mw-selflink selflink">Konntali Records</a> （编曲）<br><a href="./LTEDTX.md" title="LTEDTX">LTEDTX</a> （作曲）<br><a href="./Liberal_Spark.md" title="Liberal Spark">Liberal Spark</a> （编曲）<br><a href="./Structure_Sound.md" title="Structure Sound">Structure Sound</a> （编曲）<br><a href="./Violet_Delta.md" title="Violet Delta">Violet Delta</a> （编曲）</td></tr><tr><td class="label"><b>个人页面</b></td><td><table border="0" cellspacing="0" cellpadding="0"><tbody><tr><td><b>Twitter</b></td><td><a rel="nofollow" class="external free" href="https://twitter.com/konntality">https://twitter.com/konntality</a></td></tr><tr><td><b>Soundcloud</b></td><td><a rel="nofollow" class="external free" href="https://soundcloud.com/konntali">https://soundcloud.com/konntali</a></td></tr></tbody></table></td></tr></tbody></table>
 
 Konntali Records（人物） - 现实人物
 

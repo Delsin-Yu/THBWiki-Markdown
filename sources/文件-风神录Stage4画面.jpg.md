@@ -1,6 +1,6 @@
 # 文件:风神录Stage4画面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\44\ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95Stage4%E7%94%BB%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/4/44/ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95Stage4%E7%94%BB%E9%9D%A2%2Ejpg.html -->
 
 东方风神录
 

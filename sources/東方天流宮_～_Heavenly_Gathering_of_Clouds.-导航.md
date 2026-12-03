@@ -1,6 +1,6 @@
 # 東方天流宮_～_Heavenly_Gathering_of_Clouds./导航
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\78\ns0%3A%E6%9D%B1%E6%96%B9%E5%A4%A9%E6%B5%81%E5%AE%AE_%EF%BD%9E_Heavenly_Gathering_of_Clouds%2E%2F%E5%AF%BC%E8%88%AA.html -->
+<!-- source html: main/7/78/ns0%3A%E6%9D%B1%E6%96%B9%E5%A4%A9%E6%B5%81%E5%AE%AE_%EF%BD%9E_Heavenly_Gathering_of_Clouds%2E%2F%E5%AF%BC%E8%88%AA.html -->
 
 スタジオネネム | 导航栏模板
 

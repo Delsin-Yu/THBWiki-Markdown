@@ -1,6 +1,6 @@
 # 文件:GRIFFON_女王之粉色ver古明地觉-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3AGRIFFON_%E5%A5%B3%E7%8E%8B%E4%B9%8B%E7%B2%89%E8%89%B2ver%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89-2%2Ejpg.html -->
+<!-- source html: file/5/5b/ns6%3AGRIFFON_%E5%A5%B3%E7%8E%8B%E4%B9%8B%E7%B2%89%E8%89%B2ver%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89-2%2Ejpg.html -->
 
 GRIFFON | 古明地觉 | 模型预览图片
 

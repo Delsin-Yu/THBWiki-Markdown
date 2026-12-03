@@ -1,6 +1,6 @@
 # 文件:TouhouUberAlles秘封剪纸.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1f\ns6%3ATouhouUberAlles%E7%A7%98%E5%B0%81%E5%89%AA%E7%BA%B8%2Ejpg.html -->
+<!-- source html: file/1/1f/ns6%3ATouhouUberAlles%E7%A7%98%E5%B0%81%E5%89%AA%E7%BA%B8%2Ejpg.html -->
 
 TouhouUberAlles
 

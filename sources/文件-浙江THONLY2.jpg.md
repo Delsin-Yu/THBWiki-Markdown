@@ -1,6 +1,6 @@
 # 文件:浙江THONLY2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\31\ns6%3A%E6%B5%99%E6%B1%9FTHONLY2%2Ejpg.html -->
+<!-- source html: file/3/31/ns6%3A%E6%B5%99%E6%B1%9FTHONLY2%2Ejpg.html -->
 
 东方樱蝶梦
 

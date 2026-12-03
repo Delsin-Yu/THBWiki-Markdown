@@ -1,6 +1,6 @@
 # 文件:GRIFFON藤原妹红-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6d\ns6%3AGRIFFON%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2-2%2Ejpg.html -->
+<!-- source html: file/6/6d/ns6%3AGRIFFON%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 藤原妹红
 

@@ -1,6 +1,6 @@
 # 文件:SDVXVI.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ca\ns6%3ASDVXVI%2Epng.html -->
+<!-- source html: file/c/ca/ns6%3ASDVXVI%2Epng.html -->
 
 KONAMI
 

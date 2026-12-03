@@ -1,6 +1,6 @@
 # 文件:Old_Fashioned_Glass.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f7\ns6%3AOld_Fashioned_Glass%2Ejpg.html -->
+<!-- source html: file/f/f7/ns6%3AOld_Fashioned_Glass%2Ejpg.html -->
 
 旧约酒馆
 

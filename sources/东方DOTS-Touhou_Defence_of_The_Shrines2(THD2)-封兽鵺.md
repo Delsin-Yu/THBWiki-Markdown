@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/封兽鵺
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\33\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%B0%81%E5%85%BD%E9%B5%BA.html -->
+<!-- source html: main/3/33/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%B0%81%E5%85%BD%E9%B5%BA.html -->
 
 AvalonStudioOfficial
 

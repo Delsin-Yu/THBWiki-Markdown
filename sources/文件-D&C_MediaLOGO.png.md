@@ -1,6 +1,6 @@
 # 文件:D&C_MediaLOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\74\ns6%3AD%26C_MediaLOGO%2Epng.html -->
+<!-- source html: file/7/74/ns6%3AD%26C_MediaLOGO%2Epng.html -->
 
 D&C_Media | 企业LOGO
 

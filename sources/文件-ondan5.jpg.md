@@ -1,6 +1,6 @@
 # 文件:ondan5.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dd\ns6%3Aondan5%2Ejpg.html -->
+<!-- source html: file/d/dd/ns6%3Aondan5%2Ejpg.html -->
 
 东方音弹游戏 | 活动Banner
 

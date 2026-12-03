@@ -1,6 +1,6 @@
 # 文件:Bianca（干物屋）预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3e\ns6%3ABianca%EF%BC%88%E5%B9%B2%E7%89%A9%E5%B1%8B%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/3/3e/ns6%3ABianca%EF%BC%88%E5%B9%B2%E7%89%A9%E5%B1%8B%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人志预览图片 | 干物屋
 
@@ -8,6 +8,7 @@
 ## 摘要
 ```
 源地址：[蜜瓜](https://melonbooks.akamaized.net/user_data/packages/resize_image.php?image=212001371780b.jpg)
+
 ```
 
 

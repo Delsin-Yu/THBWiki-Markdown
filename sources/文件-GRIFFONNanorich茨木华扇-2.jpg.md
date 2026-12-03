@@ -1,6 +1,6 @@
 # 文件:GRIFFONNanorich茨木华扇-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\45\ns6%3AGRIFFONNanorich%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87-2%2Ejpg.html -->
+<!-- source html: file/4/45/ns6%3AGRIFFONNanorich%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 茨木华扇
 

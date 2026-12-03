@@ -1,6 +1,6 @@
 # 文件:Unknown_Girls1插画.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\98\ns6%3AUnknown_Girls1%E6%8F%92%E7%94%BB%2Ejpeg.html -->
+<!-- source html: file/9/98/ns6%3AUnknown_Girls1%E6%8F%92%E7%94%BB%2Ejpeg.html -->
 
 Unknown_Girls
 

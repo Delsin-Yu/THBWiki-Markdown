@@ -1,6 +1,6 @@
 # 文件:UFO魔理沙道具.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8f\ns6%3AUFO%E9%AD%94%E7%90%86%E6%B2%99%E9%81%93%E5%85%B7%2Ejpg.html -->
+<!-- source html: file/8/8f/ns6%3AUFO%E9%AD%94%E7%90%86%E6%B2%99%E9%81%93%E5%85%B7%2Ejpg.html -->
 
 黄昏边境
 

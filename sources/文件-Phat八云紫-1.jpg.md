@@ -1,6 +1,6 @@
 # 文件:Phat八云紫-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ee\ns6%3APhat%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
+<!-- source html: file/e/ee/ns6%3APhat%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
 
 Phat | 八云紫 | 模型预览图片
 

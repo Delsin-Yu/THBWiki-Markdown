@@ -1,6 +1,6 @@
 # 文件:秘封噩梦日记disc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\43\ns6%3A%E7%A7%98%E5%B0%81%E5%99%A9%E6%A2%A6%E6%97%A5%E8%AE%B0disc%2Ejpg.html -->
+<!-- source html: file/4/43/ns6%3A%E7%A7%98%E5%B0%81%E5%99%A9%E6%A2%A6%E6%97%A5%E8%AE%B0disc%2Ejpg.html -->
 
 官方游戏光盘扫图 | 官方游戏碟面图 | 秘封噩梦日记
 

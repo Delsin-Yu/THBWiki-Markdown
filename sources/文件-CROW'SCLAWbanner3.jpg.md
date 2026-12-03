@@ -1,6 +1,6 @@
 # 文件:CROW'SCLAWbanner3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3e\ns6%3ACROW%27SCLAWbanner3%2Ejpg.html -->
+<!-- source html: file/3/3e/ns6%3ACROW%27SCLAWbanner3%2Ejpg.html -->
 
 CROW'SCLAW | 社团LOGO
 

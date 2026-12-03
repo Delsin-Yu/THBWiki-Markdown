@@ -1,6 +1,6 @@
 # 文件:Le04NewEmperorTeamBrilliantEnding2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0b\ns6%3ALe04NewEmperorTeamBrilliantEnding2%2Ejpg.html -->
+<!-- source html: file/0/0b/ns6%3ALe04NewEmperorTeamBrilliantEnding2%2Ejpg.html -->
 
 连缘天影战记
 

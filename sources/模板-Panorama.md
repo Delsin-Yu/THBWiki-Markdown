@@ -1,6 +1,6 @@
 # 模板:Panorama
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\other\9\9f\ns10%3APanorama.html -->
+<!-- source html: other/9/9f/ns10%3APanorama.html -->
 
 
 

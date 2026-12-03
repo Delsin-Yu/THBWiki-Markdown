@@ -1,11 +1,10 @@
 # Octo_Spiral
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\8\8c\ns0%3AOcto_Spiral.html -->
+<!-- source html: main/8/8c/ns0%3AOcto_Spiral.html -->
 
 连缘Project官方符牌 | 鹀蒿雀
 
-本页是关于 **向[东方Project](./东方Project.md)  
-致敬、形式类似的作品** 的词条
+本页是关于 **向[东方Project](./东方Project.md) 致敬、形式类似的作品** 的词条
 
 <table>
 

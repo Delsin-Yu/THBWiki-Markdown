@@ -1,6 +1,6 @@
 # 文件:幻葬に至る旅路Mini签名板.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\17\ns6%3A%E5%B9%BB%E8%91%AC%E3%81%AB%E8%87%B3%E3%82%8B%E6%97%85%E8%B7%AFMini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
+<!-- source html: file/1/17/ns6%3A%E5%B9%BB%E8%91%AC%E3%81%AB%E8%87%B3%E3%82%8B%E6%97%85%E8%B7%AFMini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
 
 StrangeChameleon | 特典图片
 

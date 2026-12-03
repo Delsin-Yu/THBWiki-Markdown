@@ -1,6 +1,6 @@
 # 文件:心凹守（N站视频）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ad\ns6%3A%E5%BF%83%E5%87%B9%E5%AE%88%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/a/ad/ns6%3A%E5%BF%83%E5%87%B9%E5%AE%88%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
 
 心凹守 | 東方宝天京制作委员会
 

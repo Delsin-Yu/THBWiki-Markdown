@@ -1,6 +1,6 @@
 # 文件:宁波tho场地图.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3A%E5%AE%81%E6%B3%A2tho%E5%9C%BA%E5%9C%B0%E5%9B%BE%2Ejpg.html -->
+<!-- source html: file/3/32/ns6%3A%E5%AE%81%E6%B3%A2tho%E5%9C%BA%E5%9C%B0%E5%9B%BE%2Ejpg.html -->
 
 甬城秋宴
 

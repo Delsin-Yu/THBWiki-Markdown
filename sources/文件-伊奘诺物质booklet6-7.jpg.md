@@ -1,6 +1,6 @@
 # 文件:伊奘诺物质booklet6-7.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\98\ns6%3A%E4%BC%8A%E5%A5%98%E8%AF%BA%E7%89%A9%E8%B4%A8booklet6-7%2Ejpg.html -->
+<!-- source html: file/9/98/ns6%3A%E4%BC%8A%E5%A5%98%E8%AF%BA%E7%89%A9%E8%B4%A8booklet6-7%2Ejpg.html -->
 
 伊奘诺物质 | 官方CD光盘扫图
 

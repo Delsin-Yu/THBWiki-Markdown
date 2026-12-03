@@ -1,6 +1,6 @@
 # 文件:Ques_Q东风谷早苗-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7b\ns6%3AQues_Q%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-1%2Ejpg.html -->
+<!-- source html: file/7/7b/ns6%3AQues_Q%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-1%2Ejpg.html -->
 
 Ques_Q | 东风谷早苗 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:稗田阿求（dairi绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\86\ns6%3A%E7%A8%97%E7%94%B0%E9%98%BF%E6%B1%82%EF%BC%88dairi%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/8/86/ns6%3A%E7%A8%97%E7%94%B0%E9%98%BF%E6%B1%82%EF%BC%88dairi%E7%BB%98%EF%BC%89%2Epng.html -->
 
 NooblyPerson | 二次角色立绘 | 稗田阿求（天陨梦）
 

@@ -1,6 +1,6 @@
 # 文件:CAVE公司标志.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\54\ns6%3ACAVE%E5%85%AC%E5%8F%B8%E6%A0%87%E5%BF%97%2Ejpg.html -->
+<!-- source html: file/5/54/ns6%3ACAVE%E5%85%AC%E5%8F%B8%E6%A0%87%E5%BF%97%2Ejpg.html -->
 
 姬虫百百世
 

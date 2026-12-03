@@ -1,6 +1,6 @@
 # 文件:八云馆Yakumobar／最棒的礼物预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\15\ns6%3A%E5%85%AB%E4%BA%91%E9%A6%86Yakumobar%EF%BC%8F%E6%9C%80%E6%A3%92%E7%9A%84%E7%A4%BC%E7%89%A9%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/1/15/ns6%3A%E5%85%AB%E4%BA%91%E9%A6%86Yakumobar%EF%BC%8F%E6%9C%80%E6%A3%92%E7%9A%84%E7%A4%BC%E7%89%A9%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 八云馆Yakumobar | 周边预览图片
 

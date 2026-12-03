@@ -1,6 +1,6 @@
 # 文件:東方SKYSTAGE_3D封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3A%E6%9D%B1%E6%96%B9SKYSTAGE_3D%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/3/32/ns6%3A%E6%9D%B1%E6%96%B9SKYSTAGE_3D%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 封面图片 | 没有被使用的封面文件
 

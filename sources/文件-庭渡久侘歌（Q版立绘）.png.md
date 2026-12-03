@@ -1,6 +1,6 @@
 # 文件:庭渡久侘歌（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\10\ns6%3A%E5%BA%AD%E6%B8%A1%E4%B9%85%E4%BE%98%E6%AD%8C%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/1/10/ns6%3A%E5%BA%AD%E6%B8%A1%E4%B9%85%E4%BE%98%E6%AD%8C%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

@@ -1,6 +1,6 @@
 # 文件:THD2力量主属性图标.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\13\ns6%3ATHD2%E5%8A%9B%E9%87%8F%E4%B8%BB%E5%B1%9E%E6%80%A7%E5%9B%BE%E6%A0%87%2Epng.html -->
+<!-- source html: file/1/13/ns6%3ATHD2%E5%8A%9B%E9%87%8F%E4%B8%BB%E5%B1%9E%E6%80%A7%E5%9B%BE%E6%A0%87%2Epng.html -->
 
 THD2
 

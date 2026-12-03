@@ -1,6 +1,6 @@
 # 文件:AQUAMARINE哑采弦二Ver.博丽灵梦特典-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\95\ns6%3AAQUAMARINE%E5%93%91%E9%87%87%E5%BC%A6%E4%BA%8CVer%2E%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%E7%89%B9%E5%85%B8-2%2Ejpg.html -->
+<!-- source html: file/9/95/ns6%3AAQUAMARINE%E5%93%91%E9%87%87%E5%BC%A6%E4%BA%8CVer%2E%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%E7%89%B9%E5%85%B8-2%2Ejpg.html -->
 
 AQUAMARINE | 特典图片
 

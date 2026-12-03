@@ -1,6 +1,6 @@
 # 文件:东方星莲船cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\de\ns6%3A%E4%B8%9C%E6%96%B9%E6%98%9F%E8%8E%B2%E8%88%B9cover4%2Ejpg.html -->
+<!-- source html: file/d/de/ns6%3A%E4%B8%9C%E6%96%B9%E6%98%9F%E8%8E%B2%E8%88%B9cover4%2Ejpg.html -->
 
 东方星莲船 | 官方游戏光盘扫图
 

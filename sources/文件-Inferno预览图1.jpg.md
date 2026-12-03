@@ -1,6 +1,6 @@
 # 文件:Inferno预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b1\ns6%3AInferno%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/b/b1/ns6%3AInferno%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人志预览图片 | 空中楼閣
 

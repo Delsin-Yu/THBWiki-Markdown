@@ -1,6 +1,6 @@
 # 文件:饕餮尤魔（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\83\ns6%3A%E9%A5%95%E9%A4%AE%E5%B0%A4%E9%AD%94%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/8/83/ns6%3A%E9%A5%95%E9%A4%AE%E5%B0%A4%E9%AD%94%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

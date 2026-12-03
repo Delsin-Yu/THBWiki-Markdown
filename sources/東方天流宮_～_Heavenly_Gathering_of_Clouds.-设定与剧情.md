@@ -1,6 +1,6 @@
 # 東方天流宮_～_Heavenly_Gathering_of_Clouds./设定与剧情
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\6d\ns0%3A%E6%9D%B1%E6%96%B9%E5%A4%A9%E6%B5%81%E5%AE%AE_%EF%BD%9E_Heavenly_Gathering_of_Clouds%2E%2F%E8%AE%BE%E5%AE%9A%E4%B8%8E%E5%89%A7%E6%83%85.html -->
+<!-- source html: main/6/6d/ns0%3A%E6%9D%B1%E6%96%B9%E5%A4%A9%E6%B5%81%E5%AE%AE_%EF%BD%9E_Heavenly_Gathering_of_Clouds%2E%2F%E8%AE%BE%E5%AE%9A%E4%B8%8E%E5%89%A7%E6%83%85.html -->
 
 スタジオネネム | 使用了翻译表的页面
 

@@ -1,6 +1,6 @@
 # 文件:郑州THO组委会／蒸屉天子亚克力钥匙扣预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\af\ns6%3A%E9%83%91%E5%B7%9ETHO%E7%BB%84%E5%A7%94%E4%BC%9A%EF%BC%8F%E8%92%B8%E5%B1%89%E5%A4%A9%E5%AD%90%E4%BA%9A%E5%85%8B%E5%8A%9B%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/a/af/ns6%3A%E9%83%91%E5%B7%9ETHO%E7%BB%84%E5%A7%94%E4%BC%9A%EF%BC%8F%E8%92%B8%E5%B1%89%E5%A4%A9%E5%AD%90%E4%BA%9A%E5%85%8B%E5%8A%9B%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 比那名居天子 | 郑州THO组委会
 

@@ -1,6 +1,6 @@
 # 文件:Yen_PressLOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b9\ns6%3AYen_PressLOGO%2Epng.html -->
+<!-- source html: file/b/b9/ns6%3AYen_PressLOGO%2Epng.html -->
 
 Yen_Press | 企业LOGO
 

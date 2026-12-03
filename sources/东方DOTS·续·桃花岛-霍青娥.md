@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/霍青娥
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\99\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%9C%8D%E9%9D%92%E5%A8%A5.html -->
+<!-- source html: main/9/99/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%9C%8D%E9%9D%92%E5%A8%A5.html -->
 
 东方DOTS玩家社群
 

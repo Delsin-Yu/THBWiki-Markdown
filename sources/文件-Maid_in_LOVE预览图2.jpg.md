@@ -1,6 +1,6 @@
 # 文件:Maid_in_LOVE预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3AMaid_in_LOVE%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/b/b6/ns6%3AMaid_in_LOVE%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 plum@pple | 同人志预览图片
 

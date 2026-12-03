@@ -1,6 +1,6 @@
 # 文件:广西THO3场刊封面.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3c\ns6%3A%E5%B9%BF%E8%A5%BFTHO3%E5%9C%BA%E5%88%8A%E5%B0%81%E9%9D%A2%2Epng.html -->
+<!-- source html: file/3/3c/ns6%3A%E5%B9%BF%E8%A5%BFTHO3%E5%9C%BA%E5%88%8A%E5%B0%81%E9%9D%A2%2Epng.html -->
 
 幻想桂风颂
 

@@ -1,6 +1,6 @@
 # 文件:TRICK_OR_TREAT（COCCO）预览图3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\af\ns6%3ATRICK_OR_TREAT%EF%BC%88COCCO%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE3%2Epng.html -->
+<!-- source html: file/a/af/ns6%3ATRICK_OR_TREAT%EF%BC%88COCCO%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE3%2Epng.html -->
 
 COCCO | 同人志预览图片
 

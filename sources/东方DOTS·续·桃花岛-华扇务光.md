@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/华扇务光
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\10\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%8D%8E%E6%89%87%E5%8A%A1%E5%85%89.html -->
+<!-- source html: main/1/10/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%8D%8E%E6%89%87%E5%8A%A1%E5%85%89.html -->
 
 东方DOTS玩家社群
 

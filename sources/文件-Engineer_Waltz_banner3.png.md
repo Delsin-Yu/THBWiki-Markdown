@@ -1,6 +1,6 @@
 # 文件:Engineer_Waltz_banner3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9d\ns6%3AEngineer_Waltz_banner3%2Epng.html -->
+<!-- source html: file/9/9d/ns6%3AEngineer_Waltz_banner3%2Epng.html -->
 
 Engineer_Waltz | 活动Banner
 

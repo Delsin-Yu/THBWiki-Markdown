@@ -1,6 +1,6 @@
 # 文件:AUTOSAKURA／春来到_明信片预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b3\ns6%3AAUTOSAKURA%EF%BC%8F%E6%98%A5%E6%9D%A5%E5%88%B0_%E6%98%8E%E4%BF%A1%E7%89%87%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/b/b3/ns6%3AAUTOSAKURA%EF%BC%8F%E6%98%A5%E6%9D%A5%E5%88%B0_%E6%98%8E%E4%BF%A1%E7%89%87%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 AUTOSAKURA | 周边预览图片
 

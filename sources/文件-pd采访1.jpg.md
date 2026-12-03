@@ -1,6 +1,6 @@
 # 文件:pd采访1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a9\ns6%3Apd%E9%87%87%E8%AE%BF1%2Ejpg.html -->
+<!-- source html: file/a/a9/ns6%3Apd%E9%87%87%E8%AE%BF1%2Ejpg.html -->
 
 D.N.A. | Play,Doujin! | Ruw | ZUN | 伊东章成 | 采访
 

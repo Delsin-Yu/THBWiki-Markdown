@@ -1,6 +1,6 @@
 # 歌词:ヴワルでOK!?_恋愛図書館
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\74\ns512%3A%E3%83%B4%E3%83%AF%E3%83%AB%E3%81%A7OK%21%3F_%E6%81%8B%E6%84%9B%E5%9B%B3%E6%9B%B8%E9%A4%A8.html -->
+<!-- source html: main/7/74/ns512%3A%E3%83%B4%E3%83%AF%E3%83%AB%E3%81%A7OK%21%3F_%E6%81%8B%E6%84%9B%E5%9B%B3%E6%9B%B8%E9%A4%A8.html -->
 
 IOSYS | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词
 

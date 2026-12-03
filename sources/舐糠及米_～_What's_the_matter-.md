@@ -1,11 +1,10 @@
 # 舐糠及米_～_What's_the_matter?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\d9\ns0%3A%E8%88%90%E7%B3%A0%E5%8F%8A%E7%B1%B3_%EF%BD%9E_What%27s_the_matter%3F.html -->
+<!-- source html: main/d/d9/ns0%3A%E8%88%90%E7%B3%A0%E5%8F%8A%E7%B1%B3_%EF%BD%9E_What%27s_the_matter%3F.html -->
 
 JynX作曲 | 引用了翻译表的页面 | 舐糠及米_～_What's_the_matter? | 连缘Project | 连缘Project官方音乐
 
-本页是关于 **向[东方Project](./东方Project.md)  
-致敬、形式类似的作品** 的词条
+本页是关于 **向[东方Project](./东方Project.md) 致敬、形式类似的作品** 的词条
 
 ## 目录
 

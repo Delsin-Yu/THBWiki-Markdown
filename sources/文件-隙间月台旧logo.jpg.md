@@ -1,6 +1,6 @@
 # 文件:隙间月台旧logo.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3A%E9%9A%99%E9%97%B4%E6%9C%88%E5%8F%B0%E6%97%A7logo%2Ejpg.html -->
+<!-- source html: file/5/5b/ns6%3A%E9%9A%99%E9%97%B4%E6%9C%88%E5%8F%B0%E6%97%A7logo%2Ejpg.html -->
 
 社团LOGO | 隙间月台
 

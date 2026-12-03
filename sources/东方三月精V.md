@@ -1,6 +1,6 @@
 # 东方三月精_～_Visionary_Fairies_in_Shrine.
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\8\87\ns0%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Visionary_Fairies_in_Shrine%2E.html -->
+<!-- source html: main/8/87/ns0%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Visionary_Fairies_in_Shrine%2E.html -->
 
 官方漫画东方三月精系列的第四季。
 
@@ -30,7 +30,7 @@
 ## 概述
 
 <table><caption><b>单行本信息</b></caption>
-<tbody><tr><th colspan="4" class="titleH1" style="padding-top: 1px; padding-bottom: 1px;"></th></tr><tr><td colspan="4" style="margin: 0px; padding: 0px;"><div class="tabber"><header class="tabber__header"></header><section class="tabber__section"><article class="tabber__panel" data-title="第1卷通常版"><table style="margin: 0px; padding: 0px;"><tbody><tr style="border-spacing: 0px;"><td colspan="4" style="text-align:center; padding: 0px;">
+<tbody><tr><th colspan="1" class="titleH1" style="padding-top: 1px; padding-bottom: 1px;"></th></tr><tr><td colspan="4" style="margin: 0px; padding: 0px;"><div class="tabber"><header class="tabber__header"></header><section class="tabber__section"><article class="tabber__panel" data-title="第1卷通常版"><table style="margin: 0px; padding: 0px;"><tbody><tr style="border-spacing: 0px;"><td colspan="4" style="text-align:center; padding: 0px;">
 <table style="margin: 0px; padding: 0px;text-align:center !important;width:100%">
 <tbody><tr><td rowspan="10" style="padding: 0px;">
 <div class="floatnone"><a href="./文件-东方三月精V1卷通常版封面.jpg.md" class="image"><img alt="东方三月精V1卷通常版封面.jpg" src="https://upload.thwiki.cc/thumb/d/d9/%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEV1%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88%E5%B0%81%E9%9D%A2.jpg/206px-%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEV1%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88%E5%B0%81%E9%9D%A2.jpg" decoding="async" loading="lazy" width="206" height="292" srcset="https://upload.thwiki.cc/thumb/d/d9/%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEV1%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88%E5%B0%81%E9%9D%A2.jpg/309px-%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEV1%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88%E5%B0%81%E9%9D%A2.jpg 1.5x, https://upload.thwiki.cc/thumb/d/d9/%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEV1%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88%E5%B0%81%E9%9D%A2.jpg/412px-%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEV1%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88%E5%B0%81%E9%9D%A2.jpg 2x" data-file-width="1805" data-file-height="2560"></a></div>
@@ -45,7 +45,7 @@
 <tr><td height="20">无</td></tr>
 <tr><td></td></tr>
 </tbody></table>
-</td></tr><tr><th colspan="4" class="titleH1">东方三月精V单行本第一卷通常版</th></tr>
+</td></tr><tr><th colspan="1" class="titleH1">东方三月精V单行本第一卷通常版</th></tr>
 <tr><th scope="row" class="titleH2" width="60px">出版信息</th><td><a href="./角川集团.md" title="角川集团">角川集团</a></td><td>2018年1月26日</td><td>780日元</td></tr><tr><th scope="row" class="titleH2"><b>店铺特典</b></th><td colspan="3"><a href="/index.php?title=%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Visionary_Fairies_in_Shrine./%E7%89%B9%E5%85%B8&amp;action=edit&amp;redlink=1" class="new" title="东方三月精 ～ Visionary Fairies in Shrine./特典（页面不存在）">特典信息</a></td></tr><tr><th scope="row" class="titleH2"><b>Kindle</b></th><td><a href="http://www.amazon.co.jp/dp/B07918DLV8" class="extiw" title="亚马逊:B07918DLV8">KindleJP</a></td><td></td><td>780日元</td></tr><tr><th scope="row" class="titleH2"><b>Bookwalker</b></th><td><a href="https://bookwalker.jp/decf67795c-f50b-4d94-ba9e-261f31ddc472" class="extiw" title="bookwalker:decf67795c-f50b-4d94-ba9e-261f31ddc472">BookwalkerJP</a><br><a href="http://www.bookwalker.com.tw/product/56379" class="extiw" title="bookwalkertw:56379">BookwalkerTW</a></td><td></td><td>780日元<br>95TWD</td></tr><tr><th scope="row" class="titleH2"><b>ISBN</b></th><td colspan="3"><a href="http://thwiki.cc/Special:BookSources/9784041058053" class="extiw" title="isbn:9784041058053">9784041058053</a></td></tr><tr><th scope="row" class="titleH2"><b>内地版信息</b></th><td><a href="./四川美术出版社.md" title="四川美术出版社">四川美术出版社</a></td><td>2022年7月</td><td><a href="http://thwiki.cc/Special:BookSources/9787574000728" class="extiw" title="isbn:9787574000728">80RMB</a></td></tr><tr><th scope="row" class="titleH2"><b>台版信息</b></th><td><a href="./台湾角川.md" title="台湾角川">台湾角川</a></td><td>2019年2月20日</td><td><a href="http://thwiki.cc/Special:BookSources/9789575647711" class="extiw" title="isbn:9789575647711">140TWD</a><br>48HKD</td></tr></tbody></table></article><article class="tabber__panel" data-title="第1卷限定版"><table style="margin: 0px; padding: 0px;"><tbody><tr style="border-spacing: 0px;"><td colspan="4" style="text-align:center; padding: 0px;">
 <table style="margin: 0px; padding: 0px;text-align:center !important;width:100%">
 <tbody><tr><td rowspan="10" style="padding: 0px;">
@@ -61,7 +61,7 @@
 <tr><td height="20"><a href="/index.php?title=%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Visionary_Fairies_in_Shrine./%E7%89%B9%E5%85%B8&amp;action=edit&amp;redlink=1" class="new" title="东方三月精 ～ Visionary Fairies in Shrine./特典（页面不存在）" unred="">Figure</a></td></tr>
 <tr><td></td></tr>
 </tbody></table>
-</td></tr><tr><th colspan="4" class="titleH1">东方三月精V单行本第一卷限定版</th></tr>
+</td></tr><tr><th colspan="1" class="titleH1">东方三月精V单行本第一卷限定版</th></tr>
 <tr><th scope="row" class="titleH2" width="60px">出版信息</th><td><a href="./角川集团.md" title="角川集团">角川集团</a></td><td>2018年1月26日</td><td>4200日元</td></tr><tr><th scope="row" class="titleH2"><b>店铺特典</b></th><td colspan="3"><a href="/index.php?title=%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Visionary_Fairies_in_Shrine./%E7%89%B9%E5%85%B8&amp;action=edit&amp;redlink=1" class="new" title="东方三月精 ～ Visionary Fairies in Shrine./特典（页面不存在）" unred="">特典信息</a></td></tr><tr><th scope="row" class="titleH2"><b>ISBN</b></th><td colspan="3"><a href="http://thwiki.cc/Special:BookSources/9784041058046" class="extiw" title="isbn:9784041058046">9784041058046</a></td></tr></tbody></table></article></section></div></td></tr>
 <tr style="border-spacing: 0px;"><td colspan="4" style="text-align:center; padding: 0px;">
 <table style="margin: 0px; padding: 0px;text-align:center !important;width:100%">
@@ -78,7 +78,7 @@
 <tr><td height="20">无</td></tr>
 <tr><td></td></tr>
 </tbody></table>
-</td></tr><tr><th colspan="4" class="titleH1">东方三月精V单行本第二卷</th></tr>
+</td></tr><tr><th colspan="1" class="titleH1">东方三月精V单行本第二卷</th></tr>
 <tr><th scope="row" class="titleH2" width="60px">出版信息</th><td><a href="./角川集团.md" title="角川集团">角川集团</a></td><td>2018年10月25日</td><td>780日元</td></tr><tr><th scope="row" class="titleH2"><b>店铺特典</b></th><td colspan="3"><a href="/index.php?title=%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Visionary_Fairies_in_Shrine./%E7%89%B9%E5%85%B8&amp;action=edit&amp;redlink=1" class="new" title="东方三月精 ～ Visionary Fairies in Shrine./特典（页面不存在）" unred="">特典信息</a></td></tr><tr><th scope="row" class="titleH2"><b>Kindle</b></th><td><a href="http://www.amazon.co.jp/dp/B07JBP5NFF" class="extiw" title="亚马逊:B07JBP5NFF">KindleJP</a></td><td></td><td>780日元</td></tr><tr><th scope="row" class="titleH2"><b>Bookwalker</b></th><td><a href="https://bookwalker.jp/de1e084c91-5a6b-449f-b647-8e5cb0e83544" class="extiw" title="bookwalker:de1e084c91-5a6b-449f-b647-8e5cb0e83544">BookwalkerJP</a><br><a href="http://www.bookwalker.com.tw/product/76230" class="extiw" title="bookwalkertw:76230">BookwalkerTW</a></td><td></td><td>780日元<br>100TWD</td></tr><tr><th scope="row" class="titleH2"><b>ISBN</b></th><td colspan="3"><a href="http://thwiki.cc/Special:BookSources/9784041073575" class="extiw" title="isbn:9784041073575">9784041073575</a></td></tr><tr><th scope="row" class="titleH2"><b>内地版信息</b></th><td><a href="./四川美术出版社.md" title="四川美术出版社">四川美术出版社</a></td><td>2022年7月</td><td><a href="http://thwiki.cc/Special:BookSources/9787574000728" class="extiw" title="isbn:9787574000728">80RMB</a></td></tr><tr><th scope="row" class="titleH2"><b>台版信息</b></th><td><a href="./台湾角川.md" title="台湾角川">台湾角川</a></td><td>2019年10月17日</td><td><a href="http://thwiki.cc/Special:BookSources/9789577433183" class="extiw" title="isbn:9789577433183">150TWD</a><br>50HKD</td></tr>
 <tr style="border-spacing: 0px;"><td colspan="4" style="text-align:center; padding: 0px;">
 <table style="margin: 0px; padding: 0px;text-align:center !important;width:100%">
@@ -95,12 +95,12 @@
 <tr><td height="20">无</td></tr>
 <tr><td></td></tr>
 </tbody></table>
-</td></tr><tr><th colspan="4" class="titleH1">东方三月精V单行本第三卷</th></tr>
+</td></tr><tr><th colspan="1" class="titleH1">东方三月精V单行本第三卷</th></tr>
 <tr><th scope="row" class="titleH2" width="60px">出版信息</th><td><a href="./角川集团.md" title="角川集团">角川集团</a></td><td>2019年12月26日</td><td>820日元</td></tr><tr><th scope="row" class="titleH2"><b>店铺特典</b></th><td colspan="3"><a href="/index.php?title=%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Visionary_Fairies_in_Shrine./%E7%89%B9%E5%85%B8&amp;action=edit&amp;redlink=1" class="new" title="东方三月精 ～ Visionary Fairies in Shrine./特典（页面不存在）" unred="">特典信息</a></td></tr><tr><th scope="row" class="titleH2"><b>Kindle</b></th><td><a href="http://www.amazon.co.jp/dp/B082LY54ZC" class="extiw" title="亚马逊:B082LY54ZC">KindleJP</a></td><td></td><td>820日元</td></tr><tr><th scope="row" class="titleH2"><b>Bookwalker</b></th><td><a href="https://bookwalker.jp/de164d4b9c-fe3f-4917-af6c-92b038becb67" class="extiw" title="bookwalker:de164d4b9c-fe3f-4917-af6c-92b038becb67">BookwalkerJP</a><br><a href="http://www.bookwalker.com.tw/product/91035" class="extiw" title="bookwalkertw:91035">BookwalkerTW</a></td><td></td><td>820日元<br>100TWD</td></tr><tr><th scope="row" class="titleH2"><b>ISBN</b></th><td colspan="3"><a href="http://thwiki.cc/Special:BookSources/9784041087732" class="extiw" title="isbn:9784041087732">9784041087732</a></td></tr><tr><th scope="row" class="titleH2"><b>内地版信息</b></th><td><a href="./四川美术出版社.md" title="四川美术出版社">四川美术出版社</a></td><td>2022年7月</td><td><a href="http://thwiki.cc/Special:BookSources/9787574000728" class="extiw" title="isbn:9787574000728">80RMB</a></td></tr><tr><th scope="row" class="titleH2"><b>台版信息</b></th><td><a href="./台湾角川.md" title="台湾角川">台湾角川</a></td><td>2020年6月24日</td><td><a href="http://thwiki.cc/Special:BookSources/9789577438010" class="extiw" title="isbn:9789577438010">150TWD</a><br>50HKD</td></tr></tbody></table>
 
 
   
-<big> **东方三月精 ～ Visionary Fairies in Shrine. ** </big>
+<big> **东方三月精 ～ Visionary Fairies in Shrine.** </big>
 東方三月精 ～ Visionary Fairies in Shrine. <small>（とうほうさんげつせい， *Touhou Sangetsusei* ，神社中的幻想妖精）</small>  
 
 官方漫画[东方三月精](./东方三月精.md)的第四部（共四部，另外三部分别为[东方三月精 ～ Eastern and Little Nature Deity.](./东方三月精_～_Eastern_and_Little_Nature_Deity..md)、[东方三月精 ～ Strange and Bright Nature Deity.](./东方三月精_～_Strange_and_Bright_Nature_Deity..md)和[东方三月精 ～ Oriental Sacred Place.](./东方三月精_～_Oriental_Sacred_Place..md)），由[ZUN](./ZUN.md)编剧、[比良坂真琴](./比良坂真琴.md)作画。

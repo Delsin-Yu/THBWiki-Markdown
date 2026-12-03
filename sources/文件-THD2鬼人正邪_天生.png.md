@@ -1,6 +1,6 @@
 # 文件:THD2鬼人正邪_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\67\ns6%3ATHD2%E9%AC%BC%E4%BA%BA%E6%AD%A3%E9%82%AA_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/6/67/ns6%3ATHD2%E9%AC%BC%E4%BA%BA%E6%AD%A3%E9%82%AA_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

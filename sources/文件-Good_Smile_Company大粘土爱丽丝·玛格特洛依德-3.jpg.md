@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土爱丽丝·玛格特洛依德-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\64\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E6%B4%9B%E4%BE%9D%E5%BE%B7-3%2Ejpg.html -->
+<!-- source html: file/6/64/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E6%B4%9B%E4%BE%9D%E5%BE%B7-3%2Ejpg.html -->
 
 Good_Smile_Company | 模型预览图片 | 爱丽丝·玛格特洛依德
 

@@ -1,6 +1,6 @@
 # 文件:东方红楼梦banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b4\ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E6%A5%BC%E6%A2%A6banner%2Ejpg.html -->
+<!-- source html: file/b/b4/ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E6%A5%BC%E6%A2%A6banner%2Ejpg.html -->
 
 东方红楼梦 | 活动Banner
 

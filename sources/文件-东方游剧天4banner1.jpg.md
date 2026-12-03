@@ -1,6 +1,6 @@
 # 文件:东方游剧天4banner1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cc\ns6%3A%E4%B8%9C%E6%96%B9%E6%B8%B8%E5%89%A7%E5%A4%A94banner1%2Ejpg.html -->
+<!-- source html: file/c/cc/ns6%3A%E4%B8%9C%E6%96%B9%E6%B8%B8%E5%89%A7%E5%A4%A94banner1%2Ejpg.html -->
 
 东方游剧天 | 活动Banner
 

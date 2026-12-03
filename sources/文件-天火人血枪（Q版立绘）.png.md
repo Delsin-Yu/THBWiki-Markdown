@@ -1,6 +1,6 @@
 # 文件:天火人血枪（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a0\ns6%3A%E5%A4%A9%E7%81%AB%E4%BA%BA%E8%A1%80%E6%9E%AA%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/a/a0/ns6%3A%E5%A4%A9%E7%81%AB%E4%BA%BA%E8%A1%80%E6%9E%AA%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/古明地觉
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\8\8d\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89.html -->
+<!-- source html: main/8/8d/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89.html -->
 
 东方DOTS玩家社群
 

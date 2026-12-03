@@ -1,6 +1,6 @@
 # 文件:幻奏盛宴·幻想交响音乐会5LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\17\ns6%3A%E5%B9%BB%E5%A5%8F%E7%9B%9B%E5%AE%B4%C2%B7%E5%B9%BB%E6%83%B3%E4%BA%A4%E5%93%8D%E9%9F%B3%E4%B9%90%E4%BC%9A5LOGO%2Epng.html -->
+<!-- source html: file/1/17/ns6%3A%E5%B9%BB%E5%A5%8F%E7%9B%9B%E5%AE%B4%C2%B7%E5%B9%BB%E6%83%B3%E4%BA%A4%E5%93%8D%E9%9F%B3%E4%B9%90%E4%BC%9A5LOGO%2Epng.html -->
 
 幻奏盛宴·幻想交响音乐会
 

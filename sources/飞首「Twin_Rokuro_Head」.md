@@ -1,6 +1,6 @@
 # Twin_Rokuro_Head
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\5\58\ns0%3ATwin_Rokuro_Head.html -->
+<!-- source html: main/5/58/ns0%3ATwin_Rokuro_Head.html -->
 
 官方符卡
 

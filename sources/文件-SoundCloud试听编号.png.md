@@ -1,6 +1,6 @@
 # 文件:SoundCloud试听编号.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\10\ns6%3ASoundCloud%E8%AF%95%E5%90%AC%E7%BC%96%E5%8F%B7%2Epng.html -->
+<!-- source html: file/1/10/ns6%3ASoundCloud%E8%AF%95%E5%90%AC%E7%BC%96%E5%8F%B7%2Epng.html -->
 
 帮助文档
 

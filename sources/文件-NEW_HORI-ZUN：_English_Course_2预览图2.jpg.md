@@ -1,6 +1,6 @@
 # 文件:NEW_HORI-ZUN：_English_Course_2预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d6\ns6%3ANEW_HORI-ZUN%EF%BC%9A_English_Course_2%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/d/d6/ns6%3ANEW_HORI-ZUN%EF%BC%9A_English_Course_2%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 ddiction | 同人志预览图片
 

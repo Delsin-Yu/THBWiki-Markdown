@@ -1,6 +1,6 @@
 # 文件:GRIFFON爱丽丝的人偶套装上海人偶，蓬莱人偶-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3AGRIFFON%E7%88%B1%E4%B8%BD%E4%B8%9D%E7%9A%84%E4%BA%BA%E5%81%B6%E5%A5%97%E8%A3%85%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%81%B6%EF%BC%8C%E8%93%AC%E8%8E%B1%E4%BA%BA%E5%81%B6-3%2Ejpg.html -->
+<!-- source html: file/4/4d/ns6%3AGRIFFON%E7%88%B1%E4%B8%BD%E4%B8%9D%E7%9A%84%E4%BA%BA%E5%81%B6%E5%A5%97%E8%A3%85%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%81%B6%EF%BC%8C%E8%93%AC%E8%8E%B1%E4%BA%BA%E5%81%B6-3%2Ejpg.html -->
 
 GRIFFON | 上海人偶 | 模型预览图片 | 蓬莱人偶
 

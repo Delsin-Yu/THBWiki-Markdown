@@ -1,6 +1,6 @@
 # 文件:THD2圣白莲_02_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ea\ns6%3ATHD2%E5%9C%A3%E7%99%BD%E8%8E%B2_02_new%2Epng.html -->
+<!-- source html: file/e/ea/ns6%3ATHD2%E5%9C%A3%E7%99%BD%E8%8E%B2_02_new%2Epng.html -->
 
 东方DOTS玩家社群
 

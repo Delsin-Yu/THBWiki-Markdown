@@ -1,6 +1,6 @@
 # 文件:畑を作る時に聴く為の彩煌譚歌_Servants_of_Harvest_Wish_ORIGINAL_SOUNDTRACK封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5c\ns6%3A%E7%95%91%E3%82%92%E4%BD%9C%E3%82%8B%E6%99%82%E3%81%AB%E8%81%B4%E3%81%8F%E7%82%BA%E3%81%AE%E5%BD%A9%E7%85%8C%E8%AD%9A%E6%AD%8C_Servants_of_Harvest_Wish_ORIGINAL_SOUNDTRACK%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/5/5c/ns6%3A%E7%95%91%E3%82%92%E4%BD%9C%E3%82%8B%E6%99%82%E3%81%AB%E8%81%B4%E3%81%8F%E7%82%BA%E3%81%AE%E5%BD%A9%E7%85%8C%E8%AD%9A%E6%AD%8C_Servants_of_Harvest_Wish_ORIGINAL_SOUNDTRACK%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 DJ_Abner | 专辑封面 | 封面图片
 

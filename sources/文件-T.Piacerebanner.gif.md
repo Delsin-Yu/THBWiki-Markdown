@@ -1,6 +1,6 @@
 # 文件:T.Piacerebanner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\78\ns6%3AT%2EPiacerebanner%2Egif.html -->
+<!-- source html: file/7/78/ns6%3AT%2EPiacerebanner%2Egif.html -->
 
 T.Piacere | 社团LOGO
 

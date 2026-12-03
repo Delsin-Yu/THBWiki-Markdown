@@ -1,6 +1,6 @@
 # 文件:また妖々夢のEDが見たくなる本。预览图4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7e\ns6%3A%E3%81%BE%E3%81%9F%E5%A6%96%E3%80%85%E5%A4%A2%E3%81%AEED%E3%81%8C%E8%A6%8B%E3%81%9F%E3%81%8F%E3%81%AA%E3%82%8B%E6%9C%AC%E3%80%82%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
+<!-- source html: file/7/7e/ns6%3A%E3%81%BE%E3%81%9F%E5%A6%96%E3%80%85%E5%A4%A2%E3%81%AEED%E3%81%8C%E8%A6%8B%E3%81%9F%E3%81%8F%E3%81%AA%E3%82%8B%E6%9C%AC%E3%80%82%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
 
 Pumpkin_City | 同人志预览图片
 

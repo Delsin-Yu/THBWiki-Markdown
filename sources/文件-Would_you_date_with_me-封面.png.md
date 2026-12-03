@@ -1,6 +1,6 @@
 # 文件:Would_you_date_with_me?封面.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\37\ns6%3AWould_you_date_with_me%3F%E5%B0%81%E9%9D%A2%2Epng.html -->
+<!-- source html: file/3/37/ns6%3AWould_you_date_with_me%3F%E5%B0%81%E9%9D%A2%2Epng.html -->
 
 BON_VOYAGE | 同人志封面 | 封面图片
 

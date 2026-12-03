@@ -1,6 +1,6 @@
 # 文件:Ques_Q异色ver西行寺幽幽子-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\64\ns6%3AQues_Q%E5%BC%82%E8%89%B2ver%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-2%2Ejpg.html -->
+<!-- source html: file/6/64/ns6%3AQues_Q%E5%BC%82%E8%89%B2ver%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-2%2Ejpg.html -->
 
 Ques_Q | 模型预览图片 | 西行寺幽幽子
 

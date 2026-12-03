@@ -1,6 +1,6 @@
 # 文件:THD2芙兰朵露·斯卡雷特_02_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d3\ns6%3ATHD2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B9_02_new%2Epng.html -->
+<!-- source html: file/d/d3/ns6%3ATHD2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B9_02_new%2Epng.html -->
 
 东方DOTS玩家社群
 

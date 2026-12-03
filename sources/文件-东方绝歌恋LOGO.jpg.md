@@ -1,6 +1,6 @@
 # 文件:东方绝歌恋LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6d\ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%9D%E6%AD%8C%E6%81%8BLOGO%2Ejpg.html -->
+<!-- source html: file/6/6d/ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%9D%E6%AD%8C%E6%81%8BLOGO%2Ejpg.html -->
 
 東方冴樂凜 | 活动LOGO
 

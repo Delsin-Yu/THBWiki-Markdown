@@ -1,6 +1,6 @@
 # 文件:福建THO2-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2c\ns6%3A%E7%A6%8F%E5%BB%BATHO2-1%2Ejpg.html -->
+<!-- source html: file/2/2c/ns6%3A%E7%A6%8F%E5%BB%BATHO2-1%2Ejpg.html -->
 
 白鹭风茗
 

@@ -1,6 +1,6 @@
 # 文件:THD2东风谷早苗2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\61\ns6%3ATHD2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%972%2Egif.html -->
+<!-- source html: file/6/61/ns6%3ATHD2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%972%2Egif.html -->
 
 THD2
 

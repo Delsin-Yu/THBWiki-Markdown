@@ -1,6 +1,6 @@
 # 歌词:Bad_Apple?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\f\fa\ns512%3ABad_Apple%3F.html -->
+<!-- source html: main/f/fa/ns512%3ABad_Apple%3F.html -->
 
 使用Tabber解析器标签的页面 | 使用了翻译表的页面 | 日文歌词 | 有翻译的歌词 | 歌词 | 英文歌词 | 魂音泉
 

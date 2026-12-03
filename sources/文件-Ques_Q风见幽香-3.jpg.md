@@ -1,6 +1,6 @@
 # 文件:Ques_Q风见幽香-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\85\ns6%3AQues_Q%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99-3%2Ejpg.html -->
+<!-- source html: file/8/85/ns6%3AQues_Q%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99-3%2Ejpg.html -->
 
 Ques_Q | 模型预览图片 | 风见幽香
 

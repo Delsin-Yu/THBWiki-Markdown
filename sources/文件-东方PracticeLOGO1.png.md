@@ -1,6 +1,6 @@
 # 文件:东方PracticeLOGO1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\89\ns6%3A%E4%B8%9C%E6%96%B9PracticeLOGO1%2Epng.html -->
+<!-- source html: file/8/89/ns6%3A%E4%B8%9C%E6%96%B9PracticeLOGO1%2Epng.html -->
 
 东方Practice | 活动LOGO
 

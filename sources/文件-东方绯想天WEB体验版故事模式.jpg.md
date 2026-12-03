@@ -1,6 +1,6 @@
 # 文件:东方绯想天WEB体验版故事模式.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a1\ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%AF%E6%83%B3%E5%A4%A9WEB%E4%BD%93%E9%AA%8C%E7%89%88%E6%95%85%E4%BA%8B%E6%A8%A1%E5%BC%8F%2Ejpg.html -->
+<!-- source html: file/a/a1/ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%AF%E6%83%B3%E5%A4%A9WEB%E4%BD%93%E9%AA%8C%E7%89%88%E6%95%85%E4%BA%8B%E6%A8%A1%E5%BC%8F%2Ejpg.html -->
 
 东方绯想天 | 体验版游戏截图
 

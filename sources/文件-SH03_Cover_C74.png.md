@@ -1,6 +1,6 @@
 # 文件:SH03_Cover_C74.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cc\ns6%3ASH03_Cover_C74%2Epng.html -->
+<!-- source html: file/c/cc/ns6%3ASH03_Cover_C74%2Epng.html -->
 
 幡紫龙 | 西方Project
 

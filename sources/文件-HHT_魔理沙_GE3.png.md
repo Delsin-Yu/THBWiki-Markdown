@@ -1,6 +1,6 @@
 # 文件:HHT_魔理沙_GE3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3AHHT_%E9%AD%94%E7%90%86%E6%B2%99_GE3%2Epng.html -->
+<!-- source html: file/5/5b/ns6%3AHHT_%E9%AD%94%E7%90%86%E6%B2%99_GE3%2Epng.html -->
 
 原色空間
 

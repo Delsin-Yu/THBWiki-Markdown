@@ -1,6 +1,6 @@
 # 文件:东方怀世界～TOHO_old-world5插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b3\ns6%3A%E4%B8%9C%E6%96%B9%E6%80%80%E4%B8%96%E7%95%8C%EF%BD%9ETOHO_old-world5%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/b/b3/ns6%3A%E4%B8%9C%E6%96%B9%E6%80%80%E4%B8%96%E7%95%8C%EF%BD%9ETOHO_old-world5%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 东方怀世界～TOHO_old-world
 

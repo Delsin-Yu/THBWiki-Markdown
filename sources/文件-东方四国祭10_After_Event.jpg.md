@@ -1,6 +1,6 @@
 # 文件:东方四国祭10_After_Event.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a7\ns6%3A%E4%B8%9C%E6%96%B9%E5%9B%9B%E5%9B%BD%E7%A5%AD10_After_Event%2Ejpg.html -->
+<!-- source html: file/a/a7/ns6%3A%E4%B8%9C%E6%96%B9%E5%9B%9B%E5%9B%BD%E7%A5%AD10_After_Event%2Ejpg.html -->
 
 东方四国祭
 

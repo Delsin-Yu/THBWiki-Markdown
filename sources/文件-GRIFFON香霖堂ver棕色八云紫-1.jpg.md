@@ -1,6 +1,6 @@
 # 文件:GRIFFON香霖堂ver棕色八云紫-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fb\ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E6%A3%95%E8%89%B2%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
+<!-- source html: file/f/fb/ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E6%A3%95%E8%89%B2%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
 
 GRIFFON | 八云紫 | 模型预览图片
 

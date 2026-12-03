@@ -1,6 +1,6 @@
 # 歌词:Be_the_change
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\37\ns512%3ABe_the_change.html -->
+<!-- source html: main/3/37/ns512%3ABe_the_change.html -->
 
 DiGiTAL_WiNG | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 英文歌词
 

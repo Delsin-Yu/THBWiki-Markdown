@@ -1,6 +1,6 @@
 # 文件:键山雏（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\44\ns6%3A%E9%94%AE%E5%B1%B1%E9%9B%8F%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/4/44/ns6%3A%E9%94%AE%E5%B1%B1%E9%9B%8F%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

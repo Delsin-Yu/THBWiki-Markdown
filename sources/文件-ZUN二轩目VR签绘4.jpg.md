@@ -1,6 +1,6 @@
 # 文件:ZUN二轩目VR签绘4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a5\ns6%3AZUN%E4%BA%8C%E8%BD%A9%E7%9B%AEVR%E7%AD%BE%E7%BB%984%2Ejpg.html -->
+<!-- source html: file/a/a5/ns6%3AZUN%E4%BA%8C%E8%BD%A9%E7%9B%AEVR%E7%AD%BE%E7%BB%984%2Ejpg.html -->
 
 2軒目から始まるラジオ | ZUN绘
 

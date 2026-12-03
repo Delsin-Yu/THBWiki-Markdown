@@ -1,6 +1,6 @@
 # 文件:THD2露娜·切露德2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\18\ns6%3ATHD2%E9%9C%B2%E5%A8%9C%C2%B7%E5%88%87%E9%9C%B2%E5%BE%B72%2Epng.html -->
+<!-- source html: file/1/18/ns6%3ATHD2%E9%9C%B2%E5%A8%9C%C2%B7%E5%88%87%E9%9C%B2%E5%BE%B72%2Epng.html -->
 
 东方DOTS玩家社群
 

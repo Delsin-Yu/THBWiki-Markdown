@@ -1,6 +1,6 @@
 # 文件:博丽灵梦LoV背面（Re：2）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\79\ns6%3A%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6LoV%E8%83%8C%E9%9D%A2%EF%BC%88Re%EF%BC%9A2%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/7/79/ns6%3A%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6LoV%E8%83%8C%E9%9D%A2%EF%BC%88Re%EF%BC%9A2%EF%BC%89%2Ejpg.html -->
 
 LORD_of_VERMILION | 博丽灵梦
 

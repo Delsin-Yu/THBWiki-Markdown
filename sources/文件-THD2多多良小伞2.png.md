@@ -1,6 +1,6 @@
 # 文件:THD2多多良小伞2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1f\ns6%3ATHD2%E5%A4%9A%E5%A4%9A%E8%89%AF%E5%B0%8F%E4%BC%9E2%2Epng.html -->
+<!-- source html: file/1/1f/ns6%3ATHD2%E5%A4%9A%E5%A4%9A%E8%89%AF%E5%B0%8F%E4%BC%9E2%2Epng.html -->
 
 东方DOTS玩家社群
 

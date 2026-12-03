@@ -1,6 +1,6 @@
 # 文件:U.N.オーエンの虚像预览图7.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\94\ns6%3AU%2EN%2E%E3%82%AA%E3%83%BC%E3%82%A8%E3%83%B3%E3%81%AE%E8%99%9A%E5%83%8F%E9%A2%84%E8%A7%88%E5%9B%BE7%2Ejpg.html -->
+<!-- source html: file/9/94/ns6%3AU%2EN%2E%E3%82%AA%E3%83%BC%E3%82%A8%E3%83%B3%E3%81%AE%E8%99%9A%E5%83%8F%E9%A2%84%E8%A7%88%E5%9B%BE7%2Ejpg.html -->
 
 同人志预览图片 | 骨付きフリル
 

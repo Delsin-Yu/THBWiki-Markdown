@@ -1,6 +1,6 @@
 # 文件:大空魔术cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3A%E5%A4%A7%E7%A9%BA%E9%AD%94%E6%9C%AFcover4%2Ejpg.html -->
+<!-- source html: file/3/38/ns6%3A%E5%A4%A7%E7%A9%BA%E9%AD%94%E6%9C%AFcover4%2Ejpg.html -->
 
 大空魔术 | 官方CD光盘扫图
 

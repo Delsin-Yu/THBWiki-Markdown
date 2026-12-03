@@ -1,6 +1,6 @@
 # 文件:THD2铃仙·优昙华院·因幡2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3ATHD2%E9%93%83%E4%BB%99%C2%B7%E4%BC%98%E6%98%99%E5%8D%8E%E9%99%A2%C2%B7%E5%9B%A0%E5%B9%A12%2Egif.html -->
+<!-- source html: file/4/4d/ns6%3ATHD2%E9%93%83%E4%BB%99%C2%B7%E4%BC%98%E6%98%99%E5%8D%8E%E9%99%A2%C2%B7%E5%9B%A0%E5%B9%A12%2Egif.html -->
 
 THD2
 

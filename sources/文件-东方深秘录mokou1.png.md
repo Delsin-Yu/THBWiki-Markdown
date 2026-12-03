@@ -1,6 +1,6 @@
 # 文件:东方深秘录mokou1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1e\ns6%3A%E4%B8%9C%E6%96%B9%E6%B7%B1%E7%A7%98%E5%BD%95mokou1%2Epng.html -->
+<!-- source html: file/1/1e/ns6%3A%E4%B8%9C%E6%96%B9%E6%B7%B1%E7%A7%98%E5%BD%95mokou1%2Epng.html -->
 
 东方深秘录结局图
 

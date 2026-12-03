@@ -1,6 +1,6 @@
 # 文件:andante（同人志）预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b0\ns6%3Aandante%EF%BC%88%E5%90%8C%E4%BA%BA%E5%BF%97%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/b/b0/ns6%3Aandante%EF%BC%88%E5%90%8C%E4%BA%BA%E5%BF%97%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 はるしぐれ | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:恋色屋banner2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c9\ns6%3A%E6%81%8B%E8%89%B2%E5%B1%8Bbanner2%2Ejpg.html -->
+<!-- source html: file/c/c9/ns6%3A%E6%81%8B%E8%89%B2%E5%B1%8Bbanner2%2Ejpg.html -->
 
 恋色屋 | 社团LOGO
 

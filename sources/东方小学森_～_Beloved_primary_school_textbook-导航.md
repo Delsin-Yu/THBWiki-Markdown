@@ -1,6 +1,6 @@
 # 东方小学森_～_Beloved_primary_school_textbook/导航
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\5\53\ns0%3A%E4%B8%9C%E6%96%B9%E5%B0%8F%E5%AD%A6%E6%A3%AE_%EF%BD%9E_Beloved_primary_school_textbook%2F%E5%AF%BC%E8%88%AA.html -->
+<!-- source html: main/5/53/ns0%3A%E4%B8%9C%E6%96%B9%E5%B0%8F%E5%AD%A6%E6%A3%AE_%EF%BD%9E_Beloved_primary_school_textbook%2F%E5%AF%BC%E8%88%AA.html -->
 
 导航栏模板 | 尹棱DANE
 

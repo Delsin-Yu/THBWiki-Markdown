@@ -1,6 +1,6 @@
 # 文件:sdvxiv.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8d\ns6%3Asdvxiv%2Epng.html -->
+<!-- source html: file/8/8d/ns6%3Asdvxiv%2Epng.html -->
 
 KONAMI | 游戏LOGO
 

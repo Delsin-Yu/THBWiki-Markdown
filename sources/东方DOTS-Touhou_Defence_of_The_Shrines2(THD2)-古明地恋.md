@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/古明地恋
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\e\e3\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B.html -->
+<!-- source html: main/e/e3/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B.html -->
 
 AvalonStudioOfficial
 
@@ -719,24 +719,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2爱人卡.png.md) [](./文件-THD2天狗护符.png.md) [](./文件-THD2四叶草.png.md) [](./文件-THD2思兼生命药.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2月兔幻觉兵器.png.md) [](./文件-THD2迅捷扫把.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2月面之弩.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2白楼剑.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2恶魔的乳牙.png.md)
+
 ```
 
 

@@ -1,6 +1,6 @@
 # 文件:第七届日本动漫文化高端讲座LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c7\ns6%3A%E7%AC%AC%E4%B8%83%E5%B1%8A%E6%97%A5%E6%9C%AC%E5%8A%A8%E6%BC%AB%E6%96%87%E5%8C%96%E9%AB%98%E7%AB%AF%E8%AE%B2%E5%BA%A7LOGO%2Epng.html -->
+<!-- source html: file/c/c7/ns6%3A%E7%AC%AC%E4%B8%83%E5%B1%8A%E6%97%A5%E6%9C%AC%E5%8A%A8%E6%BC%AB%E6%96%87%E5%8C%96%E9%AB%98%E7%AB%AF%E8%AE%B2%E5%BA%A7LOGO%2Epng.html -->
 
 日本动漫文化高端讲座 | 活动LOGO
 

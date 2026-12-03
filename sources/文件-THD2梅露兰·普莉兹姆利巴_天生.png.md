@@ -1,6 +1,6 @@
 # 文件:THD2梅露兰·普莉兹姆利巴_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\62\ns6%3ATHD2%E6%A2%85%E9%9C%B2%E5%85%B0%C2%B7%E6%99%AE%E8%8E%89%E5%85%B9%E5%A7%86%E5%88%A9%E5%B7%B4_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/6/62/ns6%3ATHD2%E6%A2%85%E9%9C%B2%E5%85%B0%C2%B7%E6%99%AE%E8%8E%89%E5%85%B9%E5%A7%86%E5%88%A9%E5%B7%B4_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

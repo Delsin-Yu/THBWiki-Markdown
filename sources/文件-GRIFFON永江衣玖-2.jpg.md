@@ -1,6 +1,6 @@
 # 文件:GRIFFON永江衣玖-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7b\ns6%3AGRIFFON%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96-2%2Ejpg.html -->
+<!-- source html: file/7/7b/ns6%3AGRIFFON%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 永江衣玖
 

@@ -1,6 +1,6 @@
 # 文件:T's_System十六夜咲夜-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\02\ns6%3AT%27s_System%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-3%2Ejpg.html -->
+<!-- source html: file/0/02/ns6%3AT%27s_System%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-3%2Ejpg.html -->
 
 T's_System | 十六夜咲夜 | 模型预览图片
 

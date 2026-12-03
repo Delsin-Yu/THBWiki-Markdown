@@ -1,6 +1,6 @@
 # 歌词:Cirno,Q?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\2\25\ns512%3ACirno%2CQ%3F.html -->
+<!-- source html: main/2/25/ns512%3ACirno%2CQ%3F.html -->
 
 使用了翻译表的页面 | 凋叶棕 | 日文歌词 | 有翻译的歌词 | 歌词
 

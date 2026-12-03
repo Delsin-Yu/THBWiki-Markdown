@@ -1,6 +1,6 @@
 # 东方收获祭_Touhou_Harverst_Festival
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\41\ns0%3A%E4%B8%9C%E6%96%B9%E6%94%B6%E8%8E%B7%E7%A5%AD_Touhou_Harverst_Festival.html -->
+<!-- source html: main/4/41/ns0%3A%E4%B8%9C%E6%96%B9%E6%94%B6%E8%8E%B7%E7%A5%AD_Touhou_Harverst_Festival.html -->
 
 成都THONLY 在 中国成都 举办的  东方同人展会活动，目前共举办了8届
 

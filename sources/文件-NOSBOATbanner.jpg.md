@@ -1,6 +1,6 @@
 # 文件:NOSBOATbanner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0a\ns6%3ANOSBOATbanner%2Ejpg.html -->
+<!-- source html: file/0/0a/ns6%3ANOSBOATbanner%2Ejpg.html -->
 
 NOSBOAT | 社团LOGO
 

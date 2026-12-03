@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土芙兰朵露·斯卡蕾特-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b9\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-3%2Ejpg.html -->
+<!-- source html: file/b/b9/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-3%2Ejpg.html -->
 
 Good_Smile_Company | 模型预览图片 | 芙兰朵露·斯卡蕾特
 

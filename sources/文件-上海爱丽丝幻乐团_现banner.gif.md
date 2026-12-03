@@ -1,6 +1,6 @@
 # 文件:上海爱丽丝幻乐团_现banner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b5\ns6%3A%E4%B8%8A%E6%B5%B7%E7%88%B1%E4%B8%BD%E4%B8%9D%E5%B9%BB%E4%B9%90%E5%9B%A2_%E7%8E%B0banner%2Egif.html -->
+<!-- source html: file/b/b5/ns6%3A%E4%B8%8A%E6%B5%B7%E7%88%B1%E4%B8%BD%E4%B8%9D%E5%B9%BB%E4%B9%90%E5%9B%A2_%E7%8E%B0banner%2Egif.html -->
 
 上海爱丽丝幻乐团 | 幻乐团官网
 

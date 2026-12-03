@@ -1,6 +1,6 @@
 # 文件:永夜抄慧音EX面SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\56\ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E6%85%A7%E9%9F%B3EX%E9%9D%A2SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/5/56/ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E6%85%A7%E9%9F%B3EX%E9%9D%A2SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方永夜抄
 

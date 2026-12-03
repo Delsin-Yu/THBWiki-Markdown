@@ -1,6 +1,6 @@
 # 文件:东方想七日LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d4\ns6%3A%E4%B8%9C%E6%96%B9%E6%83%B3%E4%B8%83%E6%97%A5LOGO%2Epng.html -->
+<!-- source html: file/d/d4/ns6%3A%E4%B8%9C%E6%96%B9%E6%83%B3%E4%B8%83%E6%97%A5LOGO%2Epng.html -->
 
 东方想七日 | 活动LOGO
 

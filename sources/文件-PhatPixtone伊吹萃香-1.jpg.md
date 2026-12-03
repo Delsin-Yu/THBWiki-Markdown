@@ -1,6 +1,6 @@
 # 文件:PhatPixtone伊吹萃香-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ac\ns6%3APhatPixtone%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99-1%2Ejpg.html -->
+<!-- source html: file/a/ac/ns6%3APhatPixtone%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99-1%2Ejpg.html -->
 
 Phat | 伊吹萃香 | 模型预览图片
 

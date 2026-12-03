@@ -1,6 +1,6 @@
 # 文件:clear_quartz_banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\98\ns6%3Aclear_quartz_banner%2Ejpg.html -->
+<!-- source html: file/9/98/ns6%3Aclear_quartz_banner%2Ejpg.html -->
 
 clear_quartz | 社团LOGO
 

@@ -1,6 +1,6 @@
 # sig＊
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b1\ns0%3Asig%EF%BC%8A.html -->
+<!-- source html: main/b/b1/ns0%3Asig%EF%BC%8A.html -->
 
 现实人物
 
@@ -9,7 +9,7 @@
 
 ## 基本信息
 
-<table><tbody><tr><th colspan="3">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> sig* <span style="font-size:90%;">（识别名：sig＊）</span></td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;"><a href="./groovin'_bullets.md" title="groovin&#39; bullets">groovin' bullets</a></div></td></tr><tr><td class="label"><b>职位</b></td><td>编曲，演唱，作词</td></tr><tr><td class="label"><b>官网页面</b></td><td><a rel="nofollow" class="external free" href="http://grvn-blts.jugem.jp/">http://grvn-blts.jugem.jp/</a></td></tr><tr><td class="label"><b>个人页面</b></td><td><table border="0" cellspacing="0" cellpadding="0"></table></td></tr></tbody></table>
+<table><tbody><tr><th colspan="2">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> sig* <span style="font-size:90%;">（识别名：sig＊）</span></td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;"><a href="./groovin'_bullets.md" title="groovin&#39; bullets">groovin' bullets</a></div></td></tr><tr><td class="label"><b>职位</b></td><td>编曲，演唱，作词</td></tr><tr><td class="label"><b>官网页面</b></td><td><a rel="nofollow" class="external free" href="http://grvn-blts.jugem.jp/">http://grvn-blts.jugem.jp/</a></td></tr><tr><td class="label"><b>个人页面</b></td><td><table border="0" cellspacing="0" cellpadding="0"></table></td></tr></tbody></table>
 
 sig＊（人物） - 现实人物
 

@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/琪露诺
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\d7\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E7%90%AA%E9%9C%B2%E8%AF%BA.html -->
+<!-- source html: main/d/d7/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E7%90%AA%E9%9C%B2%E8%AF%BA.html -->
 
 AvalonStudioOfficial
 
@@ -715,24 +715,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2鬼天王腰带.png.md) [](./文件-THD2衰人卡.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2雾雨魔力瓶.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2很值钱的礼物.png.md) [](./文件-THD2闪耀的宝玉.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2奇迹之星.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2念缚灵的船勾.png.md) [](./文件-THD2元素秘法石.png.md) [](./文件-THD2十字架.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2花之领主阳伞.png.md) [](./文件-THD2花毒的连衣裙.png.md) [](./文件-THD2真澄之镜.png.md) [](./文件-THD2死神之大镰刀.png.md) [](./文件-THD2八云间隙发生器.png.md) [](./文件-THD2红魔火箭1级.png.md) [](./文件-THD2速融的核聚变棒.png.md)
+
 ```
 
 

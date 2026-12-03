@@ -1,6 +1,6 @@
 # 文件:苍天之雪banne4.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c8\ns6%3A%E8%8B%8D%E5%A4%A9%E4%B9%8B%E9%9B%AAbanne4%2Egif.html -->
+<!-- source html: file/c/c8/ns6%3A%E8%8B%8D%E5%A4%A9%E4%B9%8B%E9%9B%AAbanne4%2Egif.html -->
 
 社团LOGO | 苍天之雪
 

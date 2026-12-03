@@ -1,6 +1,6 @@
 # 東方奇界泉_～_Adventures_in_Inferno./博丽灵梦
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\1e\ns0%3A%E6%9D%B1%E6%96%B9%E5%A5%87%E7%95%8C%E6%B3%89_%EF%BD%9E_Adventures_in_Inferno%2E%2F%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6.html -->
+<!-- source html: main/1/1e/ns0%3A%E6%9D%B1%E6%96%B9%E5%A5%87%E7%95%8C%E6%B3%89_%EF%BD%9E_Adventures_in_Inferno%2E%2F%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6.html -->
 
 スタジオネネム | 使用了翻译表的页面
 
@@ -68,7 +68,7 @@
 
 ## Ending No. 01
 
-- <font color="Red"> **剧透提示:  *以下内容包含详细故事情节，请自行决定是否继续阅读* ** </font>
+- <font color="Red"> **剧透提示:  *以下内容包含详细故事情节，请自行决定是否继续阅读*** </font>
 
 
 

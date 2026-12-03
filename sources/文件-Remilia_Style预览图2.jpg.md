@@ -1,6 +1,6 @@
 # 文件:Remilia_Style预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\05\ns6%3ARemilia_Style%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/0/05/ns6%3ARemilia_Style%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 Cardenal | 同人志预览图片
 

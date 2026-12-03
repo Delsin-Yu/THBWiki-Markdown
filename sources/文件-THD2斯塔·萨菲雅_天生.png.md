@@ -1,6 +1,6 @@
 # 文件:THD2斯塔·萨菲雅_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\24\ns6%3ATHD2%E6%96%AF%E5%A1%94%C2%B7%E8%90%A8%E8%8F%B2%E9%9B%85_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/2/24/ns6%3ATHD2%E6%96%AF%E5%A1%94%C2%B7%E8%90%A8%E8%8F%B2%E9%9B%85_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

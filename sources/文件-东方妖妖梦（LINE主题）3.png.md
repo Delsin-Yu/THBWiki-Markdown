@@ -1,6 +1,6 @@
 # 文件:东方妖妖梦（LINE主题）3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\09\ns6%3A%E4%B8%9C%E6%96%B9%E5%A6%96%E5%A6%96%E6%A2%A6%EF%BC%88LINE%E4%B8%BB%E9%A2%98%EF%BC%893%2Epng.html -->
+<!-- source html: file/0/09/ns6%3A%E4%B8%9C%E6%96%B9%E5%A6%96%E5%A6%96%E6%A2%A6%EF%BC%88LINE%E4%B8%BB%E9%A2%98%EF%BC%893%2Epng.html -->
 
 东方Project官方LINE主题
 

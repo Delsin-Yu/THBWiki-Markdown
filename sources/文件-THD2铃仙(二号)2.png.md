@@ -1,6 +1,6 @@
 # 文件:THD2铃仙(二号)2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8b\ns6%3ATHD2%E9%93%83%E4%BB%99%28%E4%BA%8C%E5%8F%B7%292%2Epng.html -->
+<!-- source html: file/8/8b/ns6%3ATHD2%E9%93%83%E4%BB%99%28%E4%BA%8C%E5%8F%B7%292%2Epng.html -->
 
 AvalonStudioOfficial | THD2
 

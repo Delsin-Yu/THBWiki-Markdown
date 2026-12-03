@@ -1,6 +1,6 @@
 # 文件:东方桃园宫be03b.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a7\ns6%3A%E4%B8%9C%E6%96%B9%E6%A1%83%E5%9B%AD%E5%AE%ABbe03b%2Epng.html -->
+<!-- source html: file/a/a7/ns6%3A%E4%B8%9C%E6%96%B9%E6%A1%83%E5%9B%AD%E5%AE%ABbe03b%2Epng.html -->
 
 東方邪星章製作チーム
 

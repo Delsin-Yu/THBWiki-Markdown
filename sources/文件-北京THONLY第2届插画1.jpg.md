@@ -1,6 +1,6 @@
 # 文件:北京THONLY第2届插画1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f2\ns6%3A%E5%8C%97%E4%BA%ACTHONLY%E7%AC%AC2%E5%B1%8A%E6%8F%92%E7%94%BB1%2Ejpg.html -->
+<!-- source html: file/f/f2/ns6%3A%E5%8C%97%E4%BA%ACTHONLY%E7%AC%AC2%E5%B1%8A%E6%8F%92%E7%94%BB1%2Ejpg.html -->
 
 京华万象展
 

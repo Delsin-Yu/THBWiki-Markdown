@@ -1,6 +1,6 @@
 # 文件:THD2风见幽香_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\75\ns6%3ATHD2%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/7/75/ns6%3ATHD2%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 AvalonStudioOfficial
 

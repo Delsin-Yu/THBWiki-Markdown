@@ -1,6 +1,6 @@
 # 文件:广西THO01场刊-正面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e6\ns6%3A%E5%B9%BF%E8%A5%BFTHO01%E5%9C%BA%E5%88%8A-%E6%AD%A3%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/e/e6/ns6%3A%E5%B9%BF%E8%A5%BFTHO01%E5%9C%BA%E5%88%8A-%E6%AD%A3%E9%9D%A2%2Ejpg.html -->
 
 幻想桂风颂
 

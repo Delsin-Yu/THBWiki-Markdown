@@ -1,6 +1,6 @@
 # 文件:GRIFFON蕾米莉亚·斯卡蕾特-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c3\ns6%3AGRIFFON%E8%95%BE%E7%B1%B3%E8%8E%89%E4%BA%9A%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-2%2Ejpg.html -->
+<!-- source html: file/c/c3/ns6%3AGRIFFON%E8%95%BE%E7%B1%B3%E8%8E%89%E4%BA%9A%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 蕾米莉亚·斯卡蕾特
 

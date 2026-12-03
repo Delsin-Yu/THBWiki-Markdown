@@ -1,6 +1,6 @@
 # 文件:U.N._Owen_Was_Hero?.mp3
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1a\ns6%3AU%2EN%2E_Owen_Was_Hero%3F%2Emp3.html -->
+<!-- source html: file/1/1a/ns6%3AU%2EN%2E_Owen_Was_Hero%3F%2Emp3.html -->
 
 U.N.OWEN就是她吗？
 

@@ -1,6 +1,6 @@
 # THBWiki:关于
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\other\6\6d\ns4%3A%E5%85%B3%E4%BA%8E.html -->
+<!-- source html: other/6/6d/ns4%3A%E5%85%B3%E4%BA%8E.html -->
 
 TBSGroup | THB系列站点
 
@@ -59,6 +59,7 @@ TBSGroup | THB系列站点
 
 ```
  *注：东方指[上海爱丽丝幻乐团](./上海爱丽丝幻乐团.md) 的系列作品 [东方Project](./东方Project.md) 及各类二次创作* 
+
 ```
 
 - THBWiki（thwiki.cc）是由TBSGroup在2012年3月16日正式建立的。

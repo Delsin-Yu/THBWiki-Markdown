@@ -1,6 +1,6 @@
 # 文件:东方绯想天WEB体验版菜单画面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2e\ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%AF%E6%83%B3%E5%A4%A9WEB%E4%BD%93%E9%AA%8C%E7%89%88%E8%8F%9C%E5%8D%95%E7%94%BB%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/2/2e/ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%AF%E6%83%B3%E5%A4%A9WEB%E4%BD%93%E9%AA%8C%E7%89%88%E8%8F%9C%E5%8D%95%E7%94%BB%E9%9D%A2%2Ejpg.html -->
 
 东方绯想天 | 体验版游戏截图
 

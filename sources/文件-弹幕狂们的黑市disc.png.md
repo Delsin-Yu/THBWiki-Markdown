@@ -1,6 +1,6 @@
 # 文件:弹幕狂们的黑市disc.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\71\ns6%3A%E5%BC%B9%E5%B9%95%E7%8B%82%E4%BB%AC%E7%9A%84%E9%BB%91%E5%B8%82disc%2Epng.html -->
+<!-- source html: file/7/71/ns6%3A%E5%BC%B9%E5%B9%95%E7%8B%82%E4%BB%AC%E7%9A%84%E9%BB%91%E5%B8%82disc%2Epng.html -->
 
 官方游戏光盘扫图 | 弹幕狂们的黑市
 

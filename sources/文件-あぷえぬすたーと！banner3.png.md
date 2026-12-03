@@ -1,6 +1,6 @@
 # 文件:あぷえぬすたーと！banner3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e2\ns6%3A%E3%81%82%E3%81%B7%E3%81%88%E3%81%AC%E3%81%99%E3%81%9F%E3%83%BC%E3%81%A8%EF%BC%81banner3%2Epng.html -->
+<!-- source html: file/e/e2/ns6%3A%E3%81%82%E3%81%B7%E3%81%88%E3%81%AC%E3%81%99%E3%81%9F%E3%83%BC%E3%81%A8%EF%BC%81banner3%2Epng.html -->
 
 あぷえぬすたーと！ | 社团LOGO
 

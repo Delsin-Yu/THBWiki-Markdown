@@ -1,6 +1,6 @@
 # 文件:东方心绮楼booklet6.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\06\ns6%3A%E4%B8%9C%E6%96%B9%E5%BF%83%E7%BB%AE%E6%A5%BCbooklet6%2Ejpg.html -->
+<!-- source html: file/0/06/ns6%3A%E4%B8%9C%E6%96%B9%E5%BF%83%E7%BB%AE%E6%A5%BCbooklet6%2Ejpg.html -->
 
 东方心绮楼 | 官方游戏光盘扫图
 

@@ -1,6 +1,6 @@
 # 文件:Treasure_Banquet！！Banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a6\ns6%3ATreasure_Banquet%EF%BC%81%EF%BC%81Banner%2Epng.html -->
+<!-- source html: file/a/a6/ns6%3ATreasure_Banquet%EF%BC%81%EF%BC%81Banner%2Epng.html -->
 
 Treasure_Party！ | 活动Banner
 

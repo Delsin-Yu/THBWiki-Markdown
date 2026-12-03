@@ -1,6 +1,6 @@
 # 文件:The_Origins插画2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a4\ns6%3AThe_Origins%E6%8F%92%E7%94%BB2%2Ejpg.html -->
+<!-- source html: file/a/a4/ns6%3AThe_Origins%E6%8F%92%E7%94%BB2%2Ejpg.html -->
 
 The_Origins
 

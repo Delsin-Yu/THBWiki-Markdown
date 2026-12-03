@@ -1,6 +1,6 @@
 # 文件:東方華想神月_Sideseal.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\54\ns6%3A%E6%9D%B1%E6%96%B9%E8%8F%AF%E6%83%B3%E7%A5%9E%E6%9C%88_Sideseal%2Ejpg.html -->
+<!-- source html: file/5/54/ns6%3A%E6%9D%B1%E6%96%B9%E8%8F%AF%E6%83%B3%E7%A5%9E%E6%9C%88_Sideseal%2Ejpg.html -->
 
 同人专辑预览图片 | 舞风
 

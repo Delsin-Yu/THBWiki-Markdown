@@ -1,6 +1,6 @@
 # 文件:天津THO-蓬莱月幻想1插画.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\02\ns6%3A%E5%A4%A9%E6%B4%A5THO-%E8%93%AC%E8%8E%B1%E6%9C%88%E5%B9%BB%E6%83%B31%E6%8F%92%E7%94%BB%2Epng.html -->
+<!-- source html: file/0/02/ns6%3A%E5%A4%A9%E6%B4%A5THO-%E8%93%AC%E8%8E%B1%E6%9C%88%E5%B9%BB%E6%83%B31%E6%8F%92%E7%94%BB%2Epng.html -->
 
 蓬莱月幻想
 

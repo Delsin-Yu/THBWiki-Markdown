@@ -1,6 +1,6 @@
 # 文件:Nami_Haven／埴安神袿姬立牌预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0c\ns6%3ANami_Haven%EF%BC%8F%E5%9F%B4%E5%AE%89%E7%A5%9E%E8%A2%BF%E5%A7%AC%E7%AB%8B%E7%89%8C%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/0/0c/ns6%3ANami_Haven%EF%BC%8F%E5%9F%B4%E5%AE%89%E7%A5%9E%E8%A2%BF%E5%A7%AC%E7%AB%8B%E7%89%8C%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 Nami_Haven | 周边预览图片
 

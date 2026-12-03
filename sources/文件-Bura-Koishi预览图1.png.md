@@ -1,6 +1,6 @@
 # 文件:Bura-Koishi预览图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8f\ns6%3ABura-Koishi%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/8/8f/ns6%3ABura-Koishi%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
 
 IMINIC | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土射命丸文-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ac\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-1%2Ejpg.html -->
+<!-- source html: file/a/ac/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-1%2Ejpg.html -->
 
 Good_Smile_Company | 射命丸文 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:东方LiveParty插画CP28.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\13\ns6%3A%E4%B8%9C%E6%96%B9LiveParty%E6%8F%92%E7%94%BBCP28%2Ejpg.html -->
+<!-- source html: file/1/13/ns6%3A%E4%B8%9C%E6%96%B9LiveParty%E6%8F%92%E7%94%BBCP28%2Ejpg.html -->
 
 东方LiveParty
 

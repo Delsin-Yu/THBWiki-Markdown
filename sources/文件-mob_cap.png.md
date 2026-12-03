@@ -1,6 +1,6 @@
 # 文件:mob_cap.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\07\ns6%3Amob_cap%2Epng.html -->
+<!-- source html: file/0/07/ns6%3Amob_cap%2Epng.html -->
 
 玛艾露贝莉·赫恩
 

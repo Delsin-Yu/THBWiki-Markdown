@@ -1,6 +1,6 @@
 # 文件:Gift博丽灵梦-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b7\ns6%3AGift%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-2%2Ejpg.html -->
+<!-- source html: file/b/b7/ns6%3AGift%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-2%2Ejpg.html -->
 
 GIFT | 博丽灵梦 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:Comic_Market_LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d8\ns6%3AComic_Market_LOGO%2Epng.html -->
+<!-- source html: file/d/d8/ns6%3AComic_Market_LOGO%2Epng.html -->
 
 Comic_Market | 活动LOGO
 

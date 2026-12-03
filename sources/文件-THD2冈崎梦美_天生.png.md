@@ -1,6 +1,6 @@
 # 文件:THD2冈崎梦美_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b8\ns6%3ATHD2%E5%86%88%E5%B4%8E%E6%A2%A6%E7%BE%8E_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/b/b8/ns6%3ATHD2%E5%86%88%E5%B4%8E%E6%A2%A6%E7%BE%8E_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 AvalonStudioOfficial
 

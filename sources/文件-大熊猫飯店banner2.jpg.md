@@ -1,6 +1,6 @@
 # 文件:大熊猫飯店banner2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5f\ns6%3A%E5%A4%A7%E7%86%8A%E7%8C%AB%E9%A3%AF%E5%BA%97banner2%2Ejpg.html -->
+<!-- source html: file/5/5f/ns6%3A%E5%A4%A7%E7%86%8A%E7%8C%AB%E9%A3%AF%E5%BA%97banner2%2Ejpg.html -->
 
 大熊猫飯店 | 社团LOGO
 

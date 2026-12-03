@@ -1,6 +1,6 @@
 # 文件:やる気Magic!预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\60\ns6%3A%E3%82%84%E3%82%8B%E6%B0%97Magic%21%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/6/60/ns6%3A%E3%82%84%E3%82%8B%E6%B0%97Magic%21%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 ねこのさけごと | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:RWS_Tarot_01_Magician.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\62\ns6%3ARWS_Tarot_01_Magician%2Ejpg.html -->
+<!-- source html: file/6/62/ns6%3ARWS_Tarot_01_Magician%2Ejpg.html -->
 
 萨丽爱尔
 

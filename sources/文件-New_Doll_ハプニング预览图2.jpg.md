@@ -1,6 +1,6 @@
 # 文件:New_Doll_ハプニング预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\24\ns6%3ANew_Doll_%E3%83%8F%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/2/24/ns6%3ANew_Doll_%E3%83%8F%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 ランダムランド | 同人志预览图片
 

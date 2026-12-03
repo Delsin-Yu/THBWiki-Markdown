@@ -1,6 +1,6 @@
 # 文件:Dearest（ひとみしり）预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c2\ns6%3ADearest%EF%BC%88%E3%81%B2%E3%81%A8%E3%81%BF%E3%81%97%E3%82%8A%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/c/c2/ns6%3ADearest%EF%BC%88%E3%81%B2%E3%81%A8%E3%81%BF%E3%81%97%E3%82%8A%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 ひとみしり | 同人志预览图片
 

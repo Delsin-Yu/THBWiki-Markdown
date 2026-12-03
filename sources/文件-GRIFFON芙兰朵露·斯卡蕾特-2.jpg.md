@@ -1,6 +1,6 @@
 # 文件:GRIFFON芙兰朵露·斯卡蕾特-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7f\ns6%3AGRIFFON%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-2%2Ejpg.html -->
+<!-- source html: file/7/7f/ns6%3AGRIFFON%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 芙兰朵露·斯卡蕾特
 

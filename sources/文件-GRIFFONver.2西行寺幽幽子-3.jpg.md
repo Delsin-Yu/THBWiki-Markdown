@@ -1,6 +1,6 @@
 # 文件:GRIFFONver.2西行寺幽幽子-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8f\ns6%3AGRIFFONver%2E2%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-3%2Ejpg.html -->
+<!-- source html: file/8/8f/ns6%3AGRIFFONver%2E2%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-3%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 西行寺幽幽子
 

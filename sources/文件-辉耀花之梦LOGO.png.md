@@ -1,11 +1,12 @@
 # 文件:辉耀花之梦LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f7\ns6%3A%E8%BE%89%E8%80%80%E8%8A%B1%E4%B9%8B%E6%A2%A6LOGO%2Epng.html -->
+<!-- source html: file/f/f7/ns6%3A%E8%BE%89%E8%80%80%E8%8A%B1%E4%B9%8B%E6%A2%A6LOGO%2Epng.html -->
 
 活动LOGO | 辉耀花之梦
 
 ```
 源地址：[[1]](http://ghy.html.xdomain.jp:80/img/title.png)
+
 ```
 
 

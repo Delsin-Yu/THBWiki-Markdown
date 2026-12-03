@@ -1,6 +1,6 @@
 # 文件:なにもない夜_Nothing_Night预览图4.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a1\ns6%3A%E3%81%AA%E3%81%AB%E3%82%82%E3%81%AA%E3%81%84%E5%A4%9C_Nothing_Night%E9%A2%84%E8%A7%88%E5%9B%BE4%2Epng.html -->
+<!-- source html: file/a/a1/ns6%3A%E3%81%AA%E3%81%AB%E3%82%82%E3%81%AA%E3%81%84%E5%A4%9C_Nothing_Night%E9%A2%84%E8%A7%88%E5%9B%BE4%2Epng.html -->
 
 airdrop | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:灵异传未使用EX关卡2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ac\ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E6%9C%AA%E4%BD%BF%E7%94%A8EX%E5%85%B3%E5%8D%A12%2Epng.html -->
+<!-- source html: file/a/ac/ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E6%9C%AA%E4%BD%BF%E7%94%A8EX%E5%85%B3%E5%8D%A12%2Epng.html -->
 
 东方灵异传
 

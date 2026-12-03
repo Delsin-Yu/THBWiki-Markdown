@@ -1,6 +1,6 @@
 # 文件:GRIFFON梅蒂欣·梅兰可莉-9.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9e\ns6%3AGRIFFON%E6%A2%85%E8%92%82%E6%AC%A3%C2%B7%E6%A2%85%E5%85%B0%E5%8F%AF%E8%8E%89-9%2Ejpg.html -->
+<!-- source html: file/9/9e/ns6%3AGRIFFON%E6%A2%85%E8%92%82%E6%AC%A3%C2%B7%E6%A2%85%E5%85%B0%E5%8F%AF%E8%8E%89-9%2Ejpg.html -->
 
 GRIFFON | 梅蒂欣·梅兰可莉 | 模型预览图片
 

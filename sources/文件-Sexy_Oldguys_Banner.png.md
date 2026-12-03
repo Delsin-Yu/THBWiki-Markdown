@@ -1,16 +1,12 @@
 # 文件:Sexy_Oldguys_Banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\11\ns6%3ASexy_Oldguys_Banner%2Epng.html -->
+<!-- source html: file/1/11/ns6%3ASexy_Oldguys_Banner%2Epng.html -->
 
 Sexy_Oldguys | 社团LOGO
 
   
 Sexy Oldguys Banner
   
-
-
-
-
 
 ---
 

@@ -1,6 +1,6 @@
 # 信取Coro
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\73\ns0%3A%E4%BF%A1%E5%8F%96Coro.html -->
+<!-- source html: main/7/73/ns0%3A%E4%BF%A1%E5%8F%96Coro.html -->
 
 二次同人角色
 

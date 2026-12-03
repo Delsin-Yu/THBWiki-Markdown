@@ -1,6 +1,6 @@
 # 文件:Merry_Mellow／咖啡厅联动风亚克力_主角组篇预览图2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\93\ns6%3AMerry_Mellow%EF%BC%8F%E5%92%96%E5%95%A1%E5%8E%85%E8%81%94%E5%8A%A8%E9%A3%8E%E4%BA%9A%E5%85%8B%E5%8A%9B_%E4%B8%BB%E8%A7%92%E7%BB%84%E7%AF%87%E9%A2%84%E8%A7%88%E5%9B%BE2%2Epng.html -->
+<!-- source html: file/9/93/ns6%3AMerry_Mellow%EF%BC%8F%E5%92%96%E5%95%A1%E5%8E%85%E8%81%94%E5%8A%A8%E9%A3%8E%E4%BA%9A%E5%85%8B%E5%8A%9B_%E4%B8%BB%E8%A7%92%E7%BB%84%E7%AF%87%E9%A2%84%E8%A7%88%E5%9B%BE2%2Epng.html -->
 
 Merry_Mellow | 周边预览图片
 

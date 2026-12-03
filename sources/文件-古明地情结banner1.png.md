@@ -1,6 +1,6 @@
 # 文件:古明地情结banner1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fa\ns6%3A%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%83%85%E7%BB%93banner1%2Epng.html -->
+<!-- source html: file/f/fa/ns6%3A%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%83%85%E7%BB%93banner1%2Epng.html -->
 
 古明地情结 | 活动Banner
 

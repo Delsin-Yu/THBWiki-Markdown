@@ -1,6 +1,6 @@
 # Tail_Fin_Slap
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\e\ec\ns0%3ATail_Fin_Slap.html -->
+<!-- source html: main/e/ec/ns0%3ATail_Fin_Slap.html -->
 
 官方符卡
 

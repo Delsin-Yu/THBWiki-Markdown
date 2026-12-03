@@ -1,6 +1,6 @@
 # 东方文花帖（书籍）/附属CD
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\78\ns0%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96%EF%BC%88%E4%B9%A6%E7%B1%8D%EF%BC%89%2F%E9%99%84%E5%B1%9ECD.html -->
+<!-- source html: main/7/78/ns0%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96%EF%BC%88%E4%B9%A6%E7%B1%8D%EF%BC%89%2F%E9%99%84%E5%B1%9ECD.html -->
 
 官方专辑
 

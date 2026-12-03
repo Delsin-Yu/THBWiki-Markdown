@@ -1,6 +1,6 @@
 # 文件:东方凭依华体验版disc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2b\ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8E%E4%BD%93%E9%AA%8C%E7%89%88disc%2Ejpg.html -->
+<!-- source html: file/2/2b/ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8E%E4%BD%93%E9%AA%8C%E7%89%88disc%2Ejpg.html -->
 
 东方凭依华 | 官方游戏体验版光盘扫图
 

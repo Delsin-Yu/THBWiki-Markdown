@@ -1,6 +1,6 @@
 # 文件:花映塚幽香SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\91\ns6%3A%E8%8A%B1%E6%98%A0%E5%A1%9A%E5%B9%BD%E9%A6%99SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/9/91/ns6%3A%E8%8A%B1%E6%98%A0%E5%A1%9A%E5%B9%BD%E9%A6%99SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方花映塚
 

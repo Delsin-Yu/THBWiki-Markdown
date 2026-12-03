@@ -1,6 +1,6 @@
 # 文件:夜宝皇京（N站视频）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b7\ns6%3A%E5%A4%9C%E5%AE%9D%E7%9A%87%E4%BA%AC%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/b/b7/ns6%3A%E5%A4%9C%E5%AE%9D%E7%9A%87%E4%BA%AC%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
 
 夜宝皇京 | 東方宝天京制作委员会
 

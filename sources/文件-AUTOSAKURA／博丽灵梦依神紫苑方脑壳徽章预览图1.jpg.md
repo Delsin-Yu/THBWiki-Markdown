@@ -1,6 +1,6 @@
 # 文件:AUTOSAKURA／博丽灵梦依神紫苑方脑壳徽章预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e8\ns6%3AAUTOSAKURA%EF%BC%8F%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%E4%BE%9D%E7%A5%9E%E7%B4%AB%E8%8B%91%E6%96%B9%E8%84%91%E5%A3%B3%E5%BE%BD%E7%AB%A0%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/e8/ns6%3AAUTOSAKURA%EF%BC%8F%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%E4%BE%9D%E7%A5%9E%E7%B4%AB%E8%8B%91%E6%96%B9%E8%84%91%E5%A3%B3%E5%BE%BD%E7%AB%A0%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 AUTOSAKURA | 周边预览图片
 

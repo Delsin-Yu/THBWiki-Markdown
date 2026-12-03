@@ -1,6 +1,6 @@
 # 文件:TBSGroup_logo_（标准）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\23\ns6%3ATBSGroup_logo_%EF%BC%88%E6%A0%87%E5%87%86%EF%BC%89%2Epng.html -->
+<!-- source html: file/2/23/ns6%3ATBSGroup_logo_%EF%BC%88%E6%A0%87%E5%87%86%EF%BC%89%2Epng.html -->
 
 TBSGroup
 

@@ -1,6 +1,6 @@
 # 文件:Chara☆Mel_Vol.1读者赠品彩纸2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\62\ns6%3AChara%E2%98%86Mel_Vol%2E1%E8%AF%BB%E8%80%85%E8%B5%A0%E5%93%81%E5%BD%A9%E7%BA%B82%2Ejpg.html -->
+<!-- source html: file/6/62/ns6%3AChara%E2%98%86Mel_Vol%2E1%E8%AF%BB%E8%80%85%E8%B5%A0%E5%93%81%E5%BD%A9%E7%BA%B82%2Ejpg.html -->
 
 Chara☆Mel | 赠品彩纸
 

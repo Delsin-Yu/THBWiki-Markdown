@@ -1,6 +1,6 @@
 # 文件:Boundary_Satellite_Cafe／イベントロゴ／カップホルダー实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\22\ns6%3ABoundary_Satellite_Cafe%EF%BC%8F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%AD%E3%82%B4%EF%BC%8F%E3%82%AB%E3%83%83%E3%83%97%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/2/22/ns6%3ABoundary_Satellite_Cafe%EF%BC%8F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%AD%E3%82%B4%EF%BC%8F%E3%82%AB%E3%83%83%E3%83%97%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 Boundary_Satellite_Cafe | 周边预览图片
 

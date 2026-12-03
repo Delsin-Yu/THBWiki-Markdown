@@ -1,6 +1,6 @@
 # 文件:东方幻想乡Congratulations魔理沙H.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5d\ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E4%B9%A1Congratulations%E9%AD%94%E7%90%86%E6%B2%99H%2Epng.html -->
+<!-- source html: file/5/5d/ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E4%B9%A1Congratulations%E9%AD%94%E7%90%86%E6%B2%99H%2Epng.html -->
 
 东方幻想乡结局图
 

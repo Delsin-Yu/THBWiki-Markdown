@@ -1,6 +1,6 @@
 # 文件:カクテルProject预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5a\ns6%3A%E3%82%AB%E3%82%AF%E3%83%86%E3%83%ABProject%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/5/5a/ns6%3A%E3%82%AB%E3%82%AF%E3%83%86%E3%83%ABProject%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人志预览图片 | 梅之小町
 

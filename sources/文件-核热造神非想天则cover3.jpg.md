@@ -1,6 +1,6 @@
 # 文件:核热造神非想天则cover3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e4\ns6%3A%E6%A0%B8%E7%83%AD%E9%80%A0%E7%A5%9E%E9%9D%9E%E6%83%B3%E5%A4%A9%E5%88%99cover3%2Ejpg.html -->
+<!-- source html: file/e/e4/ns6%3A%E6%A0%B8%E7%83%AD%E9%80%A0%E7%A5%9E%E9%9D%9E%E6%83%B3%E5%A4%A9%E5%88%99cover3%2Ejpg.html -->
 
 官方CD光盘扫图 | 核热造神非想天则
 

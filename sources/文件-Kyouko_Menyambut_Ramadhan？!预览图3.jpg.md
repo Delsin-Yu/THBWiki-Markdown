@@ -1,6 +1,6 @@
 # 文件:Kyouko_Menyambut_Ramadhan？!预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dd\ns6%3AKyouko_Menyambut_Ramadhan%EF%BC%9F%21%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/d/dd/ns6%3AKyouko_Menyambut_Ramadhan%EF%BC%9F%21%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 Duodesimal | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:Le04PreschoolTeamHazeEnding3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2f\ns6%3ALe04PreschoolTeamHazeEnding3%2Ejpg.html -->
+<!-- source html: file/2/2f/ns6%3ALe04PreschoolTeamHazeEnding3%2Ejpg.html -->
 
 连缘天影战记
 

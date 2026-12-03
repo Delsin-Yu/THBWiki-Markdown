@@ -1,6 +1,6 @@
 # MineCraft幻想乡
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\a\a0\ns0%3AMineCraft%E5%B9%BB%E6%83%B3%E4%B9%A1.html -->
+<!-- source html: main/a/a0/ns0%3AMineCraft%E5%B9%BB%E6%83%B3%E4%B9%A1.html -->
 
 MineCraft幻想乡 | Minecraft相关创作 | TBSGroup | 待完成页面
 

@@ -1,6 +1,6 @@
 # 文件:东方怪绮谈cover.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4b\ns6%3A%E4%B8%9C%E6%96%B9%E6%80%AA%E7%BB%AE%E8%B0%88cover%2Epng.html -->
+<!-- source html: file/4/4b/ns6%3A%E4%B8%9C%E6%96%B9%E6%80%AA%E7%BB%AE%E8%B0%88cover%2Epng.html -->
 
 东方怪绮谈 | 官方游戏软盘扫图
 

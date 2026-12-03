@@ -1,6 +1,6 @@
 # 文件:东方三月精S泰版第三卷封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c7\ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BES%E6%B3%B0%E7%89%88%E7%AC%AC%E4%B8%89%E5%8D%B7%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/c/c7/ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BES%E6%B3%B0%E7%89%88%E7%AC%AC%E4%B8%89%E5%8D%B7%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 东方三月精_～_Strange_and_Bright_Nature_Deity. | 泰版官方书籍
 

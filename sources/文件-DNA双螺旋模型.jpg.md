@@ -1,6 +1,6 @@
 # 文件:DNA双螺旋模型.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\34\ns6%3ADNA%E5%8F%8C%E8%9E%BA%E6%97%8B%E6%A8%A1%E5%9E%8B%2Ejpg.html -->
+<!-- source html: file/3/34/ns6%3ADNA%E5%8F%8C%E8%9E%BA%E6%97%8B%E6%A8%A1%E5%9E%8B%2Ejpg.html -->
 
 古明地恋
 

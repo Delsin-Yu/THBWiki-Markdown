@@ -1,6 +1,6 @@
 # 文件:饭纲丸龙（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0f\ns6%3A%E9%A5%AD%E7%BA%B2%E4%B8%B8%E9%BE%99%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/0/0f/ns6%3A%E9%A5%AD%E7%BA%B2%E4%B8%B8%E9%BE%99%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

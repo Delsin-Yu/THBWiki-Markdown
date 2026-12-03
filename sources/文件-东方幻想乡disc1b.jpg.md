@@ -1,6 +1,6 @@
 # 文件:东方幻想乡disc1b.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0f\ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E4%B9%A1disc1b%2Ejpg.html -->
+<!-- source html: file/0/0f/ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E4%B9%A1disc1b%2Ejpg.html -->
 
 东方幻想乡 | 官方游戏软盘扫图
 

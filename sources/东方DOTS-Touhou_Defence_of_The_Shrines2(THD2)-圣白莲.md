@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/圣白莲
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\e\e8\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%9C%A3%E7%99%BD%E8%8E%B2.html -->
+<!-- source html: main/e/e8/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%9C%A3%E7%99%BD%E8%8E%B2.html -->
 
 AvalonStudioOfficial
 
@@ -713,24 +713,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2木盾.png.md) [](./文件-THD2新月头饰.png.md) [](./文件-THD2爱人卡.png.md) [](./文件-THD2思兼生命药.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔力扫把.png.md) [](./文件-THD2护士人偶.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2魔力扫把.png.md) [](./文件-THD2天界之桃.png.md) [](./文件-THD2月面之弓弦.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2魔人经卷.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2油库里之杖.png.md) [](./文件-THD2龙星.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2念缚灵的船勾.png.md) [](./文件-THD2破魔净灵札.png.md)
+
 ```
 
 

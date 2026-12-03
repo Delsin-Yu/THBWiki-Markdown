@@ -1,6 +1,6 @@
 # 文件:おいしいA.I.が喰べたくて～Affectionate.Indulgence～预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ab\ns6%3A%E3%81%8A%E3%81%84%E3%81%97%E3%81%84A%2EI%2E%E3%81%8C%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%8F%E3%81%A6%EF%BD%9EAffectionate%2EIndulgence%EF%BD%9E%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/a/ab/ns6%3A%E3%81%8A%E3%81%84%E3%81%97%E3%81%84A%2EI%2E%E3%81%8C%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%8F%E3%81%A6%EF%BD%9EAffectionate%2EIndulgence%EF%BD%9E%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 同人志预览图片 | 火豆式
 
@@ -8,6 +8,7 @@
 ## 摘要
 ```
 源地址：[蜜瓜](https://melonbooks.akamaized.net/user_data/packages/resize_image.php?image=212001124476c.jpg)
+
 ```
 
 

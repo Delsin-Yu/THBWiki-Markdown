@@ -1,6 +1,6 @@
 # 文件:GRIFFON八云紫-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ea\ns6%3AGRIFFON%E5%85%AB%E4%BA%91%E7%B4%AB-2%2Ejpg.html -->
+<!-- source html: file/e/ea/ns6%3AGRIFFON%E5%85%AB%E4%BA%91%E7%B4%AB-2%2Ejpg.html -->
 
 GRIFFON | 八云紫 | 模型预览图片
 

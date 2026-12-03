@@ -1,11 +1,12 @@
 # 文件:Miracle_Days_1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\37\ns6%3AMiracle_Days_1%2Ejpg.html -->
+<!-- source html: file/3/37/ns6%3AMiracle_Days_1%2Ejpg.html -->
 
 Miracle_Days
 
 ```
 Illustration by 七六（七六要塞[[1]](http://fortress76.blogspot.com/)） 源地址：[[2]](http://gensami.com/hp_sozai/sogo_miradei.jpg)
+
 ```
 
 

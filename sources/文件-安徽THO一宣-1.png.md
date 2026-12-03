@@ -1,6 +1,6 @@
 # 文件:安徽THO一宣-1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b2\ns6%3A%E5%AE%89%E5%BE%BDTHO%E4%B8%80%E5%AE%A3-1%2Epng.html -->
+<!-- source html: file/b/b2/ns6%3A%E5%AE%89%E5%BE%BDTHO%E4%B8%80%E5%AE%A3-1%2Epng.html -->
 
 东方红馆梦
 

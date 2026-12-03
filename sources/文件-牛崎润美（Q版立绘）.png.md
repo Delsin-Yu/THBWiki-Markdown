@@ -1,6 +1,6 @@
 # 文件:牛崎润美（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0b\ns6%3A%E7%89%9B%E5%B4%8E%E6%B6%A6%E7%BE%8E%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/0/0b/ns6%3A%E7%89%9B%E5%B4%8E%E6%B6%A6%E7%BE%8E%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

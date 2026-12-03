@@ -1,6 +1,6 @@
 # 文件:THD-Momizif.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3b\ns6%3ATHD-Momizif%2Ejpg.html -->
+<!-- source html: file/3/3b/ns6%3ATHD-Momizif%2Ejpg.html -->
 
 东方DOTS制作组
 

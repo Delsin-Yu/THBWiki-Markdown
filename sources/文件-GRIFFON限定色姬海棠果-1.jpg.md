@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色姬海棠果-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4c\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E5%A7%AC%E6%B5%B7%E6%A3%A0%E6%9E%9C-1%2Ejpg.html -->
+<!-- source html: file/4/4c/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E5%A7%AC%E6%B5%B7%E6%A3%A0%E6%9E%9C-1%2Ejpg.html -->
 
 GRIFFON | 姬海棠果 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:秘封莲花蝶LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0c\ns6%3A%E7%A7%98%E5%B0%81%E8%8E%B2%E8%8A%B1%E8%9D%B6LOGO%2Epng.html -->
+<!-- source html: file/0/0c/ns6%3A%E7%A7%98%E5%B0%81%E8%8E%B2%E8%8A%B1%E8%9D%B6LOGO%2Epng.html -->
 
 活动LOGO | 秘封莲花蝶
 

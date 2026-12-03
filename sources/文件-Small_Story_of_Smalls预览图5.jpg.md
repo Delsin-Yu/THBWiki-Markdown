@@ -1,6 +1,6 @@
 # 文件:Small_Story_of_Smalls预览图5.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7d\ns6%3ASmall_Story_of_Smalls%E9%A2%84%E8%A7%88%E5%9B%BE5%2Ejpg.html -->
+<!-- source html: file/7/7d/ns6%3ASmall_Story_of_Smalls%E9%A2%84%E8%A7%88%E5%9B%BE5%2Ejpg.html -->
 
 同人志预览图片 | 第九分岐点
 

@@ -1,6 +1,6 @@
 # 文件:秘海潮汐／ougi东方人物立牌实物图4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b9\ns6%3A%E7%A7%98%E6%B5%B7%E6%BD%AE%E6%B1%90%EF%BC%8Fougi%E4%B8%9C%E6%96%B9%E4%BA%BA%E7%89%A9%E7%AB%8B%E7%89%8C%E5%AE%9E%E7%89%A9%E5%9B%BE4%2Ejpg.html -->
+<!-- source html: file/b/b9/ns6%3A%E7%A7%98%E6%B5%B7%E6%BD%AE%E6%B1%90%EF%BC%8Fougi%E4%B8%9C%E6%96%B9%E4%BA%BA%E7%89%A9%E7%AB%8B%E7%89%8C%E5%AE%9E%E7%89%A9%E5%9B%BE4%2Ejpg.html -->
 
 吉吊八千慧 | 周边预览图片 | 秘海潮汐
 

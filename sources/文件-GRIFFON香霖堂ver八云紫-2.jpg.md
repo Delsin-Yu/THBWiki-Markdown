@@ -1,6 +1,6 @@
 # 文件:GRIFFON香霖堂ver八云紫-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\09\ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%85%AB%E4%BA%91%E7%B4%AB-2%2Ejpg.html -->
+<!-- source html: file/0/09/ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%85%AB%E4%BA%91%E7%B4%AB-2%2Ejpg.html -->
 
 GRIFFON | 八云紫 | 模型预览图片
 

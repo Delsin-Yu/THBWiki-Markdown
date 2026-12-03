@@ -1,6 +1,6 @@
 # 文件:博丽灵梦LoV正面（III）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3A%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6LoV%E6%AD%A3%E9%9D%A2%EF%BC%88III%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/c/ce/ns6%3A%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6LoV%E6%AD%A3%E9%9D%A2%EF%BC%88III%EF%BC%89%2Ejpg.html -->
 
 博丽灵梦
 

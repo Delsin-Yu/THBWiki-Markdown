@@ -1,6 +1,6 @@
 # 文件:GRIFFONver.2射命丸文-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\ff\ns6%3AGRIFFONver%2E2%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-2%2Ejpg.html -->
+<!-- source html: file/f/ff/ns6%3AGRIFFONver%2E2%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-2%2Ejpg.html -->
 
 GRIFFON | 射命丸文 | 模型预览图片
 

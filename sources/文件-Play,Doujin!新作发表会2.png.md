@@ -1,6 +1,6 @@
 # 文件:Play,Doujin!新作发表会2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8e\ns6%3APlay%2CDoujin%21%E6%96%B0%E4%BD%9C%E5%8F%91%E8%A1%A8%E4%BC%9A2%2Epng.html -->
+<!-- source html: file/8/8e/ns6%3APlay%2CDoujin%21%E6%96%B0%E4%BD%9C%E5%8F%91%E8%A1%A8%E4%BC%9A2%2Epng.html -->
 
 Play,Doujin!
 

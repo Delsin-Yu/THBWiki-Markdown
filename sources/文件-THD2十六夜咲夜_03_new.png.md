@@ -1,6 +1,6 @@
 # 文件:THD2十六夜咲夜_03_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cf\ns6%3ATHD2%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C_03_new%2Epng.html -->
+<!-- source html: file/c/cf/ns6%3ATHD2%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C_03_new%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:Are_you_ready?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\06\ns6%3AAre_you_ready%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/0/06/ns6%3AAre_you_ready%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 Frozen_Starfall | 专辑封面 | 封面图片
 

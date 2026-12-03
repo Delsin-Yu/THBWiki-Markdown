@@ -1,6 +1,6 @@
 # 文件:THD2爱丽丝魔晶.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c5\ns6%3ATHD2%E7%88%B1%E4%B8%BD%E4%B8%9D%E9%AD%94%E6%99%B6%2Epng.html -->
+<!-- source html: file/c/c5/ns6%3ATHD2%E7%88%B1%E4%B8%BD%E4%B8%9D%E9%AD%94%E6%99%B6%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:TILL_THE_SKY_FALLS_DOWN预览图2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\48\ns6%3ATILL_THE_SKY_FALLS_DOWN%E9%A2%84%E8%A7%88%E5%9B%BE2%2Epng.html -->
+<!-- source html: file/4/48/ns6%3ATILL_THE_SKY_FALLS_DOWN%E9%A2%84%E8%A7%88%E5%9B%BE2%2Epng.html -->
 
 EnHANCE_HEART | 同人志预览图片
 

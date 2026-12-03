@@ -1,6 +1,6 @@
 # 文件:GRIFFON花映塚2P色ver因幡帝-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\46\ns6%3AGRIFFON%E8%8A%B1%E6%98%A0%E5%A1%9A2P%E8%89%B2ver%E5%9B%A0%E5%B9%A1%E5%B8%9D-3%2Ejpg.html -->
+<!-- source html: file/4/46/ns6%3AGRIFFON%E8%8A%B1%E6%98%A0%E5%A1%9A2P%E8%89%B2ver%E5%9B%A0%E5%B9%A1%E5%B8%9D-3%2Ejpg.html -->
 
 GRIFFON | 因幡帝 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/四季映姬·亚玛萨那度
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\76\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%9B%9B%E5%AD%A3%E6%98%A0%E5%A7%AC%C2%B7%E4%BA%9A%E7%8E%9B%E8%90%A8%E9%82%A3%E5%BA%A6.html -->
+<!-- source html: main/7/76/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%9B%9B%E5%AD%A3%E6%98%A0%E5%A7%AC%C2%B7%E4%BA%9A%E7%8E%9B%E8%90%A8%E9%82%A3%E5%BA%A6.html -->
 
 AvalonStudioOfficial
 
@@ -715,24 +715,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2鬼天王腰带.png.md) [](./文件-THD2爱人卡.png.md) [](./文件-THD2思兼生命药.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2很值钱的礼物.png.md) [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2冰精跳跃装置.png.md) [](./文件-THD2替身人偶.png.md) [](./文件-THD2亡灵送行提灯.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2奇迹之星.png.md) [](./文件-THD2灾厄之主人形.png.md)
+
 ```
 
 

@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土2.0雾雨魔理沙-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5d\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F2%2E0%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
+<!-- source html: file/5/5d/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F2%2E0%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
 
 Good_Smile_Company | 模型预览图片 | 雾雨魔理沙
 

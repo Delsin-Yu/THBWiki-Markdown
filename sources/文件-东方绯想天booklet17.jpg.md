@@ -1,6 +1,6 @@
 # 文件:东方绯想天booklet17.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\52\ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%AF%E6%83%B3%E5%A4%A9booklet17%2Ejpg.html -->
+<!-- source html: file/5/52/ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%AF%E6%83%B3%E5%A4%A9booklet17%2Ejpg.html -->
 
 东方绯想天 | 官方游戏光盘扫图
 

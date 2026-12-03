@@ -1,6 +1,6 @@
 # 文件:thd2华扇完全态.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0a\ns6%3Athd2%E5%8D%8E%E6%89%87%E5%AE%8C%E5%85%A8%E6%80%81%2Epng.html -->
+<!-- source html: file/0/0a/ns6%3Athd2%E5%8D%8E%E6%89%87%E5%AE%8C%E5%85%A8%E6%80%81%2Epng.html -->
 
 东方DOTS玩家社群
 

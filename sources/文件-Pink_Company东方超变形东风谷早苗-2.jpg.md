@@ -1,6 +1,6 @@
 # 文件:Pink_Company东方超变形东风谷早苗-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5d\ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-2%2Ejpg.html -->
+<!-- source html: file/5/5d/ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-2%2Ejpg.html -->
 
 Pink_Company | 东风谷早苗 | 模型预览图片
 

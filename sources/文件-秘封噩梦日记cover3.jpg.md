@@ -1,6 +1,6 @@
 # 文件:秘封噩梦日记cover3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9d\ns6%3A%E7%A7%98%E5%B0%81%E5%99%A9%E6%A2%A6%E6%97%A5%E8%AE%B0cover3%2Ejpg.html -->
+<!-- source html: file/9/9d/ns6%3A%E7%A7%98%E5%B0%81%E5%99%A9%E6%A2%A6%E6%97%A5%E8%AE%B0cover3%2Ejpg.html -->
 
 官方游戏光盘扫图 | 秘封噩梦日记
 

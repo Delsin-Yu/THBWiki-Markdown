@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定2P色ver白色帕秋莉·诺蕾姬-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\75\ns6%3AGRIFFON%E9%99%90%E5%AE%9A2P%E8%89%B2ver%E7%99%BD%E8%89%B2%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-2%2Ejpg.html -->
+<!-- source html: file/7/75/ns6%3AGRIFFON%E9%99%90%E5%AE%9A2P%E8%89%B2ver%E7%99%BD%E8%89%B2%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-2%2Ejpg.html -->
 
 GRIFFON | 帕秋莉·诺蕾姬 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:4gamer_20.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\12\ns6%3A4gamer_20%2Ejpeg.html -->
+<!-- source html: file/1/12/ns6%3A4gamer_20%2Ejpeg.html -->
 
 ZUN
 

@@ -1,6 +1,6 @@
 # 文件:寅丸星_通常弹幕（DS文花帖1）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f2\ns6%3A%E5%AF%85%E4%B8%B8%E6%98%9F_%E9%80%9A%E5%B8%B8%E5%BC%B9%E5%B9%95%EF%BC%88DS%E6%96%87%E8%8A%B1%E5%B8%961%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/f/f2/ns6%3A%E5%AF%85%E4%B8%B8%E6%98%9F_%E9%80%9A%E5%B8%B8%E5%BC%B9%E5%B9%95%EF%BC%88DS%E6%96%87%E8%8A%B1%E5%B8%961%EF%BC%89%2Ejpg.html -->
 
 东方文花帖DS | 寅丸星
 

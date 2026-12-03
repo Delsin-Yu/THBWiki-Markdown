@@ -1,6 +1,6 @@
 # 文件:东方季奏宴banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5f\ns6%3A%E4%B8%9C%E6%96%B9%E5%AD%A3%E5%A5%8F%E5%AE%B4banner%2Epng.html -->
+<!-- source html: file/5/5f/ns6%3A%E4%B8%9C%E6%96%B9%E5%AD%A3%E5%A5%8F%E5%AE%B4banner%2Epng.html -->
 
 东方季奏宴
 

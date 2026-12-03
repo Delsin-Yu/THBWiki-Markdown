@@ -1,6 +1,6 @@
 # 东方三月精_～_Eastern_and_Little_Nature_Deity./附属CD
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\f\f1\ns0%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Eastern_and_Little_Nature_Deity%2E%2F%E9%99%84%E5%B1%9ECD.html -->
+<!-- source html: main/f/f1/ns0%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Eastern_and_Little_Nature_Deity%2E%2F%E9%99%84%E5%B1%9ECD.html -->
 
 官方专辑
 

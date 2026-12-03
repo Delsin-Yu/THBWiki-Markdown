@@ -1,6 +1,6 @@
 # 文件:Rainbow_Vanillabanner4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1f\ns6%3ARainbow_Vanillabanner4%2Ejpg.html -->
+<!-- source html: file/1/1f/ns6%3ARainbow_Vanillabanner4%2Ejpg.html -->
 
 Rainbow_Vanilla | 社团LOGO
 

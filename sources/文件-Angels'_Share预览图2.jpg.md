@@ -1,6 +1,6 @@
 # 文件:Angels'_Share预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9d\ns6%3AAngels%27_Share%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/9/9d/ns6%3AAngels%27_Share%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 くらっしゅハウス | 同人志预览图片
 

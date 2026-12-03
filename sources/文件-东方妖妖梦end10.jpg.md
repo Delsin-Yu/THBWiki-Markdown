@@ -1,6 +1,6 @@
 # 文件:东方妖妖梦end10.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9f\ns6%3A%E4%B8%9C%E6%96%B9%E5%A6%96%E5%A6%96%E6%A2%A6end10%2Ejpg.html -->
+<!-- source html: file/9/9f/ns6%3A%E4%B8%9C%E6%96%B9%E5%A6%96%E5%A6%96%E6%A2%A6end10%2Ejpg.html -->
 
 东方妖妖梦结局图
 

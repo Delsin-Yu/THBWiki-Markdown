@@ -1,6 +1,6 @@
 # 文件:GRIFFON东方迷你篇秋静叶-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\aa\ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E7%A7%8B%E9%9D%99%E5%8F%B6-1%2Ejpg.html -->
+<!-- source html: file/a/aa/ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E7%A7%8B%E9%9D%99%E5%8F%B6-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 秋静叶
 

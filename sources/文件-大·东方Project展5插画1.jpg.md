@@ -1,6 +1,6 @@
 # 文件:大·东方Project展5插画1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\31\ns6%3A%E5%A4%A7%C2%B7%E4%B8%9C%E6%96%B9Project%E5%B1%955%E6%8F%92%E7%94%BB1%2Ejpg.html -->
+<!-- source html: file/3/31/ns6%3A%E5%A4%A7%C2%B7%E4%B8%9C%E6%96%B9Project%E5%B1%955%E6%8F%92%E7%94%BB1%2Ejpg.html -->
 
 大·东方Project展
 

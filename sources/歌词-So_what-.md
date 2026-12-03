@@ -1,6 +1,6 @@
 # 歌词:So_what?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\96\ns512%3ASo_what%3F.html -->
+<!-- source html: main/9/96/ns512%3ASo_what%3F.html -->
 
 MisteryCircle | 使用了翻译表的页面 | 歌词 | 没有翻译的歌词 | 英文歌词
 

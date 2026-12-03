@@ -1,6 +1,6 @@
 # 文件:东方萃梦想伊吹萃香ED2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\45\ns6%3A%E4%B8%9C%E6%96%B9%E8%90%83%E6%A2%A6%E6%83%B3%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99ED2%2Epng.html -->
+<!-- source html: file/4/45/ns6%3A%E4%B8%9C%E6%96%B9%E8%90%83%E6%A2%A6%E6%83%B3%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99ED2%2Epng.html -->
 
 东方萃梦想结局图
 

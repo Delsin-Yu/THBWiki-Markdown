@@ -1,6 +1,6 @@
 # 文件:海重乃汐（N站视频）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\50\ns6%3A%E6%B5%B7%E9%87%8D%E4%B9%83%E6%B1%90%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/5/50/ns6%3A%E6%B5%B7%E9%87%8D%E4%B9%83%E6%B1%90%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
 
 東方宝天京制作委员会 | 海重乃汐
 

@@ -1,6 +1,6 @@
 # 文件:Filebox预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\da\ns6%3AFilebox%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/d/da/ns6%3AFilebox%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 ばーちゃる被害妄想 | 同人志预览图片
 

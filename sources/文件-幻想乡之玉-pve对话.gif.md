@@ -1,6 +1,6 @@
 # 文件:幻想乡之玉-pve对话.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3f\ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%A1%E4%B9%8B%E7%8E%89-pve%E5%AF%B9%E8%AF%9D%2Egif.html -->
+<!-- source html: file/3/3f/ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%A1%E4%B9%8B%E7%8E%89-pve%E5%AF%B9%E8%AF%9D%2Egif.html -->
 
 Tri-eye
 

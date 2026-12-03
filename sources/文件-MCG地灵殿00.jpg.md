@@ -1,6 +1,6 @@
 # 文件:MCG地灵殿00.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3AMCG%E5%9C%B0%E7%81%B5%E6%AE%BF00%2Ejpg.html -->
+<!-- source html: file/c/ce/ns6%3AMCG%E5%9C%B0%E7%81%B5%E6%AE%BF00%2Ejpg.html -->
 
 MineCraft幻想乡
 

@@ -1,6 +1,6 @@
 # 文件:寿屋KOTOBUKIYA八云紫-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d0\ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYA%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
+<!-- source html: file/d/d0/ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYA%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
 
 八云紫 | 寿屋KOTOBUKIYA | 模型预览图片
 

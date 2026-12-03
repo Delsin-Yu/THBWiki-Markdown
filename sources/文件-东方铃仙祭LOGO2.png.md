@@ -1,6 +1,6 @@
 # 文件:东方铃仙祭LOGO2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3A%E4%B8%9C%E6%96%B9%E9%93%83%E4%BB%99%E7%A5%ADLOGO2%2Epng.html -->
+<!-- source html: file/3/38/ns6%3A%E4%B8%9C%E6%96%B9%E9%93%83%E4%BB%99%E7%A5%ADLOGO2%2Epng.html -->
 
 东方铃仙祭
 

@@ -1,6 +1,6 @@
 # 文件:幡紫龙Booklet.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\63\ns6%3A%E5%B9%A1%E7%B4%AB%E9%BE%99Booklet%2Epng.html -->
+<!-- source html: file/6/63/ns6%3A%E5%B9%A1%E7%B4%AB%E9%BE%99Booklet%2Epng.html -->
 
 幡紫龙
 

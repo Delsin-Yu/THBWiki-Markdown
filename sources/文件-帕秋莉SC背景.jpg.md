@@ -1,6 +1,6 @@
 # 文件:帕秋莉SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e2\ns6%3A%E5%B8%95%E7%A7%8B%E8%8E%89SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/e/e2/ns6%3A%E5%B8%95%E7%A7%8B%E8%8E%89SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方红魔乡
 

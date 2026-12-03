@@ -1,6 +1,6 @@
 # 文件:GRIFFON上白泽慧音-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2f\ns6%3AGRIFFON%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B3-3%2Ejpg.html -->
+<!-- source html: file/2/2f/ns6%3AGRIFFON%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B3-3%2Ejpg.html -->
 
 GRIFFON | 上白泽慧音 | 模型预览图片
 

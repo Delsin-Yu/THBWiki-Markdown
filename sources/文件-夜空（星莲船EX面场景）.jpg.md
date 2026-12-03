@@ -1,6 +1,6 @@
 # 文件:夜空（星莲船EX面场景）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7c\ns6%3A%E5%A4%9C%E7%A9%BA%EF%BC%88%E6%98%9F%E8%8E%B2%E8%88%B9EX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/7/7c/ns6%3A%E5%A4%9C%E7%A9%BA%EF%BC%88%E6%98%9F%E8%8E%B2%E8%88%B9EX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
 
 东方星莲船 | 幻想乡上空
 

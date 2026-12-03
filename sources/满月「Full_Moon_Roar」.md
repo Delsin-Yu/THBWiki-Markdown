@@ -1,6 +1,6 @@
 # Full_Moon_Roar
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\90\ns0%3AFull_Moon_Roar.html -->
+<!-- source html: main/9/90/ns0%3AFull_Moon_Roar.html -->
 
 官方符卡
 

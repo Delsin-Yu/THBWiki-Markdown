@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/神绮
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\8\8c\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%A5%9E%E7%BB%AE.html -->
+<!-- source html: main/8/8c/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%A5%9E%E7%BB%AE.html -->
 
 东方DOTS玩家社群
 
@@ -715,6 +715,7 @@
 ### 出门装备
 ```
 [](./文件-THD2魔力灵符.png.md)  [](./文件-THD2四叶草.png.md)  [](./文件-THD2四叶草.png.md)  [](./文件-THD2雾雨魔力瓶.png.md)  [](./文件-THD2思兼生命药.png.md)
+
 ```
 
   
@@ -727,6 +728,7 @@
 ### 前期装备
 ```
 [](./文件-THD2纳税阴阳玉.png.md) [](./文件-THD2魔力扫把.png.md) [](./文件-THD2贤者之石.png.md)
+
 ```
 
   
@@ -739,6 +741,7 @@
 ### 核心装备
 ```
 [](./文件-THD2万宝槌.png.md)  [](./文件-THD2冰精完美钻石.png.md) [](./文件-THD2月兔幻觉兵器.png.md)
+
 ```
 
   

@@ -1,6 +1,6 @@
 # 文件:THD2星熊勇仪_03_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\23\ns6%3ATHD2%E6%98%9F%E7%86%8A%E5%8B%87%E4%BB%AA_03_new%2Epng.html -->
+<!-- source html: file/2/23/ns6%3ATHD2%E6%98%9F%E7%86%8A%E5%8B%87%E4%BB%AA_03_new%2Epng.html -->
 
 东方DOTS玩家社群
 

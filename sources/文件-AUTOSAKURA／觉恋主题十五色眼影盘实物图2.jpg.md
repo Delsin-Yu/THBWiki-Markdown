@@ -1,6 +1,6 @@
 # 文件:AUTOSAKURA／觉恋主题十五色眼影盘实物图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8e\ns6%3AAUTOSAKURA%EF%BC%8F%E8%A7%89%E6%81%8B%E4%B8%BB%E9%A2%98%E5%8D%81%E4%BA%94%E8%89%B2%E7%9C%BC%E5%BD%B1%E7%9B%98%E5%AE%9E%E7%89%A9%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/8/8e/ns6%3AAUTOSAKURA%EF%BC%8F%E8%A7%89%E6%81%8B%E4%B8%BB%E9%A2%98%E5%8D%81%E4%BA%94%E8%89%B2%E7%9C%BC%E5%BD%B1%E7%9B%98%E5%AE%9E%E7%89%A9%E5%9B%BE2%2Ejpg.html -->
 
 AUTOSAKURA | 周边预览图片
 

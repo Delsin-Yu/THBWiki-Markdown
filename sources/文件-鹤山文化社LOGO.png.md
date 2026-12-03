@@ -1,6 +1,6 @@
 # 文件:鹤山文化社LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\98\ns6%3A%E9%B9%A4%E5%B1%B1%E6%96%87%E5%8C%96%E7%A4%BELOGO%2Epng.html -->
+<!-- source html: file/9/98/ns6%3A%E9%B9%A4%E5%B1%B1%E6%96%87%E5%8C%96%E7%A4%BELOGO%2Epng.html -->
 
 企业LOGO | 鹤山文化社
 

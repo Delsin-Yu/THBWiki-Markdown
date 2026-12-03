@@ -1,6 +1,6 @@
 # 文件:GRIFFON白色ver铃仙·优昙华院·因幡-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\ff\ns6%3AGRIFFON%E7%99%BD%E8%89%B2ver%E9%93%83%E4%BB%99%C2%B7%E4%BC%98%E6%98%99%E5%8D%8E%E9%99%A2%C2%B7%E5%9B%A0%E5%B9%A1-1%2Ejpg.html -->
+<!-- source html: file/f/ff/ns6%3AGRIFFON%E7%99%BD%E8%89%B2ver%E9%93%83%E4%BB%99%C2%B7%E4%BC%98%E6%98%99%E5%8D%8E%E9%99%A2%C2%B7%E5%9B%A0%E5%B9%A1-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 铃仙·优昙华院·因幡
 

@@ -1,6 +1,6 @@
 # 文件:东方外来韦编2018_Spring!_cover2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\43\ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%96%E6%9D%A5%E9%9F%A6%E7%BC%962018_Spring%21_cover2%2Ejpg.html -->
+<!-- source html: file/4/43/ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%96%E6%9D%A5%E9%9F%A6%E7%BC%962018_Spring%21_cover2%2Ejpg.html -->
 
 东方外来韦编
 

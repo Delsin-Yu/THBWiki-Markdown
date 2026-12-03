@@ -1,6 +1,6 @@
 # 文件:博丽灵梦（灵异传Score页面立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\74\ns6%3A%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%EF%BC%88%E7%81%B5%E5%BC%82%E4%BC%A0Score%E9%A1%B5%E9%9D%A2%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/7/74/ns6%3A%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%EF%BC%88%E7%81%B5%E5%BC%82%E4%BC%A0Score%E9%A1%B5%E9%9D%A2%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 ZUN绘 | 东方灵异传 | 博丽灵梦（旧作角色） | 官方游戏立绘
 

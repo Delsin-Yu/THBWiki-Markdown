@@ -1,6 +1,6 @@
 # 文件:３Dステージ封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d6\ns6%3A%EF%BC%93D%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/d/d6/ns6%3A%EF%BC%93D%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 封面图片 | 没有被使用的封面文件
 

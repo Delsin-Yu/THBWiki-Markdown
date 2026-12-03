@@ -1,6 +1,6 @@
 # 文件:my_cut预览图4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fb\ns6%3Amy_cut%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
+<!-- source html: file/f/fb/ns6%3Amy_cut%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
 
 アトキンソン | 同人志预览图片
 

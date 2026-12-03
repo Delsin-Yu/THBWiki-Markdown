@@ -1,6 +1,6 @@
 # 文件:GoM插图（灵梦-5-4）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f8\ns6%3AGoM%E6%8F%92%E5%9B%BE%EF%BC%88%E7%81%B5%E6%A2%A6-5-4%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/f/f8/ns6%3AGoM%E6%8F%92%E5%9B%BE%EF%BC%88%E7%81%B5%E6%A2%A6-5-4%EF%BC%89%2Ejpg.html -->
 
 博丽灵梦 | 魔理沙的魔法书
 

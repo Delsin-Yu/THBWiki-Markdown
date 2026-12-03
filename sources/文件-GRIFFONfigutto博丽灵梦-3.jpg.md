@@ -1,6 +1,6 @@
 # 文件:GRIFFONfigutto博丽灵梦-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9d\ns6%3AGRIFFONfigutto%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-3%2Ejpg.html -->
+<!-- source html: file/9/9d/ns6%3AGRIFFONfigutto%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-3%2Ejpg.html -->
 
 GRIFFON | 博丽灵梦 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:东方儚月抄（四格）下卷限定版inside_cover2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7c\ns6%3A%E4%B8%9C%E6%96%B9%E5%84%9A%E6%9C%88%E6%8A%84%EF%BC%88%E5%9B%9B%E6%A0%BC%EF%BC%89%E4%B8%8B%E5%8D%B7%E9%99%90%E5%AE%9A%E7%89%88inside_cover2%2Ejpg.html -->
+<!-- source html: file/7/7c/ns6%3A%E4%B8%9C%E6%96%B9%E5%84%9A%E6%9C%88%E6%8A%84%EF%BC%88%E5%9B%9B%E6%A0%BC%EF%BC%89%E4%B8%8B%E5%8D%B7%E9%99%90%E5%AE%9A%E7%89%88inside_cover2%2Ejpg.html -->
 
 东方儚月抄
 

@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/藤原妹红
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\5\5c\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2.html -->
+<!-- source html: main/5/5c/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2.html -->
 
 东方DOTS玩家社群
 
@@ -828,6 +828,7 @@
 ### 出门装备
 ```
 [](./文件-THD2练习手套.png.md)  [](./文件-THD2爱人卡.png.md) [](./文件-THD2衰人卡.png.md)
+
 ```
 
   
@@ -838,6 +839,7 @@
 ### 前期装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2纳税阴阳玉.png.md)
+
 ```
 
   
@@ -852,6 +854,7 @@
 ### 核心装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2念缚灵的船勾.png.md) [](./文件-THD2天界之桃.png.md) [](./文件-THD2龙星.png.md)
+
 ```
 
   

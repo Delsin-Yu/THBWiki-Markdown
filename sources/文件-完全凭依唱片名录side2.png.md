@@ -1,6 +1,6 @@
 # 文件:完全凭依唱片名录side2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ad\ns6%3A%E5%AE%8C%E5%85%A8%E5%87%AD%E4%BE%9D%E5%94%B1%E7%89%87%E5%90%8D%E5%BD%95side2%2Epng.html -->
+<!-- source html: file/a/ad/ns6%3A%E5%AE%8C%E5%85%A8%E5%87%AD%E4%BE%9D%E5%94%B1%E7%89%87%E5%90%8D%E5%BD%95side2%2Epng.html -->
 
 完全凭依唱片名录 | 官方CD光盘扫图
 

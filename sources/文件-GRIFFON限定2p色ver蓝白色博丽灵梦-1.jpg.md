@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定2p色ver蓝白色博丽灵梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\49\ns6%3AGRIFFON%E9%99%90%E5%AE%9A2p%E8%89%B2ver%E8%93%9D%E7%99%BD%E8%89%B2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/4/49/ns6%3AGRIFFON%E9%99%90%E5%AE%9A2p%E8%89%B2ver%E8%93%9D%E7%99%BD%E8%89%B2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
 
 GRIFFON | 博丽灵梦 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土2.0博丽灵梦特典-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\58\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F2%2E0%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%E7%89%B9%E5%85%B8-1%2Ejpg.html -->
+<!-- source html: file/5/58/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F2%2E0%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%E7%89%B9%E5%85%B8-1%2Ejpg.html -->
 
 Good_Smile_Company | 特典图片
 

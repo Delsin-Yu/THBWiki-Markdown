@@ -1,6 +1,6 @@
 # 文件:灵烈传？？？组GoodEnding1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\57\ns6%3A%E7%81%B5%E7%83%88%E4%BC%A0%EF%BC%9F%EF%BC%9F%EF%BC%9F%E7%BB%84GoodEnding1%2Epng.html -->
+<!-- source html: file/5/57/ns6%3A%E7%81%B5%E7%83%88%E4%BC%A0%EF%BC%9F%EF%BC%9F%EF%BC%9F%E7%BB%84GoodEnding1%2Epng.html -->
 
 トリック・ノスタルジー
 

@@ -1,6 +1,6 @@
 # 文件:东方凭依华bg_kisinzyou.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d4\ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8Ebg_kisinzyou%2Epng.html -->
+<!-- source html: file/d/d4/ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8Ebg_kisinzyou%2Epng.html -->
 
 东方凭依华结局图
 

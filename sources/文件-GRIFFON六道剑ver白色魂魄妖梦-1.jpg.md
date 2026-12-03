@@ -1,6 +1,6 @@
 # 文件:GRIFFON六道剑ver白色魂魄妖梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ee\ns6%3AGRIFFON%E5%85%AD%E9%81%93%E5%89%91ver%E7%99%BD%E8%89%B2%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/e/ee/ns6%3AGRIFFON%E5%85%AD%E9%81%93%E5%89%91ver%E7%99%BD%E8%89%B2%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 魂魄妖梦
 

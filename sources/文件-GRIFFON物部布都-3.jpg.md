@@ -1,6 +1,6 @@
 # 文件:GRIFFON物部布都-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\74\ns6%3AGRIFFON%E7%89%A9%E9%83%A8%E5%B8%83%E9%83%BD-3%2Ejpg.html -->
+<!-- source html: file/7/74/ns6%3AGRIFFON%E7%89%A9%E9%83%A8%E5%B8%83%E9%83%BD-3%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 物部布都
 

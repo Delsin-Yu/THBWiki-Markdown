@@ -1,6 +1,6 @@
 # 文件:Pink_Company东方超变形小野塚小町-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fa\ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%B0%8F%E9%87%8E%E5%A1%9A%E5%B0%8F%E7%94%BA-1%2Ejpg.html -->
+<!-- source html: file/f/fa/ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%B0%8F%E9%87%8E%E5%A1%9A%E5%B0%8F%E7%94%BA-1%2Ejpg.html -->
 
 Pink_Company | 小野塚小町 | 模型预览图片
 

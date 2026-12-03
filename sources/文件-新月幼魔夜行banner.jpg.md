@@ -1,11 +1,12 @@
 # 文件:新月幼魔夜行banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cf\ns6%3A%E6%96%B0%E6%9C%88%E5%B9%BC%E9%AD%94%E5%A4%9C%E8%A1%8Cbanner%2Ejpg.html -->
+<!-- source html: file/c/cf/ns6%3A%E6%96%B0%E6%9C%88%E5%B9%BC%E9%AD%94%E5%A4%9C%E8%A1%8Cbanner%2Ejpg.html -->
 
 新月幼魔夜行 | 活动Banner
 
 ```
 源地址：[[1]](http://yomayako.com/img/banner.jpg)
+
 ```
 
 

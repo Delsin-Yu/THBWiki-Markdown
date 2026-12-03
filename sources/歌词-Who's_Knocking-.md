@@ -1,6 +1,6 @@
 # 歌词:Who's_Knocking?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b0\ns512%3AWho%27s_Knocking%3F.html -->
+<!-- source html: main/b/b0/ns512%3AWho%27s_Knocking%3F.html -->
 
 IOSYS | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词
 

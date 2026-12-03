@@ -1,6 +1,6 @@
 # 文件:THD2施法距离图标.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c1\ns6%3ATHD2%E6%96%BD%E6%B3%95%E8%B7%9D%E7%A6%BB%E5%9B%BE%E6%A0%87%2Epng.html -->
+<!-- source html: file/c/c1/ns6%3ATHD2%E6%96%BD%E6%B3%95%E8%B7%9D%E7%A6%BB%E5%9B%BE%E6%A0%87%2Epng.html -->
 
 东方DOTS玩家社群
 

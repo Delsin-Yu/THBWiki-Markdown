@@ -1,6 +1,6 @@
 # 文件:永夜抄米斯蒂娅SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\61\ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E7%B1%B3%E6%96%AF%E8%92%82%E5%A8%85SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/6/61/ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E7%B1%B3%E6%96%AF%E8%92%82%E5%A8%85SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方永夜抄
 

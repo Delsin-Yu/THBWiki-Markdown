@@ -1,6 +1,6 @@
 # 文件:《魍魉战记MADARA》游戏宣传图.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f3\ns6%3A%E3%80%8A%E9%AD%8D%E9%AD%89%E6%88%98%E8%AE%B0MADARA%E3%80%8B%E6%B8%B8%E6%88%8F%E5%AE%A3%E4%BC%A0%E5%9B%BE%2Ejpg.html -->
+<!-- source html: file/f/f3/ns6%3A%E3%80%8A%E9%AD%8D%E9%AD%89%E6%88%98%E8%AE%B0MADARA%E3%80%8B%E6%B8%B8%E6%88%8F%E5%AE%A3%E4%BC%A0%E5%9B%BE%2Ejpg.html -->
 
 圣白莲
 

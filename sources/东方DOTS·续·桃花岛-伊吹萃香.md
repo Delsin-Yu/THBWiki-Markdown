@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/伊吹萃香
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\4b\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99.html -->
+<!-- source html: main/4/4b/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99.html -->
 
 东方DOTS玩家社群
 
@@ -737,6 +737,7 @@
 ### 前期装备
 ```
 [](./文件-THD2坏人卡.png.md) [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2格斗扫把.png.md)
+
 ```
 
   

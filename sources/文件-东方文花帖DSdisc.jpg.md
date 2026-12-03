@@ -1,6 +1,6 @@
 # 文件:东方文花帖DSdisc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9a\ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96DSdisc%2Ejpg.html -->
+<!-- source html: file/9/9a/ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96DSdisc%2Ejpg.html -->
 
 东方文花帖DS | 官方游戏光盘扫图 | 官方游戏碟面图
 

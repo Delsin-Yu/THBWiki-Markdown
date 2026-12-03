@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/风见幽香
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\c\c5\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99.html -->
+<!-- source html: main/c/c5/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99.html -->
 
 东方DOTS玩家社群
 
@@ -956,6 +956,7 @@
 ### 出门装备
 ```
 [](./文件-THD2御币.png.md) [](./文件-THD2衰人卡.png.md) [](./文件-THD2雾雨魔力瓶.png.md)或者[](./文件-THD2魔力灵符.png.md) [](./文件-THD2雾雨魔力瓶.png.md) [](./文件-THD2衰人卡.png.md)
+
 ```
 
   
@@ -967,6 +968,7 @@
 ### 前期装备
 ```
 [](./文件-THD2闪耀的宝玉.png.md) [](./文件-THD2博丽御币.png.md) [](./文件-THD2冰精跳跃装置.png.md) 
+
 ```
 
   
@@ -977,6 +979,7 @@
 ### 核心装备
 ```
 [](./文件-THD2血染的太阳伞.png.md) [](./文件-THD2冰精跳跃装置.png.md) [](./文件-THD2油库里之杖.png.md) [](./文件-THD2丰收之摇篮.png.md)
+
 ```
 
   

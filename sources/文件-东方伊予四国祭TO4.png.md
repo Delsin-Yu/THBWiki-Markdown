@@ -1,6 +1,6 @@
 # 文件:东方伊予四国祭TO4.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d4\ns6%3A%E4%B8%9C%E6%96%B9%E4%BC%8A%E4%BA%88%E5%9B%9B%E5%9B%BD%E7%A5%ADTO4%2Epng.html -->
+<!-- source html: file/d/d4/ns6%3A%E4%B8%9C%E6%96%B9%E4%BC%8A%E4%BA%88%E5%9B%9B%E5%9B%BD%E7%A5%ADTO4%2Epng.html -->
 
 东方伊予四国祭 | 东方濑户内音乐祭
 

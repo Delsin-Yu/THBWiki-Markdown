@@ -1,6 +1,6 @@
 # 文件:魂音泉／十周年／TOSXポスターコレクション实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0d\ns6%3A%E9%AD%82%E9%9F%B3%E6%B3%89%EF%BC%8F%E5%8D%81%E5%91%A8%E5%B9%B4%EF%BC%8FTOSX%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/0/0d/ns6%3A%E9%AD%82%E9%9F%B3%E6%B3%89%EF%BC%8F%E5%8D%81%E5%91%A8%E5%B9%B4%EF%BC%8FTOSX%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 魂音泉
 

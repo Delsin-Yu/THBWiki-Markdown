@@ -1,6 +1,6 @@
 # 文件:夏色memories预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c0\ns6%3A%E5%A4%8F%E8%89%B2memories%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/c/c0/ns6%3A%E5%A4%8F%E8%89%B2memories%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 H2O | 同人志预览图片
 

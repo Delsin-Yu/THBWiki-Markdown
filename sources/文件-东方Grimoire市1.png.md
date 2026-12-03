@@ -1,6 +1,6 @@
 # 文件:东方Grimoire市1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\aa\ns6%3A%E4%B8%9C%E6%96%B9Grimoire%E5%B8%821%2Epng.html -->
+<!-- source html: file/a/aa/ns6%3A%E4%B8%9C%E6%96%B9Grimoire%E5%B8%821%2Epng.html -->
 
 Super东方投稿祭
 

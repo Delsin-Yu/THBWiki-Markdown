@@ -1,11 +1,12 @@
 # 文件:新月幼魔夜行LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\47\ns6%3A%E6%96%B0%E6%9C%88%E5%B9%BC%E9%AD%94%E5%A4%9C%E8%A1%8CLOGO%2Epng.html -->
+<!-- source html: file/4/47/ns6%3A%E6%96%B0%E6%9C%88%E5%B9%BC%E9%AD%94%E5%A4%9C%E8%A1%8CLOGO%2Epng.html -->
 
 新月幼魔夜行 | 活动LOGO
 
 ```
 源地址：[[1]](http://yomayako.com/img/title.png)
+
 ```
 
 

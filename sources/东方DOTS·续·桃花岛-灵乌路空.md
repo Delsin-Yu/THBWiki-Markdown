@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/灵乌路空
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\1f\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA.html -->
+<!-- source html: main/1/1f/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA.html -->
 
 东方DOTS玩家社群
 
@@ -771,6 +771,7 @@
 ### 核心装备
 ```
 [](./文件-THD2奇迹之星.png.md) [](./文件-THD2万宝槌.png.md)
+
 ```
 
   
@@ -783,6 +784,7 @@
 ### 可选装备
 ```
 [](./文件-THD2巴瓦鲁幽魂之书.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2碎骨笛.png.md) [](./文件-THD2油库里之杖.png.md) [](./文件-THD2土著神的庇护.png.md) [](./文件-THD2死神之大镰刀.png.md) [](./文件-THD2八云间隙发生器.png.md) [](./文件-THD2七曜魔女斗篷.png.md)
+
 ```
 
   

@@ -1,6 +1,6 @@
 # 文件:妖妖梦灵梦Stage_Clear画面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\94\ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6%E7%81%B5%E6%A2%A6Stage_Clear%E7%94%BB%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/9/94/ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6%E7%81%B5%E6%A2%A6Stage_Clear%E7%94%BB%E9%9D%A2%2Ejpg.html -->
 
 东方妖妖梦
 

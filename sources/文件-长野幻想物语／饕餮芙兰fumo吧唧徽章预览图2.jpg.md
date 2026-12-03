@@ -1,6 +1,6 @@
 # 文件:长野幻想物语／饕餮芙兰fumo吧唧徽章预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\46\ns6%3A%E9%95%BF%E9%87%8E%E5%B9%BB%E6%83%B3%E7%89%A9%E8%AF%AD%EF%BC%8F%E9%A5%95%E9%A4%AE%E8%8A%99%E5%85%B0fumo%E5%90%A7%E5%94%A7%E5%BE%BD%E7%AB%A0%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/4/46/ns6%3A%E9%95%BF%E9%87%8E%E5%B9%BB%E6%83%B3%E7%89%A9%E8%AF%AD%EF%BC%8F%E9%A5%95%E9%A4%AE%E8%8A%99%E5%85%B0fumo%E5%90%A7%E5%94%A7%E5%BE%BD%E7%AB%A0%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 周边预览图片 | 长野幻想物语
 

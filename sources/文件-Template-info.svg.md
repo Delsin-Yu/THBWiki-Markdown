@@ -1,6 +1,6 @@
 # 文件:Template-info.svg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\49\ns6%3ATemplate-info%2Esvg.html -->
+<!-- source html: file/4/49/ns6%3ATemplate-info%2Esvg.html -->
 
 帮助文档
 

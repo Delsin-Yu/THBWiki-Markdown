@@ -1,6 +1,6 @@
 # 文件:THD2苏我屠自古_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8d\ns6%3ATHD2%E8%8B%8F%E6%88%91%E5%B1%A0%E8%87%AA%E5%8F%A4_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/8/8d/ns6%3ATHD2%E8%8B%8F%E6%88%91%E5%B1%A0%E8%87%AA%E5%8F%A4_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

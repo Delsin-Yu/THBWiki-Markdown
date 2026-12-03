@@ -1,6 +1,6 @@
 # 文件:L形占卜杆.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d8\ns6%3AL%E5%BD%A2%E5%8D%A0%E5%8D%9C%E6%9D%86%2Ejpg.html -->
+<!-- source html: file/d/d8/ns6%3AL%E5%BD%A2%E5%8D%A0%E5%8D%9C%E6%9D%86%2Ejpg.html -->
 
 娜兹玲
 

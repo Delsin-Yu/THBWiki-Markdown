@@ -1,6 +1,6 @@
 # 文件:よぬりめ／2013_ReiMari_Calendar预览图7.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bb\ns6%3A%E3%82%88%E3%81%AC%E3%82%8A%E3%82%81%EF%BC%8F2013_ReiMari_Calendar%E9%A2%84%E8%A7%88%E5%9B%BE7%2Ejpg.html -->
+<!-- source html: file/b/bb/ns6%3A%E3%82%88%E3%81%AC%E3%82%8A%E3%82%81%EF%BC%8F2013_ReiMari_Calendar%E9%A2%84%E8%A7%88%E5%9B%BE7%2Ejpg.html -->
 
 よぬりめ | 周边预览图片
 

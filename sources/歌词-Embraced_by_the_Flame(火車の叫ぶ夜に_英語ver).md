@@ -1,6 +1,6 @@
 # 歌词:Embraced_by_the_Flame
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\ba\ns512%3AEmbraced_by_the_Flame.html -->
+<!-- source html: main/b/ba/ns512%3AEmbraced_by_the_Flame.html -->
 
 UNDEAD_CORPORATION | 使用了翻译表的页面 | 歌词 | 没有翻译的歌词 | 英文歌词
 

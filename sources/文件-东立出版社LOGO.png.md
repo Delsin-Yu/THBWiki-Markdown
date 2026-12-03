@@ -1,6 +1,6 @@
 # 文件:东立出版社LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\72\ns6%3A%E4%B8%9C%E7%AB%8B%E5%87%BA%E7%89%88%E7%A4%BELOGO%2Epng.html -->
+<!-- source html: file/7/72/ns6%3A%E4%B8%9C%E7%AB%8B%E5%87%BA%E7%89%88%E7%A4%BELOGO%2Epng.html -->
 
 东立出版社 | 企业LOGO
 

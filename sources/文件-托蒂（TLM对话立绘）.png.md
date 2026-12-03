@@ -1,6 +1,6 @@
 # 文件:托蒂（TLM对话立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\14\ns6%3A%E6%89%98%E8%92%82%EF%BC%88TLM%E5%AF%B9%E8%AF%9D%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/1/14/ns6%3A%E6%89%98%E8%92%82%EF%BC%88TLM%E5%AF%B9%E8%AF%9D%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Torte_Le_Magic | 托蒂
 

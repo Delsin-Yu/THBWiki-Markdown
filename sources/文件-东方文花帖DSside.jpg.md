@@ -1,6 +1,6 @@
 # 文件:东方文花帖DSside.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ad\ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96DSside%2Ejpg.html -->
+<!-- source html: file/a/ad/ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96DSside%2Ejpg.html -->
 
 东方文花帖DS | 官方游戏光盘扫图
 

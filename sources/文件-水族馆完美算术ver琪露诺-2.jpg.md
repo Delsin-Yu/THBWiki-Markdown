@@ -1,6 +1,6 @@
 # 文件:水族馆完美算术ver琪露诺-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\93\ns6%3A%E6%B0%B4%E6%97%8F%E9%A6%86%E5%AE%8C%E7%BE%8E%E7%AE%97%E6%9C%AFver%E7%90%AA%E9%9C%B2%E8%AF%BA-2%2Ejpg.html -->
+<!-- source html: file/9/93/ns6%3A%E6%B0%B4%E6%97%8F%E9%A6%86%E5%AE%8C%E7%BE%8E%E7%AE%97%E6%9C%AFver%E7%90%AA%E9%9C%B2%E8%AF%BA-2%2Ejpg.html -->
 
 模型预览图片 | 水族馆 | 琪露诺
 

@@ -1,6 +1,6 @@
 # 文件:SeaFoxbanner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d4\ns6%3ASeaFoxbanner%2Egif.html -->
+<!-- source html: file/d/d4/ns6%3ASeaFoxbanner%2Egif.html -->
 
 SeaFox | 社团LOGO
 

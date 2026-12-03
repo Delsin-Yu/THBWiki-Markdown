@@ -1,6 +1,6 @@
 # 文件:MCG宫殿区00.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3AMCG%E5%AE%AB%E6%AE%BF%E5%8C%BA00%2Ejpg.html -->
+<!-- source html: file/5/53/ns6%3AMCG%E5%AE%AB%E6%AE%BF%E5%8C%BA00%2Ejpg.html -->
 
 MineCraft幻想乡
 

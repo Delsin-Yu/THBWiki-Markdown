@@ -1,6 +1,6 @@
 # 文件:ムガムビル6Mini签名板.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5d\ns6%3A%E3%83%A0%E3%82%AC%E3%83%A0%E3%83%93%E3%83%AB6Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
+<!-- source html: file/5/5d/ns6%3A%E3%83%A0%E3%82%AC%E3%83%A0%E3%83%93%E3%83%AB6Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
 
 特典图片 | 薬味さらい
 

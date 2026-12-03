@@ -1,6 +1,6 @@
 # 文件:八意永琳（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f2\ns6%3A%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/f/f2/ns6%3A%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

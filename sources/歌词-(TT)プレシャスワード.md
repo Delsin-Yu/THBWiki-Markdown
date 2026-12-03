@@ -1,6 +1,6 @@
 # 歌词:(TT)プレシャスワード
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\2\2a\ns512%3A%28TT%29%E3%83%97%E3%83%AC%E3%82%B7%E3%83%A3%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89.html -->
+<!-- source html: main/2/2a/ns512%3A%28TT%29%E3%83%97%E3%83%AC%E3%82%B7%E3%83%A3%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89.html -->
 
 IOSYS | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词
 

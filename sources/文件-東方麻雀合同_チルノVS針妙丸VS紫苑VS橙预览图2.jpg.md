@@ -1,6 +1,6 @@
 # 文件:東方麻雀合同_チルノVS針妙丸VS紫苑VS橙预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\69\ns6%3A%E6%9D%B1%E6%96%B9%E9%BA%BB%E9%9B%80%E5%90%88%E5%90%8C_%E3%83%81%E3%83%AB%E3%83%8EVS%E9%87%9D%E5%A6%99%E4%B8%B8VS%E7%B4%AB%E8%8B%91VS%E6%A9%99%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/6/69/ns6%3A%E6%9D%B1%E6%96%B9%E9%BA%BB%E9%9B%80%E5%90%88%E5%90%8C_%E3%83%81%E3%83%AB%E3%83%8EVS%E9%87%9D%E5%A6%99%E4%B8%B8VS%E7%B4%AB%E8%8B%91VS%E6%A9%99%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 baba精米所 | 同人志预览图片
 

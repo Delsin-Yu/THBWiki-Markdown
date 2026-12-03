@@ -1,6 +1,6 @@
 # 文件:Synchronicity（CielArc）预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1d\ns6%3ASynchronicity%EF%BC%88CielArc%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/1/1d/ns6%3ASynchronicity%EF%BC%88CielArc%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 CielArc | Spoo_and_Nick | 同人专辑预览图片
 

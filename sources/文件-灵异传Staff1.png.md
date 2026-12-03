@@ -1,6 +1,6 @@
 # 文件:灵异传Staff1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b2\ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0Staff1%2Epng.html -->
+<!-- source html: file/b/b2/ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0Staff1%2Epng.html -->
 
 东方灵异传结局图
 

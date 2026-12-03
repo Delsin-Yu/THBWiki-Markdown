@@ -1,6 +1,6 @@
 # 文件:Sur_Une_Spirale（同人志）预览图1.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9e\ns6%3ASur_Une_Spirale%EF%BC%88%E5%90%8C%E4%BA%BA%E5%BF%97%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Egif.html -->
+<!-- source html: file/9/9e/ns6%3ASur_Une_Spirale%EF%BC%88%E5%90%8C%E4%BA%BA%E5%BF%97%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Egif.html -->
 
 fractaleline | 同人志预览图片
 

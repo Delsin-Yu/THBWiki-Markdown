@@ -1,6 +1,6 @@
 # 東方海恵堂_～_Marine_Benefit./导航
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\e\e6\ns0%3A%E6%9D%B1%E6%96%B9%E6%B5%B7%E6%81%B5%E5%A0%82_%EF%BD%9E_Marine_Benefit%2E%2F%E5%AF%BC%E8%88%AA.html -->
+<!-- source html: main/e/e6/ns0%3A%E6%9D%B1%E6%96%B9%E6%B5%B7%E6%81%B5%E5%A0%82_%EF%BD%9E_Marine_Benefit%2E%2F%E5%AF%BC%E8%88%AA.html -->
 
 原色空間 | 导航栏模板
 

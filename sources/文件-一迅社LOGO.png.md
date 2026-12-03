@@ -1,6 +1,6 @@
 # 文件:一迅社LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c1\ns6%3A%E4%B8%80%E8%BF%85%E7%A4%BELOGO%2Epng.html -->
+<!-- source html: file/c/c1/ns6%3A%E4%B8%80%E8%BF%85%E7%A4%BELOGO%2Epng.html -->
 
 一迅社 | 企业LOGO
 

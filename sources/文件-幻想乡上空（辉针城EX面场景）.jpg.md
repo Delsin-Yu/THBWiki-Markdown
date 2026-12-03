@@ -1,6 +1,6 @@
 # 文件:幻想乡上空（辉针城EX面场景）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\39\ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%A1%E4%B8%8A%E7%A9%BA%EF%BC%88%E8%BE%89%E9%92%88%E5%9F%8EEX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/3/39/ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%A1%E4%B8%8A%E7%A9%BA%EF%BC%88%E8%BE%89%E9%92%88%E5%9F%8EEX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
 
 东方辉针城 | 幻想乡上空
 

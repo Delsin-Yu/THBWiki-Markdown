@@ -1,6 +1,6 @@
 # 文件:东方红魔乡side.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\69\ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E9%AD%94%E4%B9%A1side%2Ejpg.html -->
+<!-- source html: file/6/69/ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E9%AD%94%E4%B9%A1side%2Ejpg.html -->
 
 东方红魔乡 | 官方游戏光盘扫图
 

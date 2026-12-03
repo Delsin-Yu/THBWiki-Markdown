@@ -1,6 +1,6 @@
 # 文件:Jolly_Green_Giant.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\04\ns6%3AJolly_Green_Giant%2Ejpg.html -->
+<!-- source html: file/0/04/ns6%3AJolly_Green_Giant%2Ejpg.html -->
 
 少名针妙丸
 

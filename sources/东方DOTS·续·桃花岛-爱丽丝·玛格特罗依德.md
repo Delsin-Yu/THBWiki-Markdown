@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/爱丽丝·玛格特罗依德
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\8\80\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E7%BD%97%E4%BE%9D%E5%BE%B7.html -->
+<!-- source html: main/8/80/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E7%BD%97%E4%BE%9D%E5%BE%B7.html -->
 
 东方DOTS玩家社群
 
@@ -930,18 +930,21 @@
 #### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md)　[](./文件-THD2魔法使扫把.png.md) [](./文件-THD2七色水晶.png.md)
+
 ```
 
 
 #### 核心装备
 ```
 [](./文件-THD2冰精跳跃装置.png.md)　[](./文件-THD2油库里之杖.png.md)　[](./文件-THD2万宝槌.png.md)
+
 ```
 
 
 #### 可选装备
 ```
 [](./文件-THD2亡灵送行提灯.png.md)　[](./文件-THD2迷你八卦炉.png.md)　[](./文件-THD2魔法使的帽子.png.md)　[](./文件-THD2奇迹之星.png.md)　[](./文件-THD2碎骨笛.png.md) [](./文件-THD2破魔净灵札.png.md) [](./文件-THD2八云间隙发生器.png.md) [](./文件-THD2幻想乡日记.png.md)
+
 ```
 
 

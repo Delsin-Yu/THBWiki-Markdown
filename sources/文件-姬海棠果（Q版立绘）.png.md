@@ -1,6 +1,6 @@
 # 文件:姬海棠果（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\51\ns6%3A%E5%A7%AC%E6%B5%B7%E6%A3%A0%E6%9E%9C%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/5/51/ns6%3A%E5%A7%AC%E6%B5%B7%E6%A3%A0%E6%9E%9C%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

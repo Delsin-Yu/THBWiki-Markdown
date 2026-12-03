@@ -1,6 +1,6 @@
 # 文件:Pink_Company东方超变形博丽灵梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\80\ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/8/80/ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
 
 Pink_Company | 博丽灵梦 | 模型预览图片
 

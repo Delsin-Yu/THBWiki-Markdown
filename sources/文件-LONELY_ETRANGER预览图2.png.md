@@ -1,6 +1,6 @@
 # 文件:LONELY_ETRANGER预览图2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3b\ns6%3ALONELY_ETRANGER%E9%A2%84%E8%A7%88%E5%9B%BE2%2Epng.html -->
+<!-- source html: file/3/3b/ns6%3ALONELY_ETRANGER%E9%A2%84%E8%A7%88%E5%9B%BE2%2Epng.html -->
 
 EnHANCE_HEART | 同人志预览图片
 

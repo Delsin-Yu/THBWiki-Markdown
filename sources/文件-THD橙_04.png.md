@@ -1,6 +1,6 @@
 # 文件:THD橙_04.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a7\ns6%3ATHD%E6%A9%99_04%2Epng.html -->
+<!-- source html: file/a/a7/ns6%3ATHD%E6%A9%99_04%2Epng.html -->
 
 东方DOTS玩家社群
 

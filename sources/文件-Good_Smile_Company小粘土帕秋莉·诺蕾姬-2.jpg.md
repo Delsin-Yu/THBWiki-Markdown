@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company小粘土帕秋莉·诺蕾姬-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e1\ns6%3AGood_Smile_Company%E5%B0%8F%E7%B2%98%E5%9C%9F%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-2%2Ejpg.html -->
+<!-- source html: file/e/e1/ns6%3AGood_Smile_Company%E5%B0%8F%E7%B2%98%E5%9C%9F%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-2%2Ejpg.html -->
 
 Good_Smile_Company | 帕秋莉·诺蕾姬 | 模型预览图片
 

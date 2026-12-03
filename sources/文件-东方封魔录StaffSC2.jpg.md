@@ -1,6 +1,6 @@
 # 文件:东方封魔录StaffSC2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f8\ns6%3A%E4%B8%9C%E6%96%B9%E5%B0%81%E9%AD%94%E5%BD%95StaffSC2%2Ejpg.html -->
+<!-- source html: file/f/f8/ns6%3A%E4%B8%9C%E6%96%B9%E5%B0%81%E9%AD%94%E5%BD%95StaffSC2%2Ejpg.html -->
 
 东方封魔录结局图
 

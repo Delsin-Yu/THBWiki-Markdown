@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/犬走椛
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\0f\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E7%8A%AC%E8%B5%B0%E6%A4%9B.html -->
+<!-- source html: main/0/0f/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E7%8A%AC%E8%B5%B0%E6%A4%9B.html -->
 
 AvalonStudioOfficial
 
@@ -716,24 +716,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2河童木工刃.png.md) [](./文件-THD2天狗护符.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2半灵练习剑.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2迅捷扫把.png.md) [](./文件-THD2替身人偶.png.md) [](./文件-THD2白楼剑.png.md) [](./文件-THD2油库里之杖.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2楼观剑.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2光龙雷云钻.png.md)
+
 ```
 
 

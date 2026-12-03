@@ -1,6 +1,6 @@
 # 文件:THD2华扇v3大.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\27\ns6%3ATHD2%E5%8D%8E%E6%89%87v3%E5%A4%A7%2Epng.html -->
+<!-- source html: file/2/27/ns6%3ATHD2%E5%8D%8E%E6%89%87v3%E5%A4%A7%2Epng.html -->
 
 东方DOTS玩家社群
 

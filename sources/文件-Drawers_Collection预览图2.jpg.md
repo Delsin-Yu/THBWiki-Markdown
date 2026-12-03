@@ -1,6 +1,6 @@
 # 文件:Drawers_Collection预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\eb\ns6%3ADrawers_Collection%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/e/eb/ns6%3ADrawers_Collection%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 Drawers_Come_True | 同人志预览图片
 

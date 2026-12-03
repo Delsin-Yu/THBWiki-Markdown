@@ -1,6 +1,6 @@
 # 文件:Inferno（神曲）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d9\ns6%3AInferno%EF%BC%88%E7%A5%9E%E6%9B%B2%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/d/d9/ns6%3AInferno%EF%BC%88%E7%A5%9E%E6%9B%B2%EF%BC%89%2Ejpg.html -->
 
 克劳恩皮丝
 

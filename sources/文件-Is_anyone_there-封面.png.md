@@ -1,6 +1,6 @@
 # 文件:Is_anyone_there?封面.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\84\ns6%3AIs_anyone_there%3F%E5%B0%81%E9%9D%A2%2Epng.html -->
+<!-- source html: file/8/84/ns6%3AIs_anyone_there%3F%E5%B0%81%E9%9D%A2%2Epng.html -->
 
 专辑封面 | 封面图片 | 永久立体＜キュービックループ＞
 

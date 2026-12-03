@@ -1,6 +1,6 @@
 # 文件:东方辉针城disc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6c\ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E5%9F%8Edisc%2Ejpg.html -->
+<!-- source html: file/6/6c/ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E5%9F%8Edisc%2Ejpg.html -->
 
 东方辉针城 | 官方游戏光盘扫图 | 官方游戏碟面图
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色东风谷早苗-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\df\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-2%2Ejpg.html -->
+<!-- source html: file/d/df/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-2%2Ejpg.html -->
 
 GRIFFON | 东风谷早苗 | 模型预览图片
 

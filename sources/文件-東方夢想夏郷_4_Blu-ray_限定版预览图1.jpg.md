@@ -1,6 +1,6 @@
 # 文件:東方夢想夏郷_4_Blu-ray_限定版预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\de\ns6%3A%E6%9D%B1%E6%96%B9%E5%A4%A2%E6%83%B3%E5%A4%8F%E9%83%B7_4_Blu-ray_%E9%99%90%E5%AE%9A%E7%89%88%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/d/de/ns6%3A%E6%9D%B1%E6%96%B9%E5%A4%A2%E6%83%B3%E5%A4%8F%E9%83%B7_4_Blu-ray_%E9%99%90%E5%AE%9A%E7%89%88%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人视频预览图片 | 舞风
 

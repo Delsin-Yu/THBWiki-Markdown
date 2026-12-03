@@ -1,6 +1,6 @@
 # 文件:MCG天界01.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\90\ns6%3AMCG%E5%A4%A9%E7%95%8C01%2Epng.html -->
+<!-- source html: file/9/90/ns6%3AMCG%E5%A4%A9%E7%95%8C01%2Epng.html -->
 
 MineCraft幻想乡
 

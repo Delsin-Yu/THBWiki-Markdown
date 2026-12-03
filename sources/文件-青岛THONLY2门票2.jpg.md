@@ -1,6 +1,6 @@
 # 文件:青岛THONLY2门票2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\63\ns6%3A%E9%9D%92%E5%B2%9BTHONLY2%E9%97%A8%E7%A5%A82%2Ejpg.html -->
+<!-- source html: file/6/63/ns6%3A%E9%9D%92%E5%B2%9BTHONLY2%E9%97%A8%E7%A5%A82%2Ejpg.html -->
 
 幻想半日谈
 

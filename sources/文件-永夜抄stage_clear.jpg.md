@@ -1,6 +1,6 @@
 # 文件:永夜抄stage_clear.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5c\ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84stage_clear%2Ejpg.html -->
+<!-- source html: file/5/5c/ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84stage_clear%2Ejpg.html -->
 
 东方永夜抄
 

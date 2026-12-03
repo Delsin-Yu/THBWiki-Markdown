@@ -1,6 +1,6 @@
 # 文件:東方カートGRAND_PRIX!!预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8f\ns6%3A%E6%9D%B1%E6%96%B9%E3%82%AB%E3%83%BC%E3%83%88GRAND_PRIX%21%21%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/8/8f/ns6%3A%E6%9D%B1%E6%96%B9%E3%82%AB%E3%83%BC%E3%83%88GRAND_PRIX%21%21%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 きたのさと信号場 | 同人志预览图片
 

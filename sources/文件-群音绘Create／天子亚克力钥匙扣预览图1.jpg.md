@@ -1,6 +1,6 @@
 # 文件:群音绘Create／天子亚克力钥匙扣预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3A%E7%BE%A4%E9%9F%B3%E7%BB%98Create%EF%BC%8F%E5%A4%A9%E5%AD%90%E4%BA%9A%E5%85%8B%E5%8A%9B%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/ef/ns6%3A%E7%BE%A4%E9%9F%B3%E7%BB%98Create%EF%BC%8F%E5%A4%A9%E5%AD%90%E4%BA%9A%E5%85%8B%E5%8A%9B%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 群音绘Create
 

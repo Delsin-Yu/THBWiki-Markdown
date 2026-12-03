@@ -1,6 +1,6 @@
 # 文件:お嬢様の週末OFF_Mode预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3A%E3%81%8A%E5%AC%A2%E6%A7%98%E3%81%AE%E9%80%B1%E6%9C%ABOFF_Mode%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/5/53/ns6%3A%E3%81%8A%E5%AC%A2%E6%A7%98%E3%81%AE%E9%80%B1%E6%9C%ABOFF_Mode%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 Cardenal | 同人志预览图片
 

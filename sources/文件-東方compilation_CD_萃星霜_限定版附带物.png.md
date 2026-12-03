@@ -1,6 +1,6 @@
 # 文件:東方compilation_CD_萃星霜_限定版附带物.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\89\ns6%3A%E6%9D%B1%E6%96%B9compilation_CD_%E8%90%83%E6%98%9F%E9%9C%9C_%E9%99%90%E5%AE%9A%E7%89%88%E9%99%84%E5%B8%A6%E7%89%A9%2Epng.html -->
+<!-- source html: file/8/89/ns6%3A%E6%9D%B1%E6%96%B9compilation_CD_%E8%90%83%E6%98%9F%E9%9C%9C_%E9%99%90%E5%AE%9A%E7%89%88%E9%99%84%E5%B8%A6%E7%89%A9%2Epng.html -->
 
 Melonbooks_Records | 特典图片
 

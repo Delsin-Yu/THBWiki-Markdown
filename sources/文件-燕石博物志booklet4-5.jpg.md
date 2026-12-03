@@ -1,6 +1,6 @@
 # 文件:燕石博物志booklet4-5.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\97\ns6%3A%E7%87%95%E7%9F%B3%E5%8D%9A%E7%89%A9%E5%BF%97booklet4-5%2Ejpg.html -->
+<!-- source html: file/9/97/ns6%3A%E7%87%95%E7%9F%B3%E5%8D%9A%E7%89%A9%E5%BF%97booklet4-5%2Ejpg.html -->
 
 官方CD光盘扫图 | 燕石博物志
 

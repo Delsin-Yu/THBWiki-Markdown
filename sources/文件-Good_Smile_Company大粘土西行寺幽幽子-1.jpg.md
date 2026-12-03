@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土西行寺幽幽子-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\03\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-1%2Ejpg.html -->
+<!-- source html: file/0/03/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-1%2Ejpg.html -->
 
 Good_Smile_Company | 模型预览图片 | 西行寺幽幽子
 

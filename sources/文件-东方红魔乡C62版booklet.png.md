@@ -1,6 +1,6 @@
 # 文件:东方红魔乡C62版booklet.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E9%AD%94%E4%B9%A1C62%E7%89%88booklet%2Epng.html -->
+<!-- source html: file/5/53/ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E9%AD%94%E4%B9%A1C62%E7%89%88booklet%2Epng.html -->
 
 东方红魔乡 | 东方红魔乡C62版 | 官方游戏光盘扫图
 

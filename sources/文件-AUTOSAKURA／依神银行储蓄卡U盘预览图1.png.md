@@ -1,6 +1,6 @@
 # 文件:AUTOSAKURA／依神银行储蓄卡U盘预览图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9e\ns6%3AAUTOSAKURA%EF%BC%8F%E4%BE%9D%E7%A5%9E%E9%93%B6%E8%A1%8C%E5%82%A8%E8%93%84%E5%8D%A1U%E7%9B%98%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/9/9e/ns6%3AAUTOSAKURA%EF%BC%8F%E4%BE%9D%E7%A5%9E%E9%93%B6%E8%A1%8C%E5%82%A8%E8%93%84%E5%8D%A1U%E7%9B%98%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
 
 AUTOSAKURA | 周边预览图片
 

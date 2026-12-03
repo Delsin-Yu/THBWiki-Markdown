@@ -1,11 +1,12 @@
 # 文件:My_Friend5.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\17\ns6%3AMy_Friend5%2Epng.html -->
+<!-- source html: file/1/17/ns6%3AMy_Friend5%2Epng.html -->
 
 My_Friend
 
 ```
 イラスト：たこ（アンニュイ赤蛸） 源地址：[[1]](http://project-d.biz/reimu/myfriend05_top.png)
+
 ```
 
 

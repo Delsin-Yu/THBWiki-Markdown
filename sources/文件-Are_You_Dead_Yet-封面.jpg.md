@@ -1,6 +1,6 @@
 # 文件:Are_You_Dead_Yet?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3AAre_You_Dead_Yet%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/c/ce/ns6%3AAre_You_Dead_Yet%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 フレキシ | 同人志封面 | 封面图片
 

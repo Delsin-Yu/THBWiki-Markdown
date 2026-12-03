@@ -1,6 +1,6 @@
 # 文件:深秘乐曲集bookletcover.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\59\ns6%3A%E6%B7%B1%E7%A7%98%E4%B9%90%E6%9B%B2%E9%9B%86bookletcover%2Ejpg.html -->
+<!-- source html: file/5/59/ns6%3A%E6%B7%B1%E7%A7%98%E4%B9%90%E6%9B%B2%E9%9B%86bookletcover%2Ejpg.html -->
 
 官方CD光盘扫图 | 深秘乐曲集
 

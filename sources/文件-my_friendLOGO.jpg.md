@@ -1,6 +1,6 @@
 # 文件:my_friendLOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\22\ns6%3Amy_friendLOGO%2Ejpg.html -->
+<!-- source html: file/2/22/ns6%3Amy_friendLOGO%2Ejpg.html -->
 
 My_Friend | Project-D | 活动LOGO
 

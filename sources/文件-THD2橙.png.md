@@ -1,6 +1,6 @@
 # 文件:THD2橙.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6b\ns6%3ATHD2%E6%A9%99%2Epng.html -->
+<!-- source html: file/6/6b/ns6%3ATHD2%E6%A9%99%2Epng.html -->
 
 THD2
 

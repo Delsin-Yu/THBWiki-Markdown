@@ -1,6 +1,6 @@
 # 文件:THD2魂魄妖梦_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c3\ns6%3ATHD2%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/c/c3/ns6%3ATHD2%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:THD2宇佐见堇子_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\85\ns6%3ATHD2%E5%AE%87%E4%BD%90%E8%A7%81%E5%A0%87%E5%AD%90_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/8/85/ns6%3ATHD2%E5%AE%87%E4%BD%90%E8%A7%81%E5%A0%87%E5%AD%90_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

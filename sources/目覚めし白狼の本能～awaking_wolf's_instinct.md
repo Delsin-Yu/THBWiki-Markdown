@@ -1,6 +1,6 @@
 # 觉醒白狼的本能～awaking_wolf's_instinct
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\3f\ns0%3A%E8%A7%89%E9%86%92%E7%99%BD%E7%8B%BC%E7%9A%84%E6%9C%AC%E8%83%BD%EF%BD%9Eawaking_wolf%27s_instinct.html -->
+<!-- source html: main/3/3f/ns0%3A%E8%A7%89%E9%86%92%E7%99%BD%E7%8B%BC%E7%9A%84%E6%9C%AC%E8%83%BD%EF%BD%9Eawaking_wolf%27s_instinct.html -->
 
 由 戦ピー 创作的东方风自作曲，原名 目覚めし白狼の本能～awaking wolf's instinct
 

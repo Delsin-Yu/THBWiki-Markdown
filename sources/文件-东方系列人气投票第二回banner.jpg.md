@@ -1,6 +1,6 @@
 # 文件:东方系列人气投票第二回banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ea\ns6%3A%E4%B8%9C%E6%96%B9%E7%B3%BB%E5%88%97%E4%BA%BA%E6%B0%94%E6%8A%95%E7%A5%A8%E7%AC%AC%E4%BA%8C%E5%9B%9Ebanner%2Ejpg.html -->
+<!-- source html: file/e/ea/ns6%3A%E4%B8%9C%E6%96%B9%E7%B3%BB%E5%88%97%E4%BA%BA%E6%B0%94%E6%8A%95%E7%A5%A8%E7%AC%AC%E4%BA%8C%E5%9B%9Ebanner%2Ejpg.html -->
 
 东方系列人气投票 | 活动Banner
 

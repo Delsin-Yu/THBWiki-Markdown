@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色物部布都-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\91\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E7%89%A9%E9%83%A8%E5%B8%83%E9%83%BD-1%2Ejpg.html -->
+<!-- source html: file/9/91/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E7%89%A9%E9%83%A8%E5%B8%83%E9%83%BD-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 物部布都
 

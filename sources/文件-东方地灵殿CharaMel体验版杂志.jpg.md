@@ -1,6 +1,6 @@
 # 文件:东方地灵殿CharaMel体验版杂志.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3A%E4%B8%9C%E6%96%B9%E5%9C%B0%E7%81%B5%E6%AE%BFCharaMel%E4%BD%93%E9%AA%8C%E7%89%88%E6%9D%82%E5%BF%97%2Ejpg.html -->
+<!-- source html: file/b/b6/ns6%3A%E4%B8%9C%E6%96%B9%E5%9C%B0%E7%81%B5%E6%AE%BFCharaMel%E4%BD%93%E9%AA%8C%E7%89%88%E6%9D%82%E5%BF%97%2Ejpg.html -->
 
 Chara☆Mel | 东方地灵殿 | 官方游戏体验版光盘扫图
 

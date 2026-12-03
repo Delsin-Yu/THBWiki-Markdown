@@ -1,6 +1,6 @@
 # 文件:THD-Yugi.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\81\ns6%3ATHD-Yugi%2Ejpg.html -->
+<!-- source html: file/8/81/ns6%3ATHD-Yugi%2Ejpg.html -->
 
 东方DOTS制作组
 

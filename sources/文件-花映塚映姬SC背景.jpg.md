@@ -1,6 +1,6 @@
 # 文件:花映塚映姬SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\95\ns6%3A%E8%8A%B1%E6%98%A0%E5%A1%9A%E6%98%A0%E5%A7%ACSC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/9/95/ns6%3A%E8%8A%B1%E6%98%A0%E5%A1%9A%E6%98%A0%E5%A7%ACSC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方花映塚
 

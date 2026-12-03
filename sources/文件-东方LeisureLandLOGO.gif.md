@@ -1,6 +1,6 @@
 # 文件:东方LeisureLandLOGO.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\73\ns6%3A%E4%B8%9C%E6%96%B9LeisureLandLOGO%2Egif.html -->
+<!-- source html: file/7/73/ns6%3A%E4%B8%9C%E6%96%B9LeisureLandLOGO%2Egif.html -->
 
 东方LeisureLand | 活动LOGO
 

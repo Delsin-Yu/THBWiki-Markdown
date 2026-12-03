@@ -1,6 +1,6 @@
 # 文件:THD2敏捷主属性图标.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\02\ns6%3ATHD2%E6%95%8F%E6%8D%B7%E4%B8%BB%E5%B1%9E%E6%80%A7%E5%9B%BE%E6%A0%87%2Epng.html -->
+<!-- source html: file/0/02/ns6%3ATHD2%E6%95%8F%E6%8D%B7%E4%B8%BB%E5%B1%9E%E6%80%A7%E5%9B%BE%E6%A0%87%2Epng.html -->
 
 THD2
 

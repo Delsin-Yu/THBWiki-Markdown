@@ -1,6 +1,6 @@
 # 文件:Mr.J.AND头像.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b9\ns6%3AMr%2EJ%2EAND%E5%A4%B4%E5%83%8F%2Ejpg.html -->
+<!-- source html: file/b/b9/ns6%3AMr%2EJ%2EAND%E5%A4%B4%E5%83%8F%2Ejpg.html -->
 
 Mr.J.AND
 

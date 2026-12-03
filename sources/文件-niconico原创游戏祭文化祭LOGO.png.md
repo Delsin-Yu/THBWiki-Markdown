@@ -1,6 +1,6 @@
 # 文件:niconico原创游戏祭文化祭LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\21\ns6%3Aniconico%E5%8E%9F%E5%88%9B%E6%B8%B8%E6%88%8F%E7%A5%AD%E6%96%87%E5%8C%96%E7%A5%ADLOGO%2Epng.html -->
+<!-- source html: file/2/21/ns6%3Aniconico%E5%8E%9F%E5%88%9B%E6%B8%B8%E6%88%8F%E7%A5%AD%E6%96%87%E5%8C%96%E7%A5%ADLOGO%2Epng.html -->
 
 niconico原创游戏祭 | 活动LOGO
 

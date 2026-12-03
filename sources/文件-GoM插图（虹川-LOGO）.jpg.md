@@ -1,6 +1,6 @@
 # 文件:GoM插图（虹川-LOGO）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\49\ns6%3AGoM%E6%8F%92%E5%9B%BE%EF%BC%88%E8%99%B9%E5%B7%9D-LOGO%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/4/49/ns6%3AGoM%E6%8F%92%E5%9B%BE%EF%BC%88%E8%99%B9%E5%B7%9D-LOGO%EF%BC%89%2Ejpg.html -->
 
 普莉兹姆利巴三姐妹 | 魔理沙的魔法书
 

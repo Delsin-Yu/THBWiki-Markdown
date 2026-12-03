@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定2P色西行寺幽幽子-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d9\ns6%3AGRIFFON%E9%99%90%E5%AE%9A2P%E8%89%B2%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-1%2Ejpg.html -->
+<!-- source html: file/d/d9/ns6%3AGRIFFON%E9%99%90%E5%AE%9A2P%E8%89%B2%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 西行寺幽幽子
 

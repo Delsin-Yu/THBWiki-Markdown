@@ -1,6 +1,6 @@
 # 文件:THD2铃仙·优昙华院·因幡_02_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\18\ns6%3ATHD2%E9%93%83%E4%BB%99%C2%B7%E4%BC%98%E6%98%99%E5%8D%8E%E9%99%A2%C2%B7%E5%9B%A0%E5%B9%A1_02_new%2Epng.html -->
+<!-- source html: file/1/18/ns6%3ATHD2%E9%93%83%E4%BB%99%C2%B7%E4%BC%98%E6%98%99%E5%8D%8E%E9%99%A2%C2%B7%E5%9B%A0%E5%B9%A1_02_new%2Epng.html -->
 
 东方DOTS玩家社群
 

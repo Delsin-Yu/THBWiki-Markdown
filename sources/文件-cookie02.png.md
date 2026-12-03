@@ -1,6 +1,6 @@
 # 文件:cookie02.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\33\ns6%3Acookie02%2Epng.html -->
+<!-- source html: file/3/33/ns6%3Acookie02%2Epng.html -->
 
 曲奇
 

@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/村纱水蜜
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\30\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C.html -->
+<!-- source html: main/3/30/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C.html -->
 
 东方DOTS玩家社群
 
@@ -740,6 +740,7 @@
 ### 出门装备
 ```
 [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2神奇蘑菇.png.md)
+
 ```
 
   
@@ -752,6 +753,7 @@
 ### 前期装备
 ```
 [](./文件-THD2魔力扫把.png.md) [](./文件-THD2铁质短刀.png.md) [](./文件-THD2高阶魔法书.png.md)
+
 ```
 
   
@@ -764,6 +766,7 @@
 ### 核心装备
 ```
  [](./文件-THD2魔力扫把.png.md) [](./文件-THD2红魔火箭1级.png.md) [](./文件-THD2油库里之杖.png.md) [](./文件-THD2鸦天狗.png.md) [](./文件-THD2侦查守卫.png.md) [](./文件-THD2岗哨守卫.png.md)
+
 ```
 
   
@@ -778,6 +781,7 @@
 ### 可选装备
 ```
 [](./文件-THD2不明的秒计时.png.md) [](./文件-THD2月兔粉碎巨刃.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2死神之大镰刀.png.md) [](./文件-THD2楼观剑.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2光龙雷云钻.png.md)
+
 ```
 
   

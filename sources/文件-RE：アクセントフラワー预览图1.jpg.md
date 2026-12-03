@@ -1,6 +1,6 @@
 # 文件:RE：アクセントフラワー预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2c\ns6%3ARE%EF%BC%9A%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/2/2c/ns6%3ARE%EF%BC%9A%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人志预览图片 | 棒電気
 

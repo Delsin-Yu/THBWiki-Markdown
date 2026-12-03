@@ -1,6 +1,6 @@
 # 文件:Alya／宇佐見菫子の預金通帳实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5e\ns6%3AAlya%EF%BC%8F%E5%AE%87%E4%BD%90%E8%A6%8B%E8%8F%AB%E5%AD%90%E3%81%AE%E9%A0%90%E9%87%91%E9%80%9A%E5%B8%B3%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/5/5e/ns6%3AAlya%EF%BC%8F%E5%AE%87%E4%BD%90%E8%A6%8B%E8%8F%AB%E5%AD%90%E3%81%AE%E9%A0%90%E9%87%91%E9%80%9A%E5%B8%B3%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 Alya | 周边预览图片
 

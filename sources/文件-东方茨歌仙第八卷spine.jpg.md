@@ -1,6 +1,6 @@
 # 文件:东方茨歌仙第八卷spine.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b5\ns6%3A%E4%B8%9C%E6%96%B9%E8%8C%A8%E6%AD%8C%E4%BB%99%E7%AC%AC%E5%85%AB%E5%8D%B7spine%2Ejpg.html -->
+<!-- source html: file/b/b5/ns6%3A%E4%B8%9C%E6%96%B9%E8%8C%A8%E6%AD%8C%E4%BB%99%E7%AC%AC%E5%85%AB%E5%8D%B7spine%2Ejpg.html -->
 
 东方茨歌仙
 

@@ -1,6 +1,6 @@
 # 文件:东方名华祭banner2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3A%E4%B8%9C%E6%96%B9%E5%90%8D%E5%8D%8E%E7%A5%ADbanner2%2Epng.html -->
+<!-- source html: file/5/5b/ns6%3A%E4%B8%9C%E6%96%B9%E5%90%8D%E5%8D%8E%E7%A5%ADbanner2%2Epng.html -->
 
 东方名华祭 | 活动LOGO
 

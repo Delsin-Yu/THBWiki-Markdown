@@ -1,6 +1,6 @@
 # 文件:JinXbanner1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ec\ns6%3AJinXbanner1%2Epng.html -->
+<!-- source html: file/e/ec/ns6%3AJinXbanner1%2Epng.html -->
 
 JinX | 社团LOGO
 

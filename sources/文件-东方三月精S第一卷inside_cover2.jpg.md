@@ -1,6 +1,6 @@
 # 文件:东方三月精S第一卷inside_cover2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ac\ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BES%E7%AC%AC%E4%B8%80%E5%8D%B7inside_cover2%2Ejpg.html -->
+<!-- source html: file/a/ac/ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BES%E7%AC%AC%E4%B8%80%E5%8D%B7inside_cover2%2Ejpg.html -->
 
 东方三月精_～_Strange_and_Bright_Nature_Deity.
 

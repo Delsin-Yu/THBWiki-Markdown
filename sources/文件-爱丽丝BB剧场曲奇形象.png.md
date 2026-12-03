@@ -1,6 +1,6 @@
 # 文件:爱丽丝BB剧场曲奇形象.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\13\ns6%3A%E7%88%B1%E4%B8%BD%E4%B8%9DBB%E5%89%A7%E5%9C%BA%E6%9B%B2%E5%A5%87%E5%BD%A2%E8%B1%A1%2Epng.html -->
+<!-- source html: file/1/13/ns6%3A%E7%88%B1%E4%B8%BD%E4%B8%9DBB%E5%89%A7%E5%9C%BA%E6%9B%B2%E5%A5%87%E5%BD%A2%E8%B1%A1%2Epng.html -->
 
 曲奇
 

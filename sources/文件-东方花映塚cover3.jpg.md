@@ -1,6 +1,6 @@
 # 文件:东方花映塚cover3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1a\ns6%3A%E4%B8%9C%E6%96%B9%E8%8A%B1%E6%98%A0%E5%A1%9Acover3%2Ejpg.html -->
+<!-- source html: file/1/1a/ns6%3A%E4%B8%9C%E6%96%B9%E8%8A%B1%E6%98%A0%E5%A1%9Acover3%2Ejpg.html -->
 
 东方花映塚 | 官方游戏光盘扫图
 

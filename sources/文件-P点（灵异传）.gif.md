@@ -1,6 +1,6 @@
 # 文件:P点（灵异传）.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\79\ns6%3AP%E7%82%B9%EF%BC%88%E7%81%B5%E5%BC%82%E4%BC%A0%EF%BC%89%2Egif.html -->
+<!-- source html: file/7/79/ns6%3AP%E7%82%B9%EF%BC%88%E7%81%B5%E5%BC%82%E4%BC%A0%EF%BC%89%2Egif.html -->
 
 东方灵异传
 

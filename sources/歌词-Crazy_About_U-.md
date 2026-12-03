@@ -1,6 +1,6 @@
 # 歌词:Crazy_About_U?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\07\ns512%3ACrazy_About_U%3F.html -->
+<!-- source html: main/0/07/ns512%3ACrazy_About_U%3F.html -->
 
 使用了翻译表的页面 | 有翻译的歌词 | 歌词 | 発熱巫女～ず | 英文歌词
 

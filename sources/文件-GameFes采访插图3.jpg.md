@@ -1,6 +1,6 @@
 # 文件:GameFes采访插图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\ba\ns6%3AGameFes%E9%87%87%E8%AE%BF%E6%8F%92%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/b/ba/ns6%3AGameFes%E9%87%87%E8%AE%BF%E6%8F%92%E5%9B%BE3%2Ejpg.html -->
 
 GameFes
 

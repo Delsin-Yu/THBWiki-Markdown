@@ -1,6 +1,6 @@
 # 文件:梦境世界（绀珠传EX面场景）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\de\ns6%3A%E6%A2%A6%E5%A2%83%E4%B8%96%E7%95%8C%EF%BC%88%E7%BB%80%E7%8F%A0%E4%BC%A0EX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/d/de/ns6%3A%E6%A2%A6%E5%A2%83%E4%B8%96%E7%95%8C%EF%BC%88%E7%BB%80%E7%8F%A0%E4%BC%A0EX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
 
 东方绀珠传 | 梦境世界
 

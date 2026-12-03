@@ -1,6 +1,6 @@
 # 文件:History_of_DW_／_Paranoia预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3AHistory_of_DW_%EF%BC%8F_Paranoia%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/e/ef/ns6%3AHistory_of_DW_%EF%BC%8F_Paranoia%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 DiGiTAL_WiNG | 同人志预览图片
 

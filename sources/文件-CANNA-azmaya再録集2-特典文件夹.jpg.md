@@ -1,6 +1,6 @@
 # 文件:CANNA-azmaya再録集2-特典文件夹.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\26\ns6%3ACANNA-azmaya%E5%86%8D%E9%8C%B2%E9%9B%862-%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
+<!-- source html: file/2/26/ns6%3ACANNA-azmaya%E5%86%8D%E9%8C%B2%E9%9B%862-%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
 
 あずまあや | 特典图片
 

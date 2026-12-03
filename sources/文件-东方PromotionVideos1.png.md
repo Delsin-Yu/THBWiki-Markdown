@@ -1,6 +1,6 @@
 # 文件:东方PromotionVideos1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\91\ns6%3A%E4%B8%9C%E6%96%B9PromotionVideos1%2Epng.html -->
+<!-- source html: file/9/91/ns6%3A%E4%B8%9C%E6%96%B9PromotionVideos1%2Epng.html -->
 
 Super东方投稿祭
 

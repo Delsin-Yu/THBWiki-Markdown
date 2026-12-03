@@ -1,6 +1,6 @@
 # 文件:Nami_Haven_LOGOv2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3ANami_Haven_LOGOv2%2Epng.html -->
+<!-- source html: file/3/32/ns6%3ANami_Haven_LOGOv2%2Epng.html -->
 
 Nami_Haven | 社团LOGO
 

@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/芙兰朵露·斯卡雷特
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\2\20\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B9.html -->
+<!-- source html: main/2/20/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B9.html -->
 
 AvalonStudioOfficial
 
@@ -831,24 +831,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2木盾.png.md) [](./文件-THD2妖精之翼.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2河童冲锋手枪.png.md) [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2坏人卡.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2念缚灵的船勾.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2龙星.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2白楼剑.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2真澄之镜.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2油库里之杖.png.md) [](./文件-THD2替身人偶.png.md) [](./文件-THD2月兔粉碎巨刃.png.md) [](./文件-THD2魔人经卷.png.md)
+
 ```
 
 

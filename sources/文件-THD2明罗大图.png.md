@@ -1,6 +1,6 @@
 # 文件:THD2明罗大图.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cf\ns6%3ATHD2%E6%98%8E%E7%BD%97%E5%A4%A7%E5%9B%BE%2Epng.html -->
+<!-- source html: file/c/cf/ns6%3ATHD2%E6%98%8E%E7%BD%97%E5%A4%A7%E5%9B%BE%2Epng.html -->
 
 东方DOTS玩家社群
 

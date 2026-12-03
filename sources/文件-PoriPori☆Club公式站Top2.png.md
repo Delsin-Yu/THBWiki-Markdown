@@ -1,6 +1,6 @@
 # 文件:PoriPori☆Club公式站Top2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\50\ns6%3APoriPori%E2%98%86Club%E5%85%AC%E5%BC%8F%E7%AB%99Top2%2Epng.html -->
+<!-- source html: file/5/50/ns6%3APoriPori%E2%98%86Club%E5%85%AC%E5%BC%8F%E7%AB%99Top2%2Epng.html -->
 
 PoriPori☆Club
 

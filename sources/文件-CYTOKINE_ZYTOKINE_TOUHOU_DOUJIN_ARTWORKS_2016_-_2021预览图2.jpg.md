@@ -1,6 +1,6 @@
 # 文件:CYTOKINE_ZYTOKINE_TOUHOU_DOUJIN_ARTWORKS_2016_-_2021预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cf\ns6%3ACYTOKINE_ZYTOKINE_TOUHOU_DOUJIN_ARTWORKS_2016_-_2021%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/c/cf/ns6%3ACYTOKINE_ZYTOKINE_TOUHOU_DOUJIN_ARTWORKS_2016_-_2021%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 CYTOKINE | ZYTOKINE | 同人志预览图片
 

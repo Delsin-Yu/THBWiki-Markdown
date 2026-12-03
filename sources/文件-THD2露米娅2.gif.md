@@ -1,6 +1,6 @@
 # 文件:THD2露米娅2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c4\ns6%3ATHD2%E9%9C%B2%E7%B1%B3%E5%A8%852%2Egif.html -->
+<!-- source html: file/c/c4/ns6%3ATHD2%E9%9C%B2%E7%B1%B3%E5%A8%852%2Egif.html -->
 
 THD2
 

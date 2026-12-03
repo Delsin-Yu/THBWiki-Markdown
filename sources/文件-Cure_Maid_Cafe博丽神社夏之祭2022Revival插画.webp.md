@@ -1,6 +1,6 @@
 # 文件:Cure_Maid_Cafe博丽神社夏之祭2022Revival插画.webp
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3ACure_Maid_Cafe%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E5%A4%8F%E4%B9%8B%E7%A5%AD2022Revival%E6%8F%92%E7%94%BB%2Ewebp.html -->
+<!-- source html: file/3/38/ns6%3ACure_Maid_Cafe%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E5%A4%8F%E4%B9%8B%E7%A5%AD2022Revival%E6%8F%92%E7%94%BB%2Ewebp.html -->
 
 东方Project×百货商场活动
 

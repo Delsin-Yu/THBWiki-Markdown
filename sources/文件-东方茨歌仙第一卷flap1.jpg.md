@@ -1,6 +1,6 @@
 # 文件:东方茨歌仙第一卷flap1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3A%E4%B8%9C%E6%96%B9%E8%8C%A8%E6%AD%8C%E4%BB%99%E7%AC%AC%E4%B8%80%E5%8D%B7flap1%2Ejpg.html -->
+<!-- source html: file/3/32/ns6%3A%E4%B8%9C%E6%96%B9%E8%8C%A8%E6%AD%8C%E4%BB%99%E7%AC%AC%E4%B8%80%E5%8D%B7flap1%2Ejpg.html -->
 
 东方茨歌仙
 

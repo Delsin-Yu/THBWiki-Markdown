@@ -1,6 +1,6 @@
 # 文件:白玉家／东方PROJECT角色拼豆预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c1\ns6%3A%E7%99%BD%E7%8E%89%E5%AE%B6%EF%BC%8F%E4%B8%9C%E6%96%B9PROJECT%E8%A7%92%E8%89%B2%E6%8B%BC%E8%B1%86%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/c/c1/ns6%3A%E7%99%BD%E7%8E%89%E5%AE%B6%EF%BC%8F%E4%B8%9C%E6%96%B9PROJECT%E8%A7%92%E8%89%B2%E6%8B%BC%E8%B1%86%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 白玉家
 

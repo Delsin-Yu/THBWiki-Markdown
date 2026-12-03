@@ -1,6 +1,6 @@
 # 文件:MAID_MAID_MAID＃预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\17\ns6%3AMAID_MAID_MAID%EF%BC%83%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/1/17/ns6%3AMAID_MAID_MAID%EF%BC%83%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 いちたすいちは | 同人志预览图片
 

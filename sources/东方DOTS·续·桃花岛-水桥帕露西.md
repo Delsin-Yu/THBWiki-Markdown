@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/水桥帕露西
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\63\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%B0%B4%E6%A1%A5%E5%B8%95%E9%9C%B2%E8%A5%BF.html -->
+<!-- source html: main/6/63/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%B0%B4%E6%A1%A5%E5%B8%95%E9%9C%B2%E8%A5%BF.html -->
 
 东方DOTS玩家社群
 

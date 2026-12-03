@@ -1,6 +1,6 @@
 # 歌词:DIE_for_ME?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\36\ns512%3ADIE_for_ME%3F.html -->
+<!-- source html: main/3/36/ns512%3ADIE_for_ME%3F.html -->
 
 A-One | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 英文歌词
 

@@ -1,6 +1,6 @@
 # 文件:John采访.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\69\ns6%3AJohn%E9%87%87%E8%AE%BF%2Ejpg.html -->
+<!-- source html: file/6/69/ns6%3AJohn%E9%87%87%E8%AE%BF%2Ejpg.html -->
 
 ZUN
 

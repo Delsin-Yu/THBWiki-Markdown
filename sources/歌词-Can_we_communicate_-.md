@@ -1,6 +1,6 @@
 # 歌词:Can_we_communicate_?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\d1\ns512%3ACan_we_communicate_%3F.html -->
+<!-- source html: main/d/d1/ns512%3ACan_we_communicate_%3F.html -->
 
 SOUND_HOLIC | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 英文歌词
 

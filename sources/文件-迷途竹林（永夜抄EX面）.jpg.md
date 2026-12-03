@@ -1,6 +1,6 @@
 # 文件:迷途竹林（永夜抄EX面）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8f\ns6%3A%E8%BF%B7%E9%80%94%E7%AB%B9%E6%9E%97%EF%BC%88%E6%B0%B8%E5%A4%9C%E6%8A%84EX%E9%9D%A2%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/8/8f/ns6%3A%E8%BF%B7%E9%80%94%E7%AB%B9%E6%9E%97%EF%BC%88%E6%B0%B8%E5%A4%9C%E6%8A%84EX%E9%9D%A2%EF%BC%89%2Ejpg.html -->
 
 东方永夜抄 | 迷途竹林
 

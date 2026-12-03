@@ -1,6 +1,6 @@
 # 文件:Witches'_Tea_Party预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a2\ns6%3AWitches%27_Tea_Party%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/a/a2/ns6%3AWitches%27_Tea_Party%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 くらっしゅハウス | 同人志预览图片
 

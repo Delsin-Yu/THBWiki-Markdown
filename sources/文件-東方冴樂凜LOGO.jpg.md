@@ -1,6 +1,6 @@
 # 文件:東方冴樂凜LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2e\ns6%3A%E6%9D%B1%E6%96%B9%E5%86%B4%E6%A8%82%E5%87%9CLOGO%2Ejpg.html -->
+<!-- source html: file/2/2e/ns6%3A%E6%9D%B1%E6%96%B9%E5%86%B4%E6%A8%82%E5%87%9CLOGO%2Ejpg.html -->
 
 東方冴樂凜 | 活动LOGO
 

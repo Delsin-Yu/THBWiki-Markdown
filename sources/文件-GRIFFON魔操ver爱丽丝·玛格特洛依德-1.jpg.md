@@ -1,6 +1,6 @@
 # 文件:GRIFFON魔操ver爱丽丝·玛格特洛依德-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\88\ns6%3AGRIFFON%E9%AD%94%E6%93%8Dver%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E6%B4%9B%E4%BE%9D%E5%BE%B7-1%2Ejpg.html -->
+<!-- source html: file/8/88/ns6%3AGRIFFON%E9%AD%94%E6%93%8Dver%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E6%B4%9B%E4%BE%9D%E5%BE%B7-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 爱丽丝·玛格特洛依德
 

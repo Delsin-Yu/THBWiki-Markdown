@@ -1,6 +1,6 @@
 # 文件:灵烈传开瓶组GoodEnding2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\96\ns6%3A%E7%81%B5%E7%83%88%E4%BC%A0%E5%BC%80%E7%93%B6%E7%BB%84GoodEnding2%2Epng.html -->
+<!-- source html: file/9/96/ns6%3A%E7%81%B5%E7%83%88%E4%BC%A0%E5%BC%80%E7%93%B6%E7%BB%84GoodEnding2%2Epng.html -->
 
 トリック・ノスタルジー
 

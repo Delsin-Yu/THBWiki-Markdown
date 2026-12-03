@@ -1,6 +1,6 @@
 # 文件:lostword神子.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2b\ns6%3Alostword%E7%A5%9E%E5%AD%90%2Ejpeg.html -->
+<!-- source html: file/2/2b/ns6%3Alostword%E7%A5%9E%E5%AD%90%2Ejpeg.html -->
 
 丰聪耳神子
 

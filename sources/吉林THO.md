@@ -1,6 +1,6 @@
 # 吉林东方主题活动集合页
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\6b\ns0%3A%E5%90%89%E6%9E%97%E4%B8%9C%E6%96%B9%E4%B8%BB%E9%A2%98%E6%B4%BB%E5%8A%A8%E9%9B%86%E5%90%88%E9%A1%B5.html -->
+<!-- source html: main/6/6b/ns0%3A%E5%90%89%E6%9E%97%E4%B8%9C%E6%96%B9%E4%B8%BB%E9%A2%98%E6%B4%BB%E5%8A%A8%E9%9B%86%E5%90%88%E9%A1%B5.html -->
 
 记录吉林市东方主题活动的集合页
 

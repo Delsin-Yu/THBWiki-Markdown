@@ -1,6 +1,6 @@
 # 歌词:TILL_WHEN?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\f\fe\ns512%3ATILL_WHEN%3F.html -->
+<!-- source html: main/f/fe/ns512%3ATILL_WHEN%3F.html -->
 
 使用了翻译表的页面 | 日文歌词 | 暁Records | 有翻译的歌词 | 歌词 | 英文歌词
 

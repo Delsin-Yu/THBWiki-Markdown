@@ -1,6 +1,6 @@
 # 文件:Prismatic（同人志）预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\08\ns6%3APrismatic%EF%BC%88%E5%90%8C%E4%BA%BA%E5%BF%97%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/0/08/ns6%3APrismatic%EF%BC%88%E5%90%8C%E4%BA%BA%E5%BF%97%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 EdelSounds | 同人志预览图片
 

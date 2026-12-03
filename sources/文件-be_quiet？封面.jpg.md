@@ -1,6 +1,6 @@
 # 文件:be_quiet？封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9e\ns6%3Abe_quiet%EF%BC%9F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/9/9e/ns6%3Abe_quiet%EF%BC%9F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 くらげのしおから | 同人志封面 | 封面图片
 

@@ -1,6 +1,6 @@
 # 文件:Amateras_Records_Best_Vol.1限定盤封套.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e1\ns6%3AAmateras_Records_Best_Vol%2E1%E9%99%90%E5%AE%9A%E7%9B%A4%E5%B0%81%E5%A5%97%2Ejpg.html -->
+<!-- source html: file/e/e1/ns6%3AAmateras_Records_Best_Vol%2E1%E9%99%90%E5%AE%9A%E7%9B%A4%E5%B0%81%E5%A5%97%2Ejpg.html -->
 
 Amateras_Records | 特典图片
 

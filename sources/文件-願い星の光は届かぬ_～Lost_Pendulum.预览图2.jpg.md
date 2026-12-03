@@ -1,6 +1,6 @@
 # 文件:願い星の光は届かぬ_～Lost_Pendulum.预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7b\ns6%3A%E9%A1%98%E3%81%84%E6%98%9F%E3%81%AE%E5%85%89%E3%81%AF%E5%B1%8A%E3%81%8B%E3%81%AC_%EF%BD%9ELost_Pendulum%2E%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/7/7b/ns6%3A%E9%A1%98%E3%81%84%E6%98%9F%E3%81%AE%E5%85%89%E3%81%AF%E5%B1%8A%E3%81%8B%E3%81%AC_%EF%BD%9ELost_Pendulum%2E%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 こもりきり。 | 同人志预览图片
 

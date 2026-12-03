@@ -1,6 +1,6 @@
 # 文件:THD2雾雨魔理沙2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a0\ns6%3ATHD2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%992%2Egif.html -->
+<!-- source html: file/a/a0/ns6%3ATHD2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%992%2Egif.html -->
 
 THD2
 

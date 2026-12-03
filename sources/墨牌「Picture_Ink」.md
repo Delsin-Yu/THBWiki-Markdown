@@ -1,11 +1,10 @@
 # Picture_Ink
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\7c\ns0%3APicture_Ink.html -->
+<!-- source html: main/7/7c/ns0%3APicture_Ink.html -->
 
 燕乐玄鸟 | 连缘Project官方符牌
 
-本页是关于 **向[东方Project](./东方Project.md)  
-致敬、形式类似的作品** 的词条
+本页是关于 **向[东方Project](./东方Project.md) 致敬、形式类似的作品** 的词条
 
 <table>
 

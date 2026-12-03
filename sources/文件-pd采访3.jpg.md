@@ -1,6 +1,6 @@
 # 文件:pd采访3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ae\ns6%3Apd%E9%87%87%E8%AE%BF3%2Ejpg.html -->
+<!-- source html: file/a/ae/ns6%3Apd%E9%87%87%E8%AE%BF3%2Ejpg.html -->
 
 JYUNYA | Play,Doujin! | Ruw | ZUN | 伊东章成 | 采访
 

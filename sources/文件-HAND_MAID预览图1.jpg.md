@@ -1,6 +1,6 @@
 # 文件:HAND_MAID预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\73\ns6%3AHAND_MAID%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/7/73/ns6%3AHAND_MAID%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人志预览图片 | 紺碧燈
 

@@ -1,6 +1,6 @@
 # 文件:幻想之乡茶话会LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6d\ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%8B%E4%B9%A1%E8%8C%B6%E8%AF%9D%E4%BC%9ALOGO%2Ejpg.html -->
+<!-- source html: file/6/6d/ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%8B%E4%B9%A1%E8%8C%B6%E8%AF%9D%E4%BC%9ALOGO%2Ejpg.html -->
 
 幻想之乡茶话会 | 求代目的红茶会 | 科学世纪的露天咖啡座
 

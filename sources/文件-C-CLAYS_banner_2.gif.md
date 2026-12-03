@@ -1,6 +1,6 @@
 # 文件:C-CLAYS_banner_2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a3\ns6%3AC-CLAYS_banner_2%2Egif.html -->
+<!-- source html: file/a/a3/ns6%3AC-CLAYS_banner_2%2Egif.html -->
 
 C-CLAYS | 社团LOGO
 

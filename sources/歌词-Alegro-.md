@@ -1,6 +1,6 @@
 # 歌词:Alegro?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\79\ns512%3AAlegro%3F.html -->
+<!-- source html: main/7/79/ns512%3AAlegro%3F.html -->
 
 EastNewSound | 使用了翻译表的页面 | 日文歌词 | 有翻译的歌词 | 歌词
 

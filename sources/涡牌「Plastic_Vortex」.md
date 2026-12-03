@@ -1,11 +1,10 @@
 # Plastic_Vortex
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b8\ns0%3APlastic_Vortex.html -->
+<!-- source html: main/b/b8/ns0%3APlastic_Vortex.html -->
 
 连缘Project官方符牌 | 鹀蒿雀
 
-本页是关于 **向[东方Project](./东方Project.md)  
-致敬、形式类似的作品** 的词条
+本页是关于 **向[东方Project](./东方Project.md) 致敬、形式类似的作品** 的词条
 
 <table>
 

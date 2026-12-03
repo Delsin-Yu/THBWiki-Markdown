@@ -1,6 +1,6 @@
 # 文件:DIYUSI2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bd\ns6%3ADIYUSI2%2Epng.html -->
+<!-- source html: file/b/bd/ns6%3ADIYUSI2%2Epng.html -->
 
 曲奇
 

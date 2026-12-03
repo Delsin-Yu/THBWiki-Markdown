@@ -1,6 +1,6 @@
 # 文件:THD2大妖精2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\56\ns6%3ATHD2%E5%A4%A7%E5%A6%96%E7%B2%BE2%2Epng.html -->
+<!-- source html: file/5/56/ns6%3ATHD2%E5%A4%A7%E5%A6%96%E7%B2%BE2%2Epng.html -->
 
 东方DOTS玩家社群
 

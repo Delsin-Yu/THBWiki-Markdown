@@ -1,6 +1,6 @@
 # 文件:The_Grimoire_of_Marisa封面（小）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d0\ns6%3AThe_Grimoire_of_Marisa%E5%B0%81%E9%9D%A2%EF%BC%88%E5%B0%8F%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/d/d0/ns6%3AThe_Grimoire_of_Marisa%E5%B0%81%E9%9D%A2%EF%BC%88%E5%B0%8F%EF%BC%89%2Ejpg.html -->
 
 魔理沙的魔法书
 

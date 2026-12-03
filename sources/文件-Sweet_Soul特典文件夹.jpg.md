@@ -1,6 +1,6 @@
 # 文件:Sweet_Soul特典文件夹.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2b\ns6%3ASweet_Soul%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
+<!-- source html: file/2/2b/ns6%3ASweet_Soul%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
 
 ねこのさけごと | 特典图片
 

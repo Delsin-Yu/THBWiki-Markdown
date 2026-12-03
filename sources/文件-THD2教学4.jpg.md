@@ -1,6 +1,6 @@
 # 文件:THD2教学4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4e\ns6%3ATHD2%E6%95%99%E5%AD%A64%2Ejpg.html -->
+<!-- source html: file/4/4e/ns6%3ATHD2%E6%95%99%E5%AD%A64%2Ejpg.html -->
 
 THD2
 

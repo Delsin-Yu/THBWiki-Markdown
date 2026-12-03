@@ -1,6 +1,6 @@
 # 文件:里ノ子SOS宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\95\ns6%3A%E9%87%8C%E3%83%8E%E5%AD%90SOS%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/9/95/ns6%3A%E9%87%8C%E3%83%8E%E5%AD%90SOS%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 同人志预览图片 | 泥舟海運
 

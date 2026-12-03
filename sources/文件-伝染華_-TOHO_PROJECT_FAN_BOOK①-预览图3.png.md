@@ -1,6 +1,6 @@
 # 文件:伝染華_-TOHO_PROJECT_FAN_BOOK①-预览图3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\67\ns6%3A%E4%BC%9D%E6%9F%93%E8%8F%AF_-TOHO_PROJECT_FAN_BOOK%E2%91%A0-%E9%A2%84%E8%A7%88%E5%9B%BE3%2Epng.html -->
+<!-- source html: file/6/67/ns6%3A%E4%BC%9D%E6%9F%93%E8%8F%AF_-TOHO_PROJECT_FAN_BOOK%E2%91%A0-%E9%A2%84%E8%A7%88%E5%9B%BE3%2Epng.html -->
 
 オランジュ停留所 | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:ready_for_the_red?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d6\ns6%3Aready_for_the_red%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/d/d6/ns6%3Aready_for_the_red%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 ROUGH_TIME | 专辑封面 | 封面图片
 

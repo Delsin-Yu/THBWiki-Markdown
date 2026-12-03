@@ -1,6 +1,6 @@
 # 文件:烟雨楼台／秘封亚克力立牌USB小夜灯实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6a\ns6%3A%E7%83%9F%E9%9B%A8%E6%A5%BC%E5%8F%B0%EF%BC%8F%E7%A7%98%E5%B0%81%E4%BA%9A%E5%85%8B%E5%8A%9B%E7%AB%8B%E7%89%8CUSB%E5%B0%8F%E5%A4%9C%E7%81%AF%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/6/6a/ns6%3A%E7%83%9F%E9%9B%A8%E6%A5%BC%E5%8F%B0%EF%BC%8F%E7%A7%98%E5%B0%81%E4%BA%9A%E5%85%8B%E5%8A%9B%E7%AB%8B%E7%89%8CUSB%E5%B0%8F%E5%A4%9C%E7%81%AF%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 烟雨楼台
 

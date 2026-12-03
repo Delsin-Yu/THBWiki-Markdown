@@ -1,6 +1,6 @@
 # 文件:群音绘Create／水色妖梦钥匙扣实物图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e8\ns6%3A%E7%BE%A4%E9%9F%B3%E7%BB%98Create%EF%BC%8F%E6%B0%B4%E8%89%B2%E5%A6%96%E6%A2%A6%E9%92%A5%E5%8C%99%E6%89%A3%E5%AE%9E%E7%89%A9%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/e/e8/ns6%3A%E7%BE%A4%E9%9F%B3%E7%BB%98Create%EF%BC%8F%E6%B0%B4%E8%89%B2%E5%A6%96%E6%A2%A6%E9%92%A5%E5%8C%99%E6%89%A3%E5%AE%9E%E7%89%A9%E5%9B%BE2%2Ejpg.html -->
 
 周边预览图片 | 群音绘Create
 

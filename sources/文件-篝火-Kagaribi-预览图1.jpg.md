@@ -1,6 +1,6 @@
 # 文件:篝火-Kagaribi-预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b4\ns6%3A%E7%AF%9D%E7%81%AB-Kagaribi-%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/b/b4/ns6%3A%E7%AF%9D%E7%81%AB-Kagaribi-%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人专辑预览图片 | 舞风
 

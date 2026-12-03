@@ -1,6 +1,6 @@
 # 文件:MCG博丽神社00.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\ba\ns6%3AMCG%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE00%2Epng.html -->
+<!-- source html: file/b/ba/ns6%3AMCG%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE00%2Epng.html -->
 
 MineCraft幻想乡 | 二次同人与其他制作
 

@@ -1,6 +1,6 @@
 # 文件:东方凭依华OnlineManual_config.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\12\ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8EOnlineManual_config%2Ejpg.html -->
+<!-- source html: file/1/12/ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8EOnlineManual_config%2Ejpg.html -->
 
 东方凭依华
 

@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/藤原妹红
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\a\a9\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2.html -->
+<!-- source html: main/a/a9/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2.html -->
 
 AvalonStudioOfficial
 
@@ -708,24 +708,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2练习手套.png.md) [](./文件-THD2爱人卡.png.md) [](./文件-THD2衰人卡.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2纳税阴阳玉.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2念缚灵的船勾.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2月兔粉碎巨刃.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2天界之桃.png.md) [](./文件-THD2龙星.png.md)
+
 ```
 
 

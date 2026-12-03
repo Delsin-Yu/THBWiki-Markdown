@@ -1,6 +1,6 @@
 # 文件:Chouki04-2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c3\ns6%3AChouki04-2%2Epng.html -->
+<!-- source html: file/c/c3/ns6%3AChouki04-2%2Epng.html -->
 
 トリック・ノスタルジー | 二次角色立绘 | 平蝶鬼 | 连缘天影战记
 

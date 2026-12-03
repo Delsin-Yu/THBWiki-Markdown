@@ -1,6 +1,6 @@
 # 文件:花映塚EX攻击.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\91\ns6%3A%E8%8A%B1%E6%98%A0%E5%A1%9AEX%E6%94%BB%E5%87%BB%2Ejpg.html -->
+<!-- source html: file/9/91/ns6%3A%E8%8A%B1%E6%98%A0%E5%A1%9AEX%E6%94%BB%E5%87%BB%2Ejpg.html -->
 
 东方花映塚
 

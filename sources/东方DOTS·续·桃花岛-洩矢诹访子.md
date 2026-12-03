@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/洩矢诹访子
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\d3\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90.html -->
+<!-- source html: main/d/d3/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90.html -->
 
 东方DOTS玩家社群
 

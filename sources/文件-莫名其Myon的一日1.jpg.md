@@ -1,11 +1,12 @@
 # 文件:莫名其Myon的一日1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\44\ns6%3A%E8%8E%AB%E5%90%8D%E5%85%B6Myon%E7%9A%84%E4%B8%80%E6%97%A51%2Ejpg.html -->
+<!-- source html: file/4/44/ns6%3A%E8%8E%AB%E5%90%8D%E5%85%B6Myon%E7%9A%84%E4%B8%80%E6%97%A51%2Ejpg.html -->
 
 莫名其Myon的一日
 
 ```
 Illustration by 七六（七六要塞[[1]](http://fortress76.blogspot.com/)） 源地址：[[2]](http://gensami.com/hp_sozai/top_myon.jpg)
+
 ```
 
 

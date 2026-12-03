@@ -1,6 +1,6 @@
 # 文件:The_Roman_of_Scarlet预览图2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\db\ns6%3AThe_Roman_of_Scarlet%E9%A2%84%E8%A7%88%E5%9B%BE2%2Epng.html -->
+<!-- source html: file/d/db/ns6%3AThe_Roman_of_Scarlet%E9%A2%84%E8%A7%88%E5%9B%BE2%2Epng.html -->
 
 TROS制作组 | 同人志预览图片
 

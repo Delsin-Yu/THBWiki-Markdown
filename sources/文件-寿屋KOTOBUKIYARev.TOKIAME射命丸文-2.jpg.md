@@ -1,6 +1,6 @@
 # 文件:寿屋KOTOBUKIYARev.TOKIAME射命丸文-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a8\ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYARev%2ETOKIAME%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-2%2Ejpg.html -->
+<!-- source html: file/a/a8/ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYARev%2ETOKIAME%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-2%2Ejpg.html -->
 
 寿屋KOTOBUKIYA | 射命丸文 | 模型预览图片
 

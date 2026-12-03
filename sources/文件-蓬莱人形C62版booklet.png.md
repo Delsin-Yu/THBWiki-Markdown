@@ -1,6 +1,6 @@
 # 文件:蓬莱人形C62版booklet.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dc\ns6%3A%E8%93%AC%E8%8E%B1%E4%BA%BA%E5%BD%A2C62%E7%89%88booklet%2Epng.html -->
+<!-- source html: file/d/dc/ns6%3A%E8%93%AC%E8%8E%B1%E4%BA%BA%E5%BD%A2C62%E7%89%88booklet%2Epng.html -->
 
 官方CD光盘扫图 | 蓬莱人形 | 蓬莱人形C62版
 

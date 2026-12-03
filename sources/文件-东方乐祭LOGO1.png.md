@@ -1,6 +1,6 @@
 # 文件:东方乐祭LOGO1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\56\ns6%3A%E4%B8%9C%E6%96%B9%E4%B9%90%E7%A5%ADLOGO1%2Epng.html -->
+<!-- source html: file/5/56/ns6%3A%E4%B8%9C%E6%96%B9%E4%B9%90%E7%A5%ADLOGO1%2Epng.html -->
 
 东方乐祭 | 活动LOGO
 

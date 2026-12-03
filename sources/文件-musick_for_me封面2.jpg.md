@@ -1,6 +1,6 @@
 # 文件:musick_for_me封面2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\34\ns6%3Amusick_for_me%E5%B0%81%E9%9D%A22%2Ejpg.html -->
+<!-- source html: file/3/34/ns6%3Amusick_for_me%E5%B0%81%E9%9D%A22%2Ejpg.html -->
 
 4989
 

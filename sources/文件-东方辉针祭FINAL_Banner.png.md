@@ -1,6 +1,6 @@
 # 文件:东方辉针祭FINAL_Banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\23\ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E7%A5%ADFINAL_Banner%2Epng.html -->
+<!-- source html: file/2/23/ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E7%A5%ADFINAL_Banner%2Epng.html -->
 
 东方辉针祭 | 活动Banner
 

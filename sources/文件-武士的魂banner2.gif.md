@@ -1,6 +1,6 @@
 # 文件:武士的魂banner2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\34\ns6%3A%E6%AD%A6%E5%A3%AB%E7%9A%84%E9%AD%82banner2%2Egif.html -->
+<!-- source html: file/3/34/ns6%3A%E6%AD%A6%E5%A3%AB%E7%9A%84%E9%AD%82banner2%2Egif.html -->
 
 武士的魂 | 社团LOGO
 

@@ -1,6 +1,6 @@
 # 文件:THD-Reisen_2w.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c7\ns6%3ATHD-Reisen_2w%2Epng.html -->
+<!-- source html: file/c/c7/ns6%3ATHD-Reisen_2w%2Epng.html -->
 
 东方DOTS制作组
 

@@ -1,6 +1,6 @@
 # 文件:Pink_Company东方超变形雾雨魔理沙-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fa\ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-1%2Ejpg.html -->
+<!-- source html: file/f/fa/ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-1%2Ejpg.html -->
 
 Pink_Company | 模型预览图片 | 雾雨魔理沙
 

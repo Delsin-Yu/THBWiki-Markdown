@@ -1,6 +1,6 @@
 # 文件:GRIFFON香霖堂ver异色雾雨魔理沙-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f9\ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%BC%82%E8%89%B2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-3%2Ejpg.html -->
+<!-- source html: file/f/f9/ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%BC%82%E8%89%B2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-3%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 雾雨魔理沙
 

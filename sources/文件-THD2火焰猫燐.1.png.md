@@ -1,6 +1,6 @@
 # 文件:THD2火焰猫燐.1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\59\ns6%3ATHD2%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90%2E1%2Epng.html -->
+<!-- source html: file/5/59/ns6%3ATHD2%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90%2E1%2Epng.html -->
 
 东方DOTS玩家社群
 

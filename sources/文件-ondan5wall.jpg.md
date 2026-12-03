@@ -1,6 +1,6 @@
 # 文件:ondan5wall.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\28\ns6%3Aondan5wall%2Ejpg.html -->
+<!-- source html: file/2/28/ns6%3Aondan5wall%2Ejpg.html -->
 
 东方音弹游戏
 

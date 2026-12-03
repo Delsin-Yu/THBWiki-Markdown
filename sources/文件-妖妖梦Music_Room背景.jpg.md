@@ -1,6 +1,6 @@
 # 文件:妖妖梦Music_Room背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\82\ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6Music_Room%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/8/82/ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6Music_Room%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方妖妖梦
 

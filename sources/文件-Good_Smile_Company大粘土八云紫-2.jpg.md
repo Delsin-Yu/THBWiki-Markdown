@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土八云紫-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\25\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E5%85%AB%E4%BA%91%E7%B4%AB-2%2Ejpg.html -->
+<!-- source html: file/2/25/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E5%85%AB%E4%BA%91%E7%B4%AB-2%2Ejpg.html -->
 
 Good_Smile_Company | 八云紫 | 模型预览图片
 

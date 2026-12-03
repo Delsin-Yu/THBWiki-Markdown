@@ -1,6 +1,6 @@
 # 文件:东方灵异传初版disc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\27\ns6%3A%E4%B8%9C%E6%96%B9%E7%81%B5%E5%BC%82%E4%BC%A0%E5%88%9D%E7%89%88disc%2Ejpg.html -->
+<!-- source html: file/2/27/ns6%3A%E4%B8%9C%E6%96%B9%E7%81%B5%E5%BC%82%E4%BC%A0%E5%88%9D%E7%89%88disc%2Ejpg.html -->
 
 东方灵异传
 

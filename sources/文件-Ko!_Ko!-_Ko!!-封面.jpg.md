@@ -1,6 +1,6 @@
 # 文件:Ko!_Ko!?_Ko!!?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3AKo%21_Ko%21%3F_Ko%21%21%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/3/38/ns6%3AKo%21_Ko%21%3F_Ko%21%21%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 七輪大社 | 同人志封面 | 封面图片
 

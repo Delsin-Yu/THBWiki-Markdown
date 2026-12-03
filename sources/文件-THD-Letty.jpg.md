@@ -1,6 +1,6 @@
 # 文件:THD-Letty.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\90\ns6%3ATHD-Letty%2Ejpg.html -->
+<!-- source html: file/9/90/ns6%3ATHD-Letty%2Ejpg.html -->
 
 东方DOTS制作组
 

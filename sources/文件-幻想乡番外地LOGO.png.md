@@ -1,11 +1,12 @@
 # 文件:幻想乡番外地LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f6\ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%A1%E7%95%AA%E5%A4%96%E5%9C%B0LOGO%2Epng.html -->
+<!-- source html: file/f/f6/ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%A1%E7%95%AA%E5%A4%96%E5%9C%B0LOGO%2Epng.html -->
 
 幻想乡番外地 | 活动LOGO
 
 ```
 源地址：[[1]](http://toybox-adv.com/bangaichi/images/logo.png)
+
 ```
 
 

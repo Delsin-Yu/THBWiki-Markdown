@@ -1,6 +1,6 @@
 # 文件:A-Oneのそもそも論本预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1d\ns6%3AA-One%E3%81%AE%E3%81%9D%E3%82%82%E3%81%9D%E3%82%82%E8%AB%96%E6%9C%AC%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/1/1d/ns6%3AA-One%E3%81%AE%E3%81%9D%E3%82%82%E3%81%9D%E3%82%82%E8%AB%96%E6%9C%AC%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 A-One | 同人志预览图片
 

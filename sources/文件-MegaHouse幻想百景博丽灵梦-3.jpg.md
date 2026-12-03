@@ -1,6 +1,6 @@
 # 文件:MegaHouse幻想百景博丽灵梦-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a6\ns6%3AMegaHouse%E5%B9%BB%E6%83%B3%E7%99%BE%E6%99%AF%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-3%2Ejpg.html -->
+<!-- source html: file/a/a6/ns6%3AMegaHouse%E5%B9%BB%E6%83%B3%E7%99%BE%E6%99%AF%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-3%2Ejpg.html -->
 
 MegaHouse | 博丽灵梦 | 模型预览图片
 

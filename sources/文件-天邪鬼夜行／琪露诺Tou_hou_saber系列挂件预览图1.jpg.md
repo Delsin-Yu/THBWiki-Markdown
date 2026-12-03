@@ -1,6 +1,6 @@
 # 文件:天邪鬼夜行／琪露诺Tou_hou_saber系列挂件预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\00\ns6%3A%E5%A4%A9%E9%82%AA%E9%AC%BC%E5%A4%9C%E8%A1%8C%EF%BC%8F%E7%90%AA%E9%9C%B2%E8%AF%BATou_hou_saber%E7%B3%BB%E5%88%97%E6%8C%82%E4%BB%B6%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/0/00/ns6%3A%E5%A4%A9%E9%82%AA%E9%AC%BC%E5%A4%9C%E8%A1%8C%EF%BC%8F%E7%90%AA%E9%9C%B2%E8%AF%BATou_hou_saber%E7%B3%BB%E5%88%97%E6%8C%82%E4%BB%B6%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 天邪鬼夜行
 

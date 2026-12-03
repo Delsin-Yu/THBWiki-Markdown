@@ -1,6 +1,6 @@
 # 文件:GRIFFON犬走椛-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\37\ns6%3AGRIFFON%E7%8A%AC%E8%B5%B0%E6%A4%9B-2%2Ejpg.html -->
+<!-- source html: file/3/37/ns6%3AGRIFFON%E7%8A%AC%E8%B5%B0%E6%A4%9B-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 犬走椛
 

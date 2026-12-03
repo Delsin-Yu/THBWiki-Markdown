@@ -1,6 +1,6 @@
 # 文件:THD2寅丸星_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3ATHD2%E5%AF%85%E4%B8%B8%E6%98%9F_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/5/53/ns6%3ATHD2%E5%AF%85%E4%B8%B8%E6%98%9F_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

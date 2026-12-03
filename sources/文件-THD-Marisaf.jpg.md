@@ -1,6 +1,6 @@
 # 文件:THD-Marisaf.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5c\ns6%3ATHD-Marisaf%2Ejpg.html -->
+<!-- source html: file/5/5c/ns6%3ATHD-Marisaf%2Ejpg.html -->
 
 东方DOTS制作组
 

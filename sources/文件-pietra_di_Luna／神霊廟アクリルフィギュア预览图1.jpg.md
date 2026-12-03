@@ -1,6 +1,6 @@
 # 文件:pietra_di_Luna／神霊廟アクリルフィギュア预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6b\ns6%3Apietra_di_Luna%EF%BC%8F%E7%A5%9E%E9%9C%8A%E5%BB%9F%E3%82%A2%E3%82%AF%E3%83%AA%E3%83%AB%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/6/6b/ns6%3Apietra_di_Luna%EF%BC%8F%E7%A5%9E%E9%9C%8A%E5%BB%9F%E3%82%A2%E3%82%AF%E3%83%AA%E3%83%AB%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 pietra_di_Luna | 周边预览图片
 

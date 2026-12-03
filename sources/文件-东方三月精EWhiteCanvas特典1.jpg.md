@@ -1,6 +1,6 @@
 # 文件:东方三月精EWhiteCanvas特典1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEEWhiteCanvas%E7%89%B9%E5%85%B81%2Ejpg.html -->
+<!-- source html: file/c/ce/ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEEWhiteCanvas%E7%89%B9%E5%85%B81%2Ejpg.html -->
 
 WhiteCanvas特典 | 东方三月精_～_Eastern_and_Little_Nature_Deity.
 

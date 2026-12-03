@@ -1,6 +1,6 @@
 # 文件:Touhoucrossstar.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\64\ns6%3ATouhoucrossstar%2Ejpg.html -->
+<!-- source html: file/6/64/ns6%3ATouhoucrossstar%2Ejpg.html -->
 
 封面图片 | 没有被使用的封面文件
 

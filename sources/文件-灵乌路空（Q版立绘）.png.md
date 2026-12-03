@@ -1,6 +1,6 @@
 # 文件:灵乌路空（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2d\ns6%3A%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/2/2d/ns6%3A%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

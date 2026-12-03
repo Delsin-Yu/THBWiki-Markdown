@@ -1,6 +1,6 @@
 # 文件:文文。新闻友人集会LOGO.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\59\ns6%3A%E6%96%87%E6%96%87%E3%80%82%E6%96%B0%E9%97%BB%E5%8F%8B%E4%BA%BA%E9%9B%86%E4%BC%9ALOGO%2Egif.html -->
+<!-- source html: file/5/59/ns6%3A%E6%96%87%E6%96%87%E3%80%82%E6%96%B0%E9%97%BB%E5%8F%8B%E4%BA%BA%E9%9B%86%E4%BC%9ALOGO%2Egif.html -->
 
 文文。新闻友人集会 | 活动LOGO
 

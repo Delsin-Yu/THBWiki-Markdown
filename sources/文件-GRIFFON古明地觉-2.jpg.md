@@ -1,6 +1,6 @@
 # 文件:GRIFFON古明地觉-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b5\ns6%3AGRIFFON%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89-2%2Ejpg.html -->
+<!-- source html: file/b/b5/ns6%3AGRIFFON%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89-2%2Ejpg.html -->
 
 GRIFFON | 古明地觉 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色琪露诺-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9a\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
+<!-- source html: file/9/9a/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 琪露诺
 

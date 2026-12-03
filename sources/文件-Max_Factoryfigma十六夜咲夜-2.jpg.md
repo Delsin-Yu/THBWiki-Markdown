@@ -1,6 +1,6 @@
 # 文件:Max_Factoryfigma十六夜咲夜-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\20\ns6%3AMax_Factoryfigma%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
+<!-- source html: file/2/20/ns6%3AMax_Factoryfigma%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
 
 Max_Factory | 十六夜咲夜 | 模型预览图片
 

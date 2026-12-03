@@ -1,6 +1,6 @@
 # 文件:StoryDog_／_独白する緋々色金正八角柱预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c3\ns6%3AStoryDog_%EF%BC%8F_%E7%8B%AC%E7%99%BD%E3%81%99%E3%82%8B%E7%B7%8B%E3%80%85%E8%89%B2%E9%87%91%E6%AD%A3%E5%85%AB%E8%A7%92%E6%9F%B1%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/c/c3/ns6%3AStoryDog_%EF%BC%8F_%E7%8B%AC%E7%99%BD%E3%81%99%E3%82%8B%E7%B7%8B%E3%80%85%E8%89%B2%E9%87%91%E6%AD%A3%E5%85%AB%E8%A7%92%E6%9F%B1%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 Lu.Ma.S | すずだんご | 同人志预览图片
 

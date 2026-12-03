@@ -1,6 +1,6 @@
 # 文件:希恩招式南斗千手斩（AC北斗神拳）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3A%E5%B8%8C%E6%81%A9%E6%8B%9B%E5%BC%8F%E5%8D%97%E6%96%97%E5%8D%83%E6%89%8B%E6%96%A9%EF%BC%88AC%E5%8C%97%E6%96%97%E7%A5%9E%E6%8B%B3%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/3/32/ns6%3A%E5%B8%8C%E6%81%A9%E6%8B%9B%E5%BC%8F%E5%8D%97%E6%96%97%E5%8D%83%E6%89%8B%E6%96%A9%EF%BC%88AC%E5%8C%97%E6%96%97%E7%A5%9E%E6%8B%B3%EF%BC%89%2Ejpg.html -->
 
 红美铃
 

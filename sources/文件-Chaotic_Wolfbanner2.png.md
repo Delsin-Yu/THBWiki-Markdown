@@ -1,6 +1,6 @@
 # 文件:Chaotic_Wolfbanner2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d9\ns6%3AChaotic_Wolfbanner2%2Epng.html -->
+<!-- source html: file/d/d9/ns6%3AChaotic_Wolfbanner2%2Epng.html -->
 
 Chaotic_Wolf | 社团LOGO
 

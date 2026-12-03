@@ -1,11 +1,10 @@
 # Black_out
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b6\ns0%3ABlack_out.html -->
+<!-- source html: main/b/b6/ns0%3ABlack_out.html -->
 
 燕乐玄鸟 | 连缘Project官方符牌
 
-本页是关于 **向[东方Project](./东方Project.md)  
-致敬、形式类似的作品** 的词条
+本页是关于 **向[东方Project](./东方Project.md) 致敬、形式类似的作品** 的词条
 
 <table>
 

@@ -1,6 +1,6 @@
 # 文件:博丽神社社务所例大祭举办纪念sp版圣白莲-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3A%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E7%A4%BE%E5%8A%A1%E6%89%80%E4%BE%8B%E5%A4%A7%E7%A5%AD%E4%B8%BE%E5%8A%9E%E7%BA%AA%E5%BF%B5sp%E7%89%88%E5%9C%A3%E7%99%BD%E8%8E%B2-1%2Ejpg.html -->
+<!-- source html: file/e/ef/ns6%3A%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E7%A4%BE%E5%8A%A1%E6%89%80%E4%BE%8B%E5%A4%A7%E7%A5%AD%E4%B8%BE%E5%8A%9E%E7%BA%AA%E5%BF%B5sp%E7%89%88%E5%9C%A3%E7%99%BD%E8%8E%B2-1%2Ejpg.html -->
 
 博丽神社社务所 | 圣白莲 | 模型预览图片
 

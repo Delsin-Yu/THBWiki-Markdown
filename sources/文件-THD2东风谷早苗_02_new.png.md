@@ -1,6 +1,6 @@
 # 文件:THD2东风谷早苗_02_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0c\ns6%3ATHD2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97_02_new%2Epng.html -->
+<!-- source html: file/0/0c/ns6%3ATHD2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97_02_new%2Epng.html -->
 
 东方DOTS玩家社群
 

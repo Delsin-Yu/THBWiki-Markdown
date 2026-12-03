@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/莉格露·奈特巴格
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\7c\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8E%89%E6%A0%BC%E9%9C%B2%C2%B7%E5%A5%88%E7%89%B9%E5%B7%B4%E6%A0%BC.html -->
+<!-- source html: main/7/7c/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8E%89%E6%A0%BC%E9%9C%B2%C2%B7%E5%A5%88%E7%89%B9%E5%B7%B4%E6%A0%BC.html -->
 
 东方DOTS玩家社群
 
@@ -709,24 +709,28 @@
 ### 出门装备
 ```
 [](./文件-THD2初阶魔法书.png.md) [](./文件-THD2衰人卡.png.md) [](./文件-THD2思兼生命药.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2雾雨魔力瓶.png.md) [](./文件-THD2魔法使扫把.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2不明的秒计时.png.md) [](./文件-THD2半灵练习剑.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2光龙雷云钻.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2油库里之杖.png.md) [](./文件-THD2楼观剑.png.md) [](./文件-THD2月面之弩.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2真澄之镜.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2白楼剑.png.md) [](./文件-THD2月兔粉碎巨刃.png.md) [](./文件-THD2鬼神镣铐.png.md) [](./文件-THD2八云间隙发生器.png.md) [](./文件-THD2冰精跳跃装置.png.md)
+
 ```
 
 

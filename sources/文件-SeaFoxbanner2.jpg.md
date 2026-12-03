@@ -1,6 +1,6 @@
 # 文件:SeaFoxbanner2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dc\ns6%3ASeaFoxbanner2%2Ejpg.html -->
+<!-- source html: file/d/dc/ns6%3ASeaFoxbanner2%2Ejpg.html -->
 
 SeaFox | 社团LOGO
 

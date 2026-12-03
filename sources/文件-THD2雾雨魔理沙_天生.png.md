@@ -1,6 +1,6 @@
 # 文件:THD2雾雨魔理沙_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\18\ns6%3ATHD2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/1/18/ns6%3ATHD2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

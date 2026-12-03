@@ -1,6 +1,6 @@
 # 文件:东方三月精V第一卷通常版flap1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0b\ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEV%E7%AC%AC%E4%B8%80%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88flap1%2Ejpg.html -->
+<!-- source html: file/0/0b/ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEV%E7%AC%AC%E4%B8%80%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88flap1%2Ejpg.html -->
 
 东方三月精_～_Visionary_Fairies_in_Shrine.
 

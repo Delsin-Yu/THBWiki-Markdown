@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/射命丸文
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\40\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87.html -->
+<!-- source html: main/4/40/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87.html -->
 
 东方DOTS玩家社群
 
@@ -854,6 +854,7 @@
 ### 前期装备
 ```
 [](./文件-THD2纳税阴阳玉.png.md) [](./文件-THD2妖精护符.png.md) [](./文件-THD2妖精护符.png.md) 或者 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2妖精护符.png.md) [](./文件-THD2妖精护符.png.md)
+
 ```
 
   
@@ -870,6 +871,7 @@
 ### 核心装备
 ```
 [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2龙星.png.md) [](./文件-THD2高科技相机.png.md)
+
 ```
 
   

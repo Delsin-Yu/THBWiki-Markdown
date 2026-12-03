@@ -1,6 +1,6 @@
 # 文件:深秘乐曲集·补cover1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7d\ns6%3A%E6%B7%B1%E7%A7%98%E4%B9%90%E6%9B%B2%E9%9B%86%C2%B7%E8%A1%A5cover1%2Ejpg.html -->
+<!-- source html: file/7/7d/ns6%3A%E6%B7%B1%E7%A7%98%E4%B9%90%E6%9B%B2%E9%9B%86%C2%B7%E8%A1%A5cover1%2Ejpg.html -->
 
 官方CD光盘扫图 | 深秘乐曲集 | 深秘乐曲集·补
 

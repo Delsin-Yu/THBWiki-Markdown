@@ -1,6 +1,6 @@
 # 文件:GRIFFON深渊之黑色芙兰朵露·斯卡蕾特-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a5\ns6%3AGRIFFON%E6%B7%B1%E6%B8%8A%E4%B9%8B%E9%BB%91%E8%89%B2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-3%2Ejpg.html -->
+<!-- source html: file/a/a5/ns6%3AGRIFFON%E6%B7%B1%E6%B8%8A%E4%B9%8B%E9%BB%91%E8%89%B2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-3%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 芙兰朵露·斯卡蕾特
 

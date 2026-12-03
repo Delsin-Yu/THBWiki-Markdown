@@ -1,6 +1,6 @@
 # 文件:Liquor_panic预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9f\ns6%3ALiquor_panic%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/9/9f/ns6%3ALiquor_panic%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 H2O | 同人志预览图片
 

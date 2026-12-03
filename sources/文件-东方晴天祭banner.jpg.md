@@ -1,11 +1,12 @@
 # 文件:东方晴天祭banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1e\ns6%3A%E4%B8%9C%E6%96%B9%E6%99%B4%E5%A4%A9%E7%A5%ADbanner%2Ejpg.html -->
+<!-- source html: file/1/1e/ns6%3A%E4%B8%9C%E6%96%B9%E6%99%B4%E5%A4%A9%E7%A5%ADbanner%2Ejpg.html -->
 
 东方晴天祭 | 活动Banner
 
 ```
 源地址：[[1]](http://seiten.hapi-para.com/banner.jpg)
+
 ```
 
 

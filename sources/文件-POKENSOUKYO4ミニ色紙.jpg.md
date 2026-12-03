@@ -1,6 +1,6 @@
 # 文件:POKENSOUKYO4ミニ色紙.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1b\ns6%3APOKENSOUKYO4%E3%83%9F%E3%83%8B%E8%89%B2%E7%B4%99%2Ejpg.html -->
+<!-- source html: file/1/1b/ns6%3APOKENSOUKYO4%E3%83%9F%E3%83%8B%E8%89%B2%E7%B4%99%2Ejpg.html -->
 
 おそら区 | 特典图片
 

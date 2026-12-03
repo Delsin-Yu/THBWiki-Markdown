@@ -1,6 +1,6 @@
 # 文件:Engineer_Waltz4.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6b\ns6%3AEngineer_Waltz4%2Epng.html -->
+<!-- source html: file/6/6b/ns6%3AEngineer_Waltz4%2Epng.html -->
 
 Engineer_Waltz
 

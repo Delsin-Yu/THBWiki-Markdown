@@ -1,6 +1,6 @@
 # 文件:大・东方Project展LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\80\ns6%3A%E5%A4%A7%E3%83%BB%E4%B8%9C%E6%96%B9Project%E5%B1%95LOGO%2Ejpg.html -->
+<!-- source html: file/8/80/ns6%3A%E5%A4%A7%E3%83%BB%E4%B8%9C%E6%96%B9Project%E5%B1%95LOGO%2Ejpg.html -->
 
 大·东方Project展 | 活动LOGO
 

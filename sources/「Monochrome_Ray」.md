@@ -1,11 +1,10 @@
 # Monochrome_Ray
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\5\5a\ns0%3AMonochrome_Ray.html -->
+<!-- source html: main/5/5a/ns0%3AMonochrome_Ray.html -->
 
 燕乐玄鸟 | 连缘Project官方符牌
 
-本页是关于 **向[东方Project](./东方Project.md)  
-致敬、形式类似的作品** 的词条
+本页是关于 **向[东方Project](./东方Project.md) 致敬、形式类似的作品** 的词条
 
 <table>
 

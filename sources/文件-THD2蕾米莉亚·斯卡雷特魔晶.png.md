@@ -1,6 +1,6 @@
 # 文件:THD2蕾米莉亚·斯卡雷特魔晶.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\21\ns6%3ATHD2%E8%95%BE%E7%B1%B3%E8%8E%89%E4%BA%9A%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B9%E9%AD%94%E6%99%B6%2Epng.html -->
+<!-- source html: file/2/21/ns6%3ATHD2%E8%95%BE%E7%B1%B3%E8%8E%89%E4%BA%9A%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B9%E9%AD%94%E6%99%B6%2Epng.html -->
 
 东方DOTS玩家社群
 

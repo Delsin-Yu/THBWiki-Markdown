@@ -1,6 +1,6 @@
 # 文件:魔理爱丽●REC1插画.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ae\ns6%3A%E9%AD%94%E7%90%86%E7%88%B1%E4%B8%BD%E2%97%8FREC1%E6%8F%92%E7%94%BB%2Ejpeg.html -->
+<!-- source html: file/a/ae/ns6%3A%E9%AD%94%E7%90%86%E7%88%B1%E4%B8%BD%E2%97%8FREC1%E6%8F%92%E7%94%BB%2Ejpeg.html -->
 
 魔理爱丽●REC
 

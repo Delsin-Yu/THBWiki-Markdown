@@ -1,6 +1,6 @@
 # 文件:MarisaLa_スーパーマリサランド游戏素材.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\24\ns6%3AMarisaLa_%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9E%E3%83%AA%E3%82%B5%E3%83%A9%E3%83%B3%E3%83%89%E6%B8%B8%E6%88%8F%E7%B4%A0%E6%9D%90%2Ejpg.html -->
+<!-- source html: file/2/24/ns6%3AMarisaLa_%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9E%E3%83%AA%E3%82%B5%E3%83%A9%E3%83%B3%E3%83%89%E6%B8%B8%E6%88%8F%E7%B4%A0%E6%9D%90%2Ejpg.html -->
 
 黄昏边境
 

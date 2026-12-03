@@ -1,6 +1,6 @@
 # 文件:GRIFFON火焰猫燐，丧尸妖精-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d1\ns6%3AGRIFFON%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90%EF%BC%8C%E4%B8%A7%E5%B0%B8%E5%A6%96%E7%B2%BE-1%2Ejpg.html -->
+<!-- source html: file/d/d1/ns6%3AGRIFFON%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90%EF%BC%8C%E4%B8%A7%E5%B0%B8%E5%A6%96%E7%B2%BE-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 火焰猫燐，丧尸妖精
 

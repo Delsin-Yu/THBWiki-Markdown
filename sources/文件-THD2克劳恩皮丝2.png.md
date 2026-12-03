@@ -1,6 +1,6 @@
 # 文件:THD2克劳恩皮丝2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c6\ns6%3ATHD2%E5%85%8B%E5%8A%B3%E6%81%A9%E7%9A%AE%E4%B8%9D2%2Epng.html -->
+<!-- source html: file/c/c6/ns6%3ATHD2%E5%85%8B%E5%8A%B3%E6%81%A9%E7%9A%AE%E4%B8%9D2%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:IN_THE_MIRROR预览图7.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\17\ns6%3AIN_THE_MIRROR%E9%A2%84%E8%A7%88%E5%9B%BE7%2Epng.html -->
+<!-- source html: file/1/17/ns6%3AIN_THE_MIRROR%E9%A2%84%E8%A7%88%E5%9B%BE7%2Epng.html -->
 
 同人志预览图片 | 梅雨明けの日
 

@@ -1,6 +1,6 @@
 # 文件:Ques_Q洩矢诹访子-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\76\ns6%3AQues_Q%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90-2%2Ejpg.html -->
+<!-- source html: file/7/76/ns6%3AQues_Q%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90-2%2Ejpg.html -->
 
 Ques_Q | 模型预览图片 | 洩矢诹访子
 

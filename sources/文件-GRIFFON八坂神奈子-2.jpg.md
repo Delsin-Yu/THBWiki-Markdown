@@ -1,6 +1,6 @@
 # 文件:GRIFFON八坂神奈子-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4f\ns6%3AGRIFFON%E5%85%AB%E5%9D%82%E7%A5%9E%E5%A5%88%E5%AD%90-2%2Ejpg.html -->
+<!-- source html: file/4/4f/ns6%3AGRIFFON%E5%85%AB%E5%9D%82%E7%A5%9E%E5%A5%88%E5%AD%90-2%2Ejpg.html -->
 
 GRIFFON | 八坂神奈子 | 模型预览图片
 

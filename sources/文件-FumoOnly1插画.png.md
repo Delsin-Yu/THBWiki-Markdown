@@ -1,6 +1,6 @@
 # 文件:FumoOnly1插画.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\60\ns6%3AFumoOnly1%E6%8F%92%E7%94%BB%2Epng.html -->
+<!-- source html: file/6/60/ns6%3AFumoOnly1%E6%8F%92%E7%94%BB%2Epng.html -->
 
 FumoOnly
 

@@ -1,6 +1,6 @@
 # 文件:东方灵异传Booklet1.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5c\ns6%3A%E4%B8%9C%E6%96%B9%E7%81%B5%E5%BC%82%E4%BC%A0Booklet1%2Ejpeg.html -->
+<!-- source html: file/5/5c/ns6%3A%E4%B8%9C%E6%96%B9%E7%81%B5%E5%BC%82%E4%BC%A0Booklet1%2Ejpeg.html -->
 
 东方灵异传 | 官方游戏软盘扫图
 

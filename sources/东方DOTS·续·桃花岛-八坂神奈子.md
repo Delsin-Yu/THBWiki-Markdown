@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/八坂神奈子
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\dc\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%85%AB%E5%9D%82%E7%A5%9E%E5%A5%88%E5%AD%90.html -->
+<!-- source html: main/d/dc/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%85%AB%E5%9D%82%E7%A5%9E%E5%A5%88%E5%AD%90.html -->
 
 东方DOTS玩家社群
 
@@ -1190,24 +1190,28 @@
 #### 出门装备
 ```
 [](./文件-THD2爱人卡.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2雾雨魔力瓶.png.md) [](./文件-THD2鬼天王腰带.png.md)
+
 ```
 
 
 #### 前期装备
 ```
 [](./文件-THD2很值钱的礼物.png.md) [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2元素秘法石.png.md)
+
 ```
 
 
 #### 核心装备
 ```
 [](./文件-THD2香霖的礼服.png.md) [](./文件-THD2月面之弩.png.md) [](./文件-THD2八云间隙发生器.png.md)
+
 ```
 
 
 #### 可选装备
 ```
 [](./文件-THD2奇迹之星.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2魔法使的帽子.png.md) [](./文件-THD2真澄之镜.png.md) [](./文件-THD2楼观剑.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2月兔幻觉兵器.png.md) [](./文件-THD2月曜秘石.png.md) [](./文件-THD2冰精完美钻石.png.md)
+
 ```
 
 

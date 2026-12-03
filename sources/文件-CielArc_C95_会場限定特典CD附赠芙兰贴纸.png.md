@@ -1,6 +1,6 @@
 # 文件:CielArc_C95_会場限定特典CD附赠芙兰贴纸.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c5\ns6%3ACielArc_C95_%E4%BC%9A%E5%A0%B4%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8CD%E9%99%84%E8%B5%A0%E8%8A%99%E5%85%B0%E8%B4%B4%E7%BA%B8%2Epng.html -->
+<!-- source html: file/c/c5/ns6%3ACielArc_C95_%E4%BC%9A%E5%A0%B4%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8CD%E9%99%84%E8%B5%A0%E8%8A%99%E5%85%B0%E8%B4%B4%E7%BA%B8%2Epng.html -->
 
 CielArc
 

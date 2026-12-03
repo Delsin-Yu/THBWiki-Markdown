@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company例大祭目录购入特典博丽灵梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e8\ns6%3AGood_Smile_Company%E4%BE%8B%E5%A4%A7%E7%A5%AD%E7%9B%AE%E5%BD%95%E8%B4%AD%E5%85%A5%E7%89%B9%E5%85%B8%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/e/e8/ns6%3AGood_Smile_Company%E4%BE%8B%E5%A4%A7%E7%A5%AD%E7%9B%AE%E5%BD%95%E8%B4%AD%E5%85%A5%E7%89%B9%E5%85%B8%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
 
 Good_Smile_Company | 博丽灵梦 | 模型预览图片
 

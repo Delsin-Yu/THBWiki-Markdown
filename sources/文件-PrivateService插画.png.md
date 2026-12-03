@@ -1,6 +1,6 @@
 # 文件:PrivateService插画.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\55\ns6%3APrivateService%E6%8F%92%E7%94%BB%2Epng.html -->
+<!-- source html: file/5/55/ns6%3APrivateService%E6%8F%92%E7%94%BB%2Epng.html -->
 
 PrivateService
 

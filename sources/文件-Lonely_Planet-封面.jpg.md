@@ -1,6 +1,6 @@
 # 文件:Lonely_Planet?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0c\ns6%3ALonely_Planet%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/0/0c/ns6%3ALonely_Planet%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 イスタンブール・ハイソックス | 同人志封面 | 封面图片
 

@@ -1,6 +1,6 @@
 # 文件:THD-Lettyd.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0e\ns6%3ATHD-Lettyd%2Ejpg.html -->
+<!-- source html: file/0/0e/ns6%3ATHD-Lettyd%2Ejpg.html -->
 
 东方DOTS制作组
 

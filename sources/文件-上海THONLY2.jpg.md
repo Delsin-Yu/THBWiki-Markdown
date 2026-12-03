@@ -1,6 +1,6 @@
 # 文件:上海THONLY2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d3\ns6%3A%E4%B8%8A%E6%B5%B7THONLY2%2Ejpg.html -->
+<!-- source html: file/d/d3/ns6%3A%E4%B8%8A%E6%B5%B7THONLY2%2Ejpg.html -->
 
 上海THONLY
 

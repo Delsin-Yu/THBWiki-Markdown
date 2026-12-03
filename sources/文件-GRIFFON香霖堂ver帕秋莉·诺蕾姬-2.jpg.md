@@ -1,6 +1,6 @@
 # 文件:GRIFFON香霖堂ver帕秋莉·诺蕾姬-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\15\ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-2%2Ejpg.html -->
+<!-- source html: file/1/15/ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-2%2Ejpg.html -->
 
 GRIFFON | 帕秋莉·诺蕾姬 | 模型预览图片
 

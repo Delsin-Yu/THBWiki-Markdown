@@ -1,6 +1,6 @@
 # 文件:东方虹龙洞ebg03.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1c\ns6%3A%E4%B8%9C%E6%96%B9%E8%99%B9%E9%BE%99%E6%B4%9Eebg03%2Epng.html -->
+<!-- source html: file/1/1c/ns6%3A%E4%B8%9C%E6%96%B9%E8%99%B9%E9%BE%99%E6%B4%9Eebg03%2Epng.html -->
 
 东方虹龙洞结局图
 

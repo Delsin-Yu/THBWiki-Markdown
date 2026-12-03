@@ -1,6 +1,6 @@
 # 文件:命莲寺参拜道（神灵庙EX面场景）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c0\ns6%3A%E5%91%BD%E8%8E%B2%E5%AF%BA%E5%8F%82%E6%8B%9C%E9%81%93%EF%BC%88%E7%A5%9E%E7%81%B5%E5%BA%99EX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/c/c0/ns6%3A%E5%91%BD%E8%8E%B2%E5%AF%BA%E5%8F%82%E6%8B%9C%E9%81%93%EF%BC%88%E7%A5%9E%E7%81%B5%E5%BA%99EX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
 
 东方神灵庙 | 命莲寺
 

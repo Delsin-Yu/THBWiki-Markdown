@@ -1,6 +1,6 @@
 # 文件:GensokyoHolidayLive插画1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\af\ns6%3AGensokyoHolidayLive%E6%8F%92%E7%94%BB1%2Epng.html -->
+<!-- source html: file/a/af/ns6%3AGensokyoHolidayLive%E6%8F%92%E7%94%BB1%2Epng.html -->
 
 东方木棉宴
 

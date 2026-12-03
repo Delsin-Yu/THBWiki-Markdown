@@ -1,6 +1,6 @@
 # 文件:红魔馆内部（红魔乡EX面）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\72\ns6%3A%E7%BA%A2%E9%AD%94%E9%A6%86%E5%86%85%E9%83%A8%EF%BC%88%E7%BA%A2%E9%AD%94%E4%B9%A1EX%E9%9D%A2%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/7/72/ns6%3A%E7%BA%A2%E9%AD%94%E9%A6%86%E5%86%85%E9%83%A8%EF%BC%88%E7%BA%A2%E9%AD%94%E4%B9%A1EX%E9%9D%A2%EF%BC%89%2Ejpg.html -->
 
 东方红魔乡 | 红魔馆
 

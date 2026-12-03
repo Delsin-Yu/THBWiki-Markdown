@@ -1,6 +1,6 @@
 # 文件:KEEP_OUT预览图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5e\ns6%3AKEEP_OUT%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/5/5e/ns6%3AKEEP_OUT%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
 
 A.M.A | 同人志预览图片
 

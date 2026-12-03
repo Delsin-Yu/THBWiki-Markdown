@@ -1,6 +1,6 @@
 # 文件:ZUN（PoriPori对谈3）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\ff\ns6%3AZUN%EF%BC%88PoriPori%E5%AF%B9%E8%B0%883%EF%BC%89%2Epng.html -->
+<!-- source html: file/f/ff/ns6%3AZUN%EF%BC%88PoriPori%E5%AF%B9%E8%B0%883%EF%BC%89%2Epng.html -->
 
 PoriPori☆Club | ZUN
 

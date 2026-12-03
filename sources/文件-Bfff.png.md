@@ -1,6 +1,6 @@
 # 文件:Bfff.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\50\ns6%3ABfff%2Epng.html -->
+<!-- source html: file/5/50/ns6%3ABfff%2Epng.html -->
 
 yu-ki
 

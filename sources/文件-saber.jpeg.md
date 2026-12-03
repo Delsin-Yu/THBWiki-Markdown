@@ -1,6 +1,6 @@
 # 文件:saber.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\29\ns6%3Asaber%2Ejpeg.html -->
+<!-- source html: file/2/29/ns6%3Asaber%2Ejpeg.html -->
 
 丰聪耳神子
 

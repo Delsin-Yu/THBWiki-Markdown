@@ -1,6 +1,6 @@
 # 文件:WePlay游戏文化展3-2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ab\ns6%3AWePlay%E6%B8%B8%E6%88%8F%E6%96%87%E5%8C%96%E5%B1%953-2%2Epng.html -->
+<!-- source html: file/a/ab/ns6%3AWePlay%E6%B8%B8%E6%88%8F%E6%96%87%E5%8C%96%E5%B1%953-2%2Epng.html -->
 
 WePlay游戏文化展
 

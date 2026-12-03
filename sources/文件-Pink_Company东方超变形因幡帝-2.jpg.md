@@ -1,6 +1,6 @@
 # 文件:Pink_Company东方超变形因幡帝-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\70\ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%9B%A0%E5%B9%A1%E5%B8%9D-2%2Ejpg.html -->
+<!-- source html: file/7/70/ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%9B%A0%E5%B9%A1%E5%B8%9D-2%2Ejpg.html -->
 
 Pink_Company | 因幡帝 | 模型预览图片
 

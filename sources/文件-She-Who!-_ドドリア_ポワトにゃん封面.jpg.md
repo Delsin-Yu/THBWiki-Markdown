@@ -1,6 +1,6 @@
 # 文件:She?Who!?_ドドリア_ポワトにゃん封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3AShe%3FWho%21%3F_%E3%83%89%E3%83%89%E3%83%AA%E3%82%A2_%E3%83%9D%E3%83%AF%E3%83%88%E3%81%AB%E3%82%83%E3%82%93%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/4/4d/ns6%3AShe%3FWho%21%3F_%E3%83%89%E3%83%89%E3%83%AA%E3%82%A2_%E3%83%9D%E3%83%AF%E3%83%88%E3%81%AB%E3%82%83%E3%82%93%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 同人志封面 | 封面图片 | 鯖笑邸
 

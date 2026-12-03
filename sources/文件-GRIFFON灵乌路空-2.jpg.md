@@ -1,6 +1,6 @@
 # 文件:GRIFFON灵乌路空-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\33\ns6%3AGRIFFON%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA-2%2Ejpg.html -->
+<!-- source html: file/3/33/ns6%3AGRIFFON%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 灵乌路空
 

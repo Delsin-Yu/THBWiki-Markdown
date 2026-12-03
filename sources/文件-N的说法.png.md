@@ -1,6 +1,6 @@
 # 文件:N的说法.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bf\ns6%3AN%E7%9A%84%E8%AF%B4%E6%B3%95%2Epng.html -->
+<!-- source html: file/b/bf/ns6%3AN%E7%9A%84%E8%AF%B4%E6%B3%95%2Epng.html -->
 
 东方警察
 

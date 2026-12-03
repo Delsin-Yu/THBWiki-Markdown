@@ -1,6 +1,6 @@
 # 文件:THD2伊吹萃香.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8c\ns6%3ATHD2%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99%2Epng.html -->
+<!-- source html: file/8/8c/ns6%3ATHD2%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99%2Epng.html -->
 
 THD2
 

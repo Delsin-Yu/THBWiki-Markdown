@@ -1,6 +1,6 @@
 # 文件:THD2大妖精_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7b\ns6%3ATHD2%E5%A4%A7%E5%A6%96%E7%B2%BE_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/7/7b/ns6%3ATHD2%E5%A4%A7%E5%A6%96%E7%B2%BE_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

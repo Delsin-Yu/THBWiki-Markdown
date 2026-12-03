@@ -1,6 +1,6 @@
 # 文件:旧约酒馆booklet2-3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\09\ns6%3A%E6%97%A7%E7%BA%A6%E9%85%92%E9%A6%86booklet2-3%2Epng.html -->
+<!-- source html: file/0/09/ns6%3A%E6%97%A7%E7%BA%A6%E9%85%92%E9%A6%86booklet2-3%2Epng.html -->
 
 官方CD光盘扫图 | 旧约酒馆
 

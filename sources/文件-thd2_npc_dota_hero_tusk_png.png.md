@@ -1,6 +1,6 @@
 # 文件:thd2_npc_dota_hero_tusk_png.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\73\ns6%3Athd2_npc_dota_hero_tusk_png%2Epng.html -->
+<!-- source html: file/7/73/ns6%3Athd2_npc_dota_hero_tusk_png%2Epng.html -->
 
 东方DOTS玩家社群
 

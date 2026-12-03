@@ -1,6 +1,6 @@
 # 文件:はずかしがりやのれいむさん特典Mini签名板.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\de\ns6%3A%E3%81%AF%E3%81%9A%E3%81%8B%E3%81%97%E3%81%8C%E3%82%8A%E3%82%84%E3%81%AE%E3%82%8C%E3%81%84%E3%82%80%E3%81%95%E3%82%93%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
+<!-- source html: file/d/de/ns6%3A%E3%81%AF%E3%81%9A%E3%81%8B%E3%81%97%E3%81%8C%E3%82%8A%E3%82%84%E3%81%AE%E3%82%8C%E3%81%84%E3%82%80%E3%81%95%E3%82%93%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
 
 アトキンソン | 特典图片
 

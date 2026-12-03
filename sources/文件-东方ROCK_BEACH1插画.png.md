@@ -1,6 +1,6 @@
 # 文件:东方ROCK_BEACH1插画.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e3\ns6%3A%E4%B8%9C%E6%96%B9ROCK_BEACH1%E6%8F%92%E7%94%BB%2Epng.html -->
+<!-- source html: file/e/e3/ns6%3A%E4%B8%9C%E6%96%B9ROCK_BEACH1%E6%8F%92%E7%94%BB%2Epng.html -->
 
 东方ROCK_BEACH
 

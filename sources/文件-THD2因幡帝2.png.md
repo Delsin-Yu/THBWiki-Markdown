@@ -1,6 +1,6 @@
 # 文件:THD2因幡帝2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\68\ns6%3ATHD2%E5%9B%A0%E5%B9%A1%E5%B8%9D2%2Epng.html -->
+<!-- source html: file/6/68/ns6%3ATHD2%E5%9B%A0%E5%B9%A1%E5%B8%9D2%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:幻想再読GREENA4文件夹.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c7\ns6%3A%E5%B9%BB%E6%83%B3%E5%86%8D%E8%AA%ADGREENA4%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
+<!-- source html: file/c/c7/ns6%3A%E5%B9%BB%E6%83%B3%E5%86%8D%E8%AA%ADGREENA4%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
 
 ぜのさいど | 特典图片
 

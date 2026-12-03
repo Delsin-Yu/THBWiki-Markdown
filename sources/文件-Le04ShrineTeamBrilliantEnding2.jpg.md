@@ -1,6 +1,6 @@
 # 文件:Le04ShrineTeamBrilliantEnding2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b4\ns6%3ALe04ShrineTeamBrilliantEnding2%2Ejpg.html -->
+<!-- source html: file/b/b4/ns6%3ALe04ShrineTeamBrilliantEnding2%2Ejpg.html -->
 
 トリック・ノスタルジー
 

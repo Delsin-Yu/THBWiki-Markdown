@@ -1,6 +1,6 @@
 # 文件:COMIDAYLOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ac\ns6%3ACOMIDAYLOGO%2Epng.html -->
+<!-- source html: file/a/ac/ns6%3ACOMIDAYLOGO%2Epng.html -->
 
 COMIDAY | 活动LOGO
 

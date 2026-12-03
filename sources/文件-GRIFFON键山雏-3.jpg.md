@@ -1,6 +1,6 @@
 # 文件:GRIFFON键山雏-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a5\ns6%3AGRIFFON%E9%94%AE%E5%B1%B1%E9%9B%8F-3%2Ejpg.html -->
+<!-- source html: file/a/a5/ns6%3AGRIFFON%E9%94%AE%E5%B1%B1%E9%9B%8F-3%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 键山雏
 

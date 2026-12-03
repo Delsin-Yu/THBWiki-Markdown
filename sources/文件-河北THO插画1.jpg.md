@@ -1,6 +1,6 @@
 # 文件:河北THO插画1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9c\ns6%3A%E6%B2%B3%E5%8C%97THO%E6%8F%92%E7%94%BB1%2Ejpg.html -->
+<!-- source html: file/9/9c/ns6%3A%E6%B2%B3%E5%8C%97THO%E6%8F%92%E7%94%BB1%2Ejpg.html -->
 
 华胥梦蝶祭
 

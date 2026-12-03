@@ -1,6 +1,6 @@
 # 文件:虹龙洞深处（虹龙洞ex面场景）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4c\ns6%3A%E8%99%B9%E9%BE%99%E6%B4%9E%E6%B7%B1%E5%A4%84%EF%BC%88%E8%99%B9%E9%BE%99%E6%B4%9Eex%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/4/4c/ns6%3A%E8%99%B9%E9%BE%99%E6%B4%9E%E6%B7%B1%E5%A4%84%EF%BC%88%E8%99%B9%E9%BE%99%E6%B4%9Eex%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
 
 东方虹龙洞 | 虹龙洞（场景）
 

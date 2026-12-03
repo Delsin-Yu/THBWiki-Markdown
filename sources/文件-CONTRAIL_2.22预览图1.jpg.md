@@ -1,6 +1,6 @@
 # 文件:CONTRAIL_2.22预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ca\ns6%3ACONTRAIL_2%2E22%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/c/ca/ns6%3ACONTRAIL_2%2E22%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 EnHANCE_HEART | 同人志预览图片
 

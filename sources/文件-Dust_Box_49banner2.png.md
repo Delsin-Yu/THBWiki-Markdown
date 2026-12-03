@@ -1,6 +1,6 @@
 # 文件:Dust_Box_49banner2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\54\ns6%3ADust_Box_49banner2%2Epng.html -->
+<!-- source html: file/5/54/ns6%3ADust_Box_49banner2%2Epng.html -->
 
 Dust_Box_49 | 社团LOGO
 

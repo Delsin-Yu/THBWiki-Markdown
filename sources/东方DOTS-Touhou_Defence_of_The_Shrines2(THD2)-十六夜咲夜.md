@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/十六夜咲夜
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\01\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C.html -->
+<!-- source html: main/0/01/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C.html -->
 
 AvalonStudioOfficial
 
@@ -828,24 +828,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2爱人卡.png.md) [](./文件-THD2衰人卡.png.md) [](./文件-THD2妖精护符.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2雾雨魔力瓶.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2元素秘法石.png.md) [](./文件-THD2魔法使扫把.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2迅捷扫把.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2油库里之杖.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2速融的核聚变棒.png.md) [](./文件-THD2月曜秘石.png.md) [](./文件-THD2迷你八卦炉.png.md) [](./文件-THD2破魔净灵札.png.md) [](./文件-THD2思兼生命智慧.png.md)
+
 ```
 
 

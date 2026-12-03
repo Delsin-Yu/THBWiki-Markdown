@@ -1,6 +1,6 @@
 # 文件:ACP9banner1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fd\ns6%3AACP9banner1%2Ejpg.html -->
+<!-- source html: file/f/fd/ns6%3AACP9banner1%2Ejpg.html -->
 
 ACP9 | 社团LOGO
 

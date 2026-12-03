@@ -1,6 +1,6 @@
 # 文件:东方凭依华miko-ed1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\67\ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8Emiko-ed1%2Epng.html -->
+<!-- source html: file/6/67/ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8Emiko-ed1%2Epng.html -->
 
 东方凭依华结局图
 

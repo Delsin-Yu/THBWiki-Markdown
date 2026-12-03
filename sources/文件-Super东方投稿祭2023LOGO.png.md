@@ -1,6 +1,6 @@
 # 文件:Super东方投稿祭2023LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\01\ns6%3ASuper%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%AD2023LOGO%2Epng.html -->
+<!-- source html: file/0/01/ns6%3ASuper%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%AD2023LOGO%2Epng.html -->
 
 Super东方投稿祭 | 活动LOGO
 

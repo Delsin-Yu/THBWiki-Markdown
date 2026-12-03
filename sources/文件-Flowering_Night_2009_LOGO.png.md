@@ -1,6 +1,6 @@
 # 文件:Flowering_Night_2009_LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\64\ns6%3AFlowering_Night_2009_LOGO%2Epng.html -->
+<!-- source html: file/6/64/ns6%3AFlowering_Night_2009_LOGO%2Epng.html -->
 
 Flowering_Night | 活动LOGO
 

@@ -1,6 +1,6 @@
 # 文件:Remilia_Complex预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8c\ns6%3ARemilia_Complex%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/8/8c/ns6%3ARemilia_Complex%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 Cardenal | 同人志预览图片
 

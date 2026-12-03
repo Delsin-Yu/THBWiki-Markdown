@@ -1,6 +1,6 @@
 # 文件:niconico原创游戏祭新人赏2019LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5c\ns6%3Aniconico%E5%8E%9F%E5%88%9B%E6%B8%B8%E6%88%8F%E7%A5%AD%E6%96%B0%E4%BA%BA%E8%B5%8F2019LOGO%2Epng.html -->
+<!-- source html: file/5/5c/ns6%3Aniconico%E5%8E%9F%E5%88%9B%E6%B8%B8%E6%88%8F%E7%A5%AD%E6%96%B0%E4%BA%BA%E8%B5%8F2019LOGO%2Epng.html -->
 
 niconico原创游戏祭
 

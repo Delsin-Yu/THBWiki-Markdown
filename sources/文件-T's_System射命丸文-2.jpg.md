@@ -1,6 +1,6 @@
 # 文件:T's_System射命丸文-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\72\ns6%3AT%27s_System%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-2%2Ejpg.html -->
+<!-- source html: file/7/72/ns6%3AT%27s_System%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-2%2Ejpg.html -->
 
 T's_System | 射命丸文 | 模型预览图片
 

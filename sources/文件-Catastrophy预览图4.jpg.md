@@ -1,6 +1,6 @@
 # 文件:Catastrophy预览图4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\aa\ns6%3ACatastrophy%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
+<!-- source html: file/a/aa/ns6%3ACatastrophy%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
 
 ランダムランド | 同人志预览图片
 

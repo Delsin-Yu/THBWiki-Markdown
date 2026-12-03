@@ -1,6 +1,6 @@
 # 文件:FREEing博丽灵梦-5.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4b\ns6%3AFREEing%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-5%2Ejpg.html -->
+<!-- source html: file/4/4b/ns6%3AFREEing%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-5%2Ejpg.html -->
 
 FREEing | 博丽灵梦 | 模型预览图片
 

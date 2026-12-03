@@ -1,11 +1,12 @@
 # 文件:给小恶魔的情歌LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5e\ns6%3A%E7%BB%99%E5%B0%8F%E6%81%B6%E9%AD%94%E7%9A%84%E6%83%85%E6%AD%8CLOGO%2Epng.html -->
+<!-- source html: file/5/5e/ns6%3A%E7%BB%99%E5%B0%8F%E6%81%B6%E9%AD%94%E7%9A%84%E6%83%85%E6%AD%8CLOGO%2Epng.html -->
 
 活动LOGO | 给小恶魔的情歌
 
 ```
 源地址：[[1]](http://koa-lovesong.com/img/logo_toppage.png)
+
 ```
 
 

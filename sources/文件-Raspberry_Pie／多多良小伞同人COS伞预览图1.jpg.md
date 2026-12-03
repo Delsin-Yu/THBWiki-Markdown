@@ -1,6 +1,6 @@
 # 文件:Raspberry_Pie／多多良小伞同人COS伞预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\43\ns6%3ARaspberry_Pie%EF%BC%8F%E5%A4%9A%E5%A4%9A%E8%89%AF%E5%B0%8F%E4%BC%9E%E5%90%8C%E4%BA%BACOS%E4%BC%9E%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/4/43/ns6%3ARaspberry_Pie%EF%BC%8F%E5%A4%9A%E5%A4%9A%E8%89%AF%E5%B0%8F%E4%BC%9E%E5%90%8C%E4%BA%BACOS%E4%BC%9E%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 Raspberry_Pie | 周边预览图片
 

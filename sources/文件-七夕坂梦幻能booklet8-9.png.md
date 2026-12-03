@@ -1,6 +1,6 @@
 # 文件:七夕坂梦幻能booklet8-9.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d5\ns6%3A%E4%B8%83%E5%A4%95%E5%9D%82%E6%A2%A6%E5%B9%BB%E8%83%BDbooklet8-9%2Epng.html -->
+<!-- source html: file/d/d5/ns6%3A%E4%B8%83%E5%A4%95%E5%9D%82%E6%A2%A6%E5%B9%BB%E8%83%BDbooklet8-9%2Epng.html -->
 
 七夕坂梦幻能 | 官方CD光盘扫图
 

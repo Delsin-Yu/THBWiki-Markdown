@@ -1,6 +1,6 @@
 # 文件:Ques_Q光学迷彩ver河城荷取-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fe\ns6%3AQues_Q%E5%85%89%E5%AD%A6%E8%BF%B7%E5%BD%A9ver%E6%B2%B3%E5%9F%8E%E8%8D%B7%E5%8F%96-1%2Ejpg.html -->
+<!-- source html: file/f/fe/ns6%3AQues_Q%E5%85%89%E5%AD%A6%E8%BF%B7%E5%BD%A9ver%E6%B2%B3%E5%9F%8E%E8%8D%B7%E5%8F%96-1%2Ejpg.html -->
 
 Ques_Q | 模型预览图片 | 河城荷取
 

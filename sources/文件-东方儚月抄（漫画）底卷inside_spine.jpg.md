@@ -1,6 +1,6 @@
 # 文件:东方儚月抄（漫画）底卷inside_spine.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3A%E4%B8%9C%E6%96%B9%E5%84%9A%E6%9C%88%E6%8A%84%EF%BC%88%E6%BC%AB%E7%94%BB%EF%BC%89%E5%BA%95%E5%8D%B7inside_spine%2Ejpg.html -->
+<!-- source html: file/b/b6/ns6%3A%E4%B8%9C%E6%96%B9%E5%84%9A%E6%9C%88%E6%8A%84%EF%BC%88%E6%BC%AB%E7%94%BB%EF%BC%89%E5%BA%95%E5%8D%B7inside_spine%2Ejpg.html -->
 
 东方儚月抄_～_Silent_Sinner_in_Blue.
 

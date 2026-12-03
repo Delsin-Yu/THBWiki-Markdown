@@ -1,6 +1,6 @@
 # 幺乐团的历史4
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\19\ns0%3A%E5%B9%BA%E4%B9%90%E5%9B%A2%E7%9A%84%E5%8E%86%E5%8F%B24.html -->
+<!-- source html: main/1/19/ns0%3A%E5%B9%BA%E4%B9%90%E5%9B%A2%E7%9A%84%E5%8E%86%E5%8F%B24.html -->
 
 官方专辑
 

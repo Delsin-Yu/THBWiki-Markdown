@@ -1,6 +1,6 @@
 # 文件:江西THO2演奏会宣传图.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f3\ns6%3A%E6%B1%9F%E8%A5%BFTHO2%E6%BC%94%E5%A5%8F%E4%BC%9A%E5%AE%A3%E4%BC%A0%E5%9B%BE%2Ejpg.html -->
+<!-- source html: file/f/f3/ns6%3A%E6%B1%9F%E8%A5%BFTHO2%E6%BC%94%E5%A5%8F%E4%BC%9A%E5%AE%A3%E4%BC%A0%E5%9B%BE%2Ejpg.html -->
 
 江西THO-梦违赣鄱荟萃
 

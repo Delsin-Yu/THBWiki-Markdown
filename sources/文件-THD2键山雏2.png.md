@@ -1,6 +1,6 @@
 # 文件:THD2键山雏2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1d\ns6%3ATHD2%E9%94%AE%E5%B1%B1%E9%9B%8F2%2Epng.html -->
+<!-- source html: file/1/1d/ns6%3ATHD2%E9%94%AE%E5%B1%B1%E9%9B%8F2%2Epng.html -->
 
 东方DOTS玩家社群
 

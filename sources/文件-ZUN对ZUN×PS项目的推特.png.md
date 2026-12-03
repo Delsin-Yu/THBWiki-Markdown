@@ -1,6 +1,6 @@
 # 文件:ZUN对ZUN×PS项目的推特.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a9\ns6%3AZUN%E5%AF%B9ZUN%C3%97PS%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%8E%A8%E7%89%B9%2Epng.html -->
+<!-- source html: file/a/a9/ns6%3AZUN%E5%AF%B9ZUN%C3%97PS%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%8E%A8%E7%89%B9%2Epng.html -->
 
 ZUN | 推特
 

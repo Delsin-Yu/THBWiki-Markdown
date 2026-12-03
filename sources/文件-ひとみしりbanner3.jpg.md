@@ -1,6 +1,6 @@
 # 文件:ひとみしりbanner3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d9\ns6%3A%E3%81%B2%E3%81%A8%E3%81%BF%E3%81%97%E3%82%8Abanner3%2Ejpg.html -->
+<!-- source html: file/d/d9/ns6%3A%E3%81%B2%E3%81%A8%E3%81%BF%E3%81%97%E3%82%8Abanner3%2Ejpg.html -->
 
 ひとみしり | 社团LOGO
 

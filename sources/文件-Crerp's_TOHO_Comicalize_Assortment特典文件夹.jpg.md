@@ -1,6 +1,6 @@
 # 文件:Crerp's_TOHO_Comicalize_Assortment特典文件夹.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\35\ns6%3ACrerp%27s_TOHO_Comicalize_Assortment%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
+<!-- source html: file/3/35/ns6%3ACrerp%27s_TOHO_Comicalize_Assortment%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
 
 CrerpSucre | 特典图片
 

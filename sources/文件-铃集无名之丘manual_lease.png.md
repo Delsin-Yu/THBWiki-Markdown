@@ -1,6 +1,6 @@
 # 文件:铃集无名之丘manual_lease.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\69\ns6%3A%E9%93%83%E9%9B%86%E6%97%A0%E5%90%8D%E4%B9%8B%E4%B8%98manual_lease%2Epng.html -->
+<!-- source html: file/6/69/ns6%3A%E9%93%83%E9%9B%86%E6%97%A0%E5%90%8D%E4%B9%8B%E4%B8%98manual_lease%2Epng.html -->
 
 幸归铃园
 

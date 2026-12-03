@@ -1,11 +1,12 @@
 # 文件:莫名其Myon的一日2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9c\ns6%3A%E8%8E%AB%E5%90%8D%E5%85%B6Myon%E7%9A%84%E4%B8%80%E6%97%A52%2Ejpg.html -->
+<!-- source html: file/9/9c/ns6%3A%E8%8E%AB%E5%90%8D%E5%85%B6Myon%E7%9A%84%E4%B8%80%E6%97%A52%2Ejpg.html -->
 
 莫名其Myon的一日
 
 ```
 Illustration by 星野 蒼一朗（たまごやき[[1]](http://tamagoyakisio.seesaa.net/)） 源地址：[[2]](http://gensami.com/hp_sozai/image/2/top_myon2.jpg)
+
 ```
 
 

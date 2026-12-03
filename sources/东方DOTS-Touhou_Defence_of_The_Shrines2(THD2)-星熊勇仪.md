@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/星熊勇仪
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b4\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E6%98%9F%E7%86%8A%E5%8B%87%E4%BB%AA.html -->
+<!-- source html: main/b/b4/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E6%98%9F%E7%86%8A%E5%8B%87%E4%BB%AA.html -->
 
 AvalonStudioOfficial
 
@@ -713,24 +713,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2木盾.png.md) [](./文件-THD2四叶草.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2好人卡.png.md) [](./文件-THD2坏人卡.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2护士人偶.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2替身人偶.png.md) [](./文件-THD2格斗扫把.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2天界之桃.png.md) [](./文件-THD2龙星.png.md) [](./文件-THD2奇迹之星.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2花毒的连衣裙.png.md) [](./文件-THD2死神之大镰刀.png.md)
+
 ```
 
 

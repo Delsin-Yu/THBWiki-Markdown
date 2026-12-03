@@ -1,6 +1,6 @@
 # 文件:《DARIUS》BOSS登场画面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3A%E3%80%8ADARIUS%E3%80%8BBOSS%E7%99%BB%E5%9C%BA%E7%94%BB%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/e/ef/ns6%3A%E3%80%8ADARIUS%E3%80%8BBOSS%E7%99%BB%E5%9C%BA%E7%94%BB%E9%9D%A2%2Ejpg.html -->
 
 比那名居天子
 

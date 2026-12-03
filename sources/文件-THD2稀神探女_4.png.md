@@ -1,6 +1,6 @@
 # 文件:THD2稀神探女_4.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3ATHD2%E7%A8%80%E7%A5%9E%E6%8E%A2%E5%A5%B3_4%2Epng.html -->
+<!-- source html: file/9/92/ns6%3ATHD2%E7%A8%80%E7%A5%9E%E6%8E%A2%E5%A5%B3_4%2Epng.html -->
 
 东方DOTS玩家社群
 

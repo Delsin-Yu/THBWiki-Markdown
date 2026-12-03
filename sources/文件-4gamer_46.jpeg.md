@@ -1,6 +1,6 @@
 # 文件:4gamer_46.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\33\ns6%3A4gamer_46%2Ejpeg.html -->
+<!-- source html: file/3/33/ns6%3A4gamer_46%2Ejpeg.html -->
 
 ZUN | 采访
 

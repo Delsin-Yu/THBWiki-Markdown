@@ -1,6 +1,6 @@
 # 文件:东方吐槽等待Pictures.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\02\ns6%3A%E4%B8%9C%E6%96%B9%E5%90%90%E6%A7%BD%E7%AD%89%E5%BE%85Pictures%2Epng.html -->
+<!-- source html: file/0/02/ns6%3A%E4%B8%9C%E6%96%B9%E5%90%90%E6%A7%BD%E7%AD%89%E5%BE%85Pictures%2Epng.html -->
 
 Super东方投稿祭
 

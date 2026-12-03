@@ -1,6 +1,6 @@
 # 歌词:Are_you_ready?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\03\ns512%3AAre_you_ready%3F.html -->
+<!-- source html: main/0/03/ns512%3AAre_you_ready%3F.html -->
 
 Frozen_Starfall | 使用了翻译表的页面 | 德文歌词 | 歌词 | 没有翻译的歌词
 

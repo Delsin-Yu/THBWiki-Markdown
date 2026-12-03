@@ -1,6 +1,6 @@
 # 文件:Comic_Market_Banner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c3\ns6%3AComic_Market_Banner%2Egif.html -->
+<!-- source html: file/c/c3/ns6%3AComic_Market_Banner%2Egif.html -->
 
 Comic_Market | 活动Banner
 

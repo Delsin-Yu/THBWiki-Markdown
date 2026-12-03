@@ -1,6 +1,6 @@
 # 文件:GRIFFON米斯蒂娅·萝蕾拉-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\83\ns6%3AGRIFFON%E7%B1%B3%E6%96%AF%E8%92%82%E5%A8%85%C2%B7%E8%90%9D%E8%95%BE%E6%8B%89-1%2Ejpg.html -->
+<!-- source html: file/8/83/ns6%3AGRIFFON%E7%B1%B3%E6%96%AF%E8%92%82%E5%A8%85%C2%B7%E8%90%9D%E8%95%BE%E6%8B%89-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 米斯蒂娅·萝蕾拉
 

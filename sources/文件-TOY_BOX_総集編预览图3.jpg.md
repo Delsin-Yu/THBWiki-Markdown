@@ -1,6 +1,6 @@
 # 文件:TOY_BOX_総集編预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\58\ns6%3ATOY_BOX_%E7%B7%8F%E9%9B%86%E7%B7%A8%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/5/58/ns6%3ATOY_BOX_%E7%B7%8F%E9%9B%86%E7%B7%A8%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 北国もやし製造所 | 同人志预览图片
 

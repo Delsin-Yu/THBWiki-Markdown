@@ -1,6 +1,6 @@
 # 文件:"＠"～Charisma～侧封.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\ba\ns6%3A%22%EF%BC%A0%22%EF%BD%9ECharisma%EF%BD%9E%E4%BE%A7%E5%B0%81%2Ejpg.html -->
+<!-- source html: file/b/ba/ns6%3A%22%EF%BC%A0%22%EF%BD%9ECharisma%EF%BD%9E%E4%BE%A7%E5%B0%81%2Ejpg.html -->
 
 苍天之雪
 

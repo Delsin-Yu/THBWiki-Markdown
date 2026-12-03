@@ -1,6 +1,6 @@
 # 文件:西行妖-MCG.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2c\ns6%3A%E8%A5%BF%E8%A1%8C%E5%A6%96-MCG%2Epng.html -->
+<!-- source html: file/2/2c/ns6%3A%E8%A5%BF%E8%A1%8C%E5%A6%96-MCG%2Epng.html -->
 
 MineCraft幻想乡
 

@@ -1,6 +1,6 @@
 # 文件:4gamer_17.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\07\ns6%3A4gamer_17%2Ejpeg.html -->
+<!-- source html: file/0/07/ns6%3A4gamer_17%2Ejpeg.html -->
 
 东方萃梦想 | 采访
 

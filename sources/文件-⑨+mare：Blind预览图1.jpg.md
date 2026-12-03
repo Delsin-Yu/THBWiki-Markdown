@@ -1,6 +1,6 @@
 # 文件:⑨+mare：Blind预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e5\ns6%3A%E2%91%A8%2Bmare%EF%BC%9ABlind%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/e5/ns6%3A%E2%91%A8%2Bmare%EF%BC%9ABlind%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 14Lab | 同人志预览图片
 

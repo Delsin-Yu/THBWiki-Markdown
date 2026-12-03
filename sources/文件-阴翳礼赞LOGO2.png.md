@@ -1,6 +1,6 @@
 # 文件:阴翳礼赞LOGO2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b2\ns6%3A%E9%98%B4%E7%BF%B3%E7%A4%BC%E8%B5%9ELOGO2%2Epng.html -->
+<!-- source html: file/b/b2/ns6%3A%E9%98%B4%E7%BF%B3%E7%A4%BC%E8%B5%9ELOGO2%2Epng.html -->
 
 活动LOGO | 阴翳礼赞
 

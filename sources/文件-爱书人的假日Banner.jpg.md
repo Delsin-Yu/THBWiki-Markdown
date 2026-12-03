@@ -1,6 +1,6 @@
 # 文件:爱书人的假日Banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2e\ns6%3A%E7%88%B1%E4%B9%A6%E4%BA%BA%E7%9A%84%E5%81%87%E6%97%A5Banner%2Ejpg.html -->
+<!-- source html: file/2/2e/ns6%3A%E7%88%B1%E4%B9%A6%E4%BA%BA%E7%9A%84%E5%81%87%E6%97%A5Banner%2Ejpg.html -->
 
 活动Banner | 爱书人的假日
 

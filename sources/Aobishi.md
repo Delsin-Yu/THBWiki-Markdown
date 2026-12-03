@@ -1,6 +1,6 @@
 # yozaki_kayou
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\5\52\ns0%3Ayozaki_kayou.html -->
+<!-- source html: main/5/52/ns0%3Ayozaki_kayou.html -->
 
 现实人物
 
@@ -9,7 +9,7 @@
 
 ## 基本信息
 
-<table><tbody><tr><th colspan="3">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> yozaki kayou </td></tr><tr><td class="label"><b>真实名</b></td><td>Aobishi</td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;"><a href="./Ninfea.md" title="Ninfea">Ninfea</a></div></td></tr><tr><td class="label"><b>职位</b></td><td>编曲，作词</td></tr><tr><td class="label"><b>参与社团</b></td><td><a href="./Ninfea.md" title="Ninfea">Ninfea</a> （编曲，作词）<br><a class="mw-selflink selflink">yozaki kayou</a> （编曲，作词）</td></tr><tr><td class="label"><b>个人页面</b></td><td><table border="0" cellspacing="0" cellpadding="0"><tbody><tr><td><b>Twitter</b></td><td><a rel="nofollow" class="external free" href="https://twitter.com/yozaki_kayou">https://twitter.com/yozaki_kayou</a></td></tr><tr><td><b>Niconico</b></td><td><a rel="nofollow" class="external free" href="https://www.nicovideo.jp/user/65650347">https://www.nicovideo.jp/user/65650347</a></td></tr><tr><td><b>Soundcloud</b></td><td><a rel="nofollow" class="external free" href="https://soundcloud.com/user-134372594">https://soundcloud.com/user-134372594</a></td></tr><tr><td><b>Youtube</b></td><td><a rel="nofollow" class="external free" href="https://www.youtube.com/channel/UCWG6Ub-adDSPlVB0smIt9JQ">https://www.youtube.com/channel/UCWG6Ub-adDSPlVB0smIt9JQ</a></td></tr></tbody></table></td></tr></tbody></table>
+<table><tbody><tr><th colspan="2">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> yozaki kayou </td></tr><tr><td class="label"><b>真实名</b></td><td>Aobishi</td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;"><a href="./Ninfea.md" title="Ninfea">Ninfea</a></div></td></tr><tr><td class="label"><b>职位</b></td><td>编曲，作词</td></tr><tr><td class="label"><b>参与社团</b></td><td><a href="./Ninfea.md" title="Ninfea">Ninfea</a> （编曲，作词）<br><a class="mw-selflink selflink">yozaki kayou</a> （编曲，作词）</td></tr><tr><td class="label"><b>个人页面</b></td><td><table border="0" cellspacing="0" cellpadding="0"><tbody><tr><td><b>Twitter</b></td><td><a rel="nofollow" class="external free" href="https://twitter.com/yozaki_kayou">https://twitter.com/yozaki_kayou</a></td></tr><tr><td><b>Niconico</b></td><td><a rel="nofollow" class="external free" href="https://www.nicovideo.jp/user/65650347">https://www.nicovideo.jp/user/65650347</a></td></tr><tr><td><b>Soundcloud</b></td><td><a rel="nofollow" class="external free" href="https://soundcloud.com/user-134372594">https://soundcloud.com/user-134372594</a></td></tr><tr><td><b>Youtube</b></td><td><a rel="nofollow" class="external free" href="https://www.youtube.com/channel/UCWG6Ub-adDSPlVB0smIt9JQ">https://www.youtube.com/channel/UCWG6Ub-adDSPlVB0smIt9JQ</a></td></tr></tbody></table></td></tr></tbody></table>
 
 yozaki kayou（人物） - 现实人物
 

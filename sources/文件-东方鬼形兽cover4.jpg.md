@@ -1,6 +1,6 @@
 # 文件:东方鬼形兽cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d2\ns6%3A%E4%B8%9C%E6%96%B9%E9%AC%BC%E5%BD%A2%E5%85%BDcover4%2Ejpg.html -->
+<!-- source html: file/d/d2/ns6%3A%E4%B8%9C%E6%96%B9%E9%AC%BC%E5%BD%A2%E5%85%BDcover4%2Ejpg.html -->
 
 东方鬼形兽 | 官方游戏光盘扫图
 

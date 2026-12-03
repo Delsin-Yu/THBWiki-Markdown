@@ -1,11 +1,12 @@
 # 文件:东方晴天祭LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ae\ns6%3A%E4%B8%9C%E6%96%B9%E6%99%B4%E5%A4%A9%E7%A5%ADLOGO%2Epng.html -->
+<!-- source html: file/a/ae/ns6%3A%E4%B8%9C%E6%96%B9%E6%99%B4%E5%A4%A9%E7%A5%ADLOGO%2Epng.html -->
 
 东方晴天祭 | 活动LOGO
 
 ```
 源地址：[[1]](http://seiten.hapi-para.com/img/seiten_title.png)
+
 ```
 
 

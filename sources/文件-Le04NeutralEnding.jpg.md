@@ -1,6 +1,6 @@
 # 文件:Le04NeutralEnding.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0f\ns6%3ALe04NeutralEnding%2Ejpg.html -->
+<!-- source html: file/0/0f/ns6%3ALe04NeutralEnding%2Ejpg.html -->
 
 连缘天影战记
 

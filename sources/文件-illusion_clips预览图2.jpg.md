@@ -1,6 +1,6 @@
 # 文件:illusion_clips预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f9\ns6%3Aillusion_clips%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/f/f9/ns6%3Aillusion_clips%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 同人志预览图片 | 纽约花残月
 

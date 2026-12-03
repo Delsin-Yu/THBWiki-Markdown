@@ -1,6 +1,6 @@
 # 文件:厄运萦绕之夜BK.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6c\ns6%3A%E5%8E%84%E8%BF%90%E8%90%A6%E7%BB%95%E4%B9%8B%E5%A4%9CBK%2Ejpg.html -->
+<!-- source html: file/6/6c/ns6%3A%E5%8E%84%E8%BF%90%E8%90%A6%E7%BB%95%E4%B9%8B%E5%A4%9CBK%2Ejpg.html -->
 
 喵玉殿技术部
 

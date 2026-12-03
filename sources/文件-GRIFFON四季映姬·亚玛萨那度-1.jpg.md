@@ -1,6 +1,6 @@
 # 文件:GRIFFON四季映姬·亚玛萨那度-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\93\ns6%3AGRIFFON%E5%9B%9B%E5%AD%A3%E6%98%A0%E5%A7%AC%C2%B7%E4%BA%9A%E7%8E%9B%E8%90%A8%E9%82%A3%E5%BA%A6-1%2Ejpg.html -->
+<!-- source html: file/9/93/ns6%3AGRIFFON%E5%9B%9B%E5%AD%A3%E6%98%A0%E5%A7%AC%C2%B7%E4%BA%9A%E7%8E%9B%E8%90%A8%E9%82%A3%E5%BA%A6-1%2Ejpg.html -->
 
 GRIFFON | 四季映姬·夜摩仙那度 | 模型预览图片
 

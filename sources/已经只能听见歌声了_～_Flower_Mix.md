@@ -1,6 +1,6 @@
 # 已经只能听见歌声了
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\2\2a\ns0%3A%E5%B7%B2%E7%BB%8F%E5%8F%AA%E8%83%BD%E5%90%AC%E8%A7%81%E6%AD%8C%E5%A3%B0%E4%BA%86.html -->
+<!-- source html: main/2/2a/ns0%3A%E5%B7%B2%E7%BB%8F%E5%8F%AA%E8%83%BD%E5%90%AC%E8%A7%81%E6%AD%8C%E5%A3%B0%E4%BA%86.html -->
 
 由 ZUN 创作的官方曲目，原名 もう歌しか聞こえない
 

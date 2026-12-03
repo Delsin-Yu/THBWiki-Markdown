@@ -1,6 +1,6 @@
 # 文件:Ques_Q限定色八云紫-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\57\ns6%3AQues_Q%E9%99%90%E5%AE%9A%E8%89%B2%E5%85%AB%E4%BA%91%E7%B4%AB-2%2Ejpg.html -->
+<!-- source html: file/5/57/ns6%3AQues_Q%E9%99%90%E5%AE%9A%E8%89%B2%E5%85%AB%E4%BA%91%E7%B4%AB-2%2Ejpg.html -->
 
 Ques_Q | 八云紫 | 模型预览图片
 

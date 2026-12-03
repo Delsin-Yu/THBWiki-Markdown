@@ -1,6 +1,6 @@
 # 文件:永夜抄ED原稿（MAGNET）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f8\ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84ED%E5%8E%9F%E7%A8%BF%EF%BC%88MAGNET%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/f/f8/ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84ED%E5%8E%9F%E7%A8%BF%EF%BC%88MAGNET%EF%BC%89%2Ejpg.html -->
 
 ZUN绘
 

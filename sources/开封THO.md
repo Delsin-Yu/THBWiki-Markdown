@@ -1,6 +1,6 @@
 # 开封东方主题活动集合页
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\32\ns0%3A%E5%BC%80%E5%B0%81%E4%B8%9C%E6%96%B9%E4%B8%BB%E9%A2%98%E6%B4%BB%E5%8A%A8%E9%9B%86%E5%90%88%E9%A1%B5.html -->
+<!-- source html: main/3/32/ns0%3A%E5%BC%80%E5%B0%81%E4%B8%9C%E6%96%B9%E4%B8%BB%E9%A2%98%E6%B4%BB%E5%8A%A8%E9%9B%86%E5%90%88%E9%A1%B5.html -->
 
 记录开封市东方主题活动的集合页
 

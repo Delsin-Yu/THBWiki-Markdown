@@ -1,6 +1,6 @@
 # 文件:誰が言った?Honey,優しいケーキ封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c7\ns6%3A%E8%AA%B0%E3%81%8C%E8%A8%80%E3%81%A3%E3%81%9F%3FHoney%2C%E5%84%AA%E3%81%97%E3%81%84%E3%82%B1%E3%83%BC%E3%82%AD%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/c/c7/ns6%3A%E8%AA%B0%E3%81%8C%E8%A8%80%E3%81%A3%E3%81%9F%3FHoney%2C%E5%84%AA%E3%81%97%E3%81%84%E3%82%B1%E3%83%BC%E3%82%AD%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 AbsoЯute_Zero | 专辑封面 | 封面图片
 

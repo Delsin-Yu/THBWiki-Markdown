@@ -1,6 +1,6 @@
 # 文件:博丽灵梦（东方儚月抄CD卡）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\30\ns6%3A%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%EF%BC%88%E4%B8%9C%E6%96%B9%E5%84%9A%E6%9C%88%E6%8A%84CD%E5%8D%A1%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/3/30/ns6%3A%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%EF%BC%88%E4%B8%9C%E6%96%B9%E5%84%9A%E6%9C%88%E6%8A%84CD%E5%8D%A1%EF%BC%89%2Ejpg.html -->
 
 东方儚月抄 | 东方儚月抄_～_Silent_Sinner_in_Blue. | 博丽灵梦
 

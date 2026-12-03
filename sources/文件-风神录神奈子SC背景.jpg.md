@@ -1,6 +1,6 @@
 # 文件:风神录神奈子SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a4\ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95%E7%A5%9E%E5%A5%88%E5%AD%90SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/a/a4/ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95%E7%A5%9E%E5%A5%88%E5%AD%90SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方风神录 | 八坂神奈子
 

@@ -1,6 +1,6 @@
 # 文件:THD2小野塚小町.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4f\ns6%3ATHD2%E5%B0%8F%E9%87%8E%E5%A1%9A%E5%B0%8F%E7%94%BA%2Epng.html -->
+<!-- source html: file/4/4f/ns6%3ATHD2%E5%B0%8F%E9%87%8E%E5%A1%9A%E5%B0%8F%E7%94%BA%2Epng.html -->
 
 东方DOTS玩家社群
 

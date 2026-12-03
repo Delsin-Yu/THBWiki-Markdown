@@ -1,6 +1,6 @@
 # 文件:公式站next2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\58\ns6%3A%E5%85%AC%E5%BC%8F%E7%AB%99next2%2Egif.html -->
+<!-- source html: file/5/58/ns6%3A%E5%85%AC%E5%BC%8F%E7%AB%99next2%2Egif.html -->
 
 幻乐团官网
 

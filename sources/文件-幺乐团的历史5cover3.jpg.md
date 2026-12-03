@@ -1,6 +1,6 @@
 # 文件:幺乐团的历史5cover3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8a\ns6%3A%E5%B9%BA%E4%B9%90%E5%9B%A2%E7%9A%84%E5%8E%86%E5%8F%B25cover3%2Ejpg.html -->
+<!-- source html: file/8/8a/ns6%3A%E5%B9%BA%E4%B9%90%E5%9B%A2%E7%9A%84%E5%8E%86%E5%8F%B25cover3%2Ejpg.html -->
 
 官方CD光盘扫图 | 幺乐团的历史
 

@@ -1,6 +1,6 @@
 # 文件:まりおねっと装甲猟兵banner4.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\25\ns6%3A%E3%81%BE%E3%82%8A%E3%81%8A%E3%81%AD%E3%81%A3%E3%81%A8%E8%A3%85%E7%94%B2%E7%8C%9F%E5%85%B5banner4%2Egif.html -->
+<!-- source html: file/2/25/ns6%3A%E3%81%BE%E3%82%8A%E3%81%8A%E3%81%AD%E3%81%A3%E3%81%A8%E8%A3%85%E7%94%B2%E7%8C%9F%E5%85%B5banner4%2Egif.html -->
 
 まりおねっと装甲猟兵 | 社团LOGO
 

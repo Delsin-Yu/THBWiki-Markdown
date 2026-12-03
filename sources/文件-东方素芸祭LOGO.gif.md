@@ -1,6 +1,6 @@
 # 文件:东方素芸祭LOGO.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\43\ns6%3A%E4%B8%9C%E6%96%B9%E7%B4%A0%E8%8A%B8%E7%A5%ADLOGO%2Egif.html -->
+<!-- source html: file/4/43/ns6%3A%E4%B8%9C%E6%96%B9%E7%B4%A0%E8%8A%B8%E7%A5%ADLOGO%2Egif.html -->
 
 东方素艺祭 | 活动LOGO
 

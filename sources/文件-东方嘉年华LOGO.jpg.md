@@ -1,6 +1,6 @@
 # 文件:东方嘉年华LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b9\ns6%3A%E4%B8%9C%E6%96%B9%E5%98%89%E5%B9%B4%E5%8D%8ELOGO%2Ejpg.html -->
+<!-- source html: file/b/b9/ns6%3A%E4%B8%9C%E6%96%B9%E5%98%89%E5%B9%B4%E5%8D%8ELOGO%2Ejpg.html -->
 
 东方嘉年华 | 活动LOGO
 

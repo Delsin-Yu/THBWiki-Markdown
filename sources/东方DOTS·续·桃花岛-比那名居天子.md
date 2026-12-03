@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/比那名居天子
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\4a\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90.html -->
+<!-- source html: main/4/4a/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90.html -->
 
 东方DOTS玩家社群
 
@@ -829,6 +829,7 @@
 ### 出门装备
 ```
 [](./文件-THD2思兼生命药.png.md) [](./文件-THD2雾雨魔力瓶.png.md) [](./文件-THD2雾雨魔力瓶.png.md) [](./文件-THD2西尔芙灵纹.png.md) [](./文件-THD2爱人卡.png.md) [](./文件-THD2好人卡.png.md)
+
 ```
 
   
@@ -855,6 +856,7 @@
 ### 前期装备
 ```
 [](./文件-THD2冰精跳跃装置.png.md) [](./文件-THD2博丽御币.png.md) [](./文件-THD2侦查守卫.png.md) [](./文件-THD2岗哨守卫.png.md) [](./文件-THD2贤者之石.png.md)
+
 ```
 
   
@@ -869,6 +871,7 @@
 ### 核心装备
 ```
 [](./文件-THD2冰精跳跃装置.png.md) [](./文件-THD2万宝槌.png.md)[](./文件-THD2奇迹之星.png.md)
+
 ```
 
   

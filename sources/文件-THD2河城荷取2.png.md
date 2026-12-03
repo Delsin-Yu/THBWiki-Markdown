@@ -1,6 +1,6 @@
 # 文件:THD2河城荷取2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\be\ns6%3ATHD2%E6%B2%B3%E5%9F%8E%E8%8D%B7%E5%8F%962%2Epng.html -->
+<!-- source html: file/b/be/ns6%3ATHD2%E6%B2%B3%E5%9F%8E%E8%8D%B7%E5%8F%962%2Epng.html -->
 
 东方DOTS玩家社群
 

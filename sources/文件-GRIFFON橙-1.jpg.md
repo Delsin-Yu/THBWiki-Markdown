@@ -1,6 +1,6 @@
 # 文件:GRIFFON橙-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\63\ns6%3AGRIFFON%E6%A9%99-1%2Ejpg.html -->
+<!-- source html: file/6/63/ns6%3AGRIFFON%E6%A9%99-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 橙
 

@@ -1,6 +1,6 @@
 # 文件:东方投稿祭SP2动画投稿企划.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7a\ns6%3A%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%ADSP2%E5%8A%A8%E7%94%BB%E6%8A%95%E7%A8%BF%E4%BC%81%E5%88%92%2Egif.html -->
+<!-- source html: file/7/7a/ns6%3A%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%ADSP2%E5%8A%A8%E7%94%BB%E6%8A%95%E7%A8%BF%E4%BC%81%E5%88%92%2Egif.html -->
 
 Super东方投稿祭
 

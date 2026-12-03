@@ -1,6 +1,6 @@
 # Private_Service
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\a\a7\ns0%3APrivate_Service.html -->
+<!-- source html: main/a/a7/ns0%3APrivate_Service.html -->
 
 Private Service 在 日本东京 举办的 十六夜咲夜Only 东方同人展会活动，目前共举办了1届
 

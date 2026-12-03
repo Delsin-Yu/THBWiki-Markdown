@@ -1,6 +1,6 @@
 # 文件:ComicREX2008年1月号读者赠品2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\94\ns6%3AComicREX2008%E5%B9%B41%E6%9C%88%E5%8F%B7%E8%AF%BB%E8%80%85%E8%B5%A0%E5%93%812%2Ejpg.html -->
+<!-- source html: file/9/94/ns6%3AComicREX2008%E5%B9%B41%E6%9C%88%E5%8F%B7%E8%AF%BB%E8%80%85%E8%B5%A0%E5%93%812%2Ejpg.html -->
 
 ComicREX
 

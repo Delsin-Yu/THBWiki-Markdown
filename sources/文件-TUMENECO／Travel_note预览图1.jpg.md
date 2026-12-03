@@ -1,6 +1,6 @@
 # 文件:TUMENECO／Travel_note预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\ff\ns6%3ATUMENECO%EF%BC%8FTravel_note%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/f/ff/ns6%3ATUMENECO%EF%BC%8FTravel_note%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 TUMENECO | 周边预览图片
 

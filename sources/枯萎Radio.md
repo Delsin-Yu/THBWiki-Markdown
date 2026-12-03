@@ -1,6 +1,6 @@
 # 枯萎广播
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\63\ns0%3A%E6%9E%AF%E8%90%8E%E5%B9%BF%E6%92%AD.html -->
+<!-- source html: main/6/63/ns0%3A%E6%9E%AF%E8%90%8E%E5%B9%BF%E6%92%AD.html -->
 
 枯萎广播
 

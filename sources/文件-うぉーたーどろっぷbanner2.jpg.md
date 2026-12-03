@@ -1,6 +1,6 @@
 # 文件:うぉーたーどろっぷbanner2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3A%E3%81%86%E3%81%89%E3%83%BC%E3%81%9F%E3%83%BC%E3%81%A9%E3%82%8D%E3%81%A3%E3%81%B7banner2%2Ejpg.html -->
+<!-- source html: file/5/5b/ns6%3A%E3%81%86%E3%81%89%E3%83%BC%E3%81%9F%E3%83%BC%E3%81%A9%E3%82%8D%E3%81%A3%E3%81%B7banner2%2Ejpg.html -->
 
 うぉーたーどろっぷ | 社团LOGO
 

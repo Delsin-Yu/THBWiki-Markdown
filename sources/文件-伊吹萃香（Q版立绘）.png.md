@@ -1,6 +1,6 @@
 # 文件:伊吹萃香（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d4\ns6%3A%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/d/d4/ns6%3A%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFON透明ver上白泽慧音-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cd\ns6%3AGRIFFON%E9%80%8F%E6%98%8Ever%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B3-3%2Ejpg.html -->
+<!-- source html: file/c/cd/ns6%3AGRIFFON%E9%80%8F%E6%98%8Ever%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B3-3%2Ejpg.html -->
 
 GRIFFON透明ver | 上白泽慧音 | 模型预览图片
 

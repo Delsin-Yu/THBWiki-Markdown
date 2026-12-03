@@ -1,6 +1,6 @@
 # 东方深秘录对应Real_Arcade_Pro.
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\2\2a\ns0%3A%E4%B8%9C%E6%96%B9%E6%B7%B1%E7%A7%98%E5%BD%95%E5%AF%B9%E5%BA%94Real_Arcade_Pro%2E.html -->
+<!-- source html: main/2/2a/ns0%3A%E4%B8%9C%E6%96%B9%E6%B7%B1%E7%A7%98%E5%BD%95%E5%AF%B9%E5%BA%94Real_Arcade_Pro%2E.html -->
 
 HORI | 东方深秘录 | 官方周边 | 黄昏边境
 

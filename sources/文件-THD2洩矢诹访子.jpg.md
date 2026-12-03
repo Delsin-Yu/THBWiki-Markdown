@@ -1,6 +1,6 @@
 # 文件:THD2洩矢诹访子.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\00\ns6%3ATHD2%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90%2Ejpg.html -->
+<!-- source html: file/0/00/ns6%3ATHD2%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90%2Ejpg.html -->
 
 东方DOTS玩家社群
 

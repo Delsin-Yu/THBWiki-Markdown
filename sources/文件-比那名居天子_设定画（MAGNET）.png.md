@@ -1,6 +1,6 @@
 # 文件:比那名居天子_设定画（MAGNET）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ae\ns6%3A%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88MAGNET%EF%BC%89%2Epng.html -->
+<!-- source html: file/a/ae/ns6%3A%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88MAGNET%EF%BC%89%2Epng.html -->
 
 ZUN绘 | 比那名居天子
 

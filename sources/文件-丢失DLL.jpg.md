@@ -1,6 +1,6 @@
 # 文件:丢失DLL.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d0\ns6%3A%E4%B8%A2%E5%A4%B1DLL%2Ejpg.html -->
+<!-- source html: file/d/d0/ns6%3A%E4%B8%A2%E5%A4%B1DLL%2Ejpg.html -->
 
 技术性图片
 

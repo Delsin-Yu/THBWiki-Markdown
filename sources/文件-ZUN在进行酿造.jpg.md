@@ -1,6 +1,6 @@
 # 文件:ZUN在进行酿造.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\69\ns6%3AZUN%E5%9C%A8%E8%BF%9B%E8%A1%8C%E9%85%BF%E9%80%A0%2Ejpg.html -->
+<!-- source html: file/6/69/ns6%3AZUN%E5%9C%A8%E8%BF%9B%E8%A1%8C%E9%85%BF%E9%80%A0%2Ejpg.html -->
 
 ZUN | ZUN自制啤酒
 

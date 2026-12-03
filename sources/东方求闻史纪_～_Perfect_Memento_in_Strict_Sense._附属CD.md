@@ -1,6 +1,6 @@
 # 东方求闻史纪/附属CD
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\8\88\ns0%3A%E4%B8%9C%E6%96%B9%E6%B1%82%E9%97%BB%E5%8F%B2%E7%BA%AA%2F%E9%99%84%E5%B1%9ECD.html -->
+<!-- source html: main/8/88/ns0%3A%E4%B8%9C%E6%96%B9%E6%B1%82%E9%97%BB%E5%8F%B2%E7%BA%AA%2F%E9%99%84%E5%B1%9ECD.html -->
 
 官方专辑
 

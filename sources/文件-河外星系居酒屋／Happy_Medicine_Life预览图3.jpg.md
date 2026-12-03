@@ -1,6 +1,6 @@
 # 文件:河外星系居酒屋／Happy_Medicine_Life预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5f\ns6%3A%E6%B2%B3%E5%A4%96%E6%98%9F%E7%B3%BB%E5%B1%85%E9%85%92%E5%B1%8B%EF%BC%8FHappy_Medicine_Life%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/5/5f/ns6%3A%E6%B2%B3%E5%A4%96%E6%98%9F%E7%B3%BB%E5%B1%85%E9%85%92%E5%B1%8B%EF%BC%8FHappy_Medicine_Life%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 周边预览图片 | 河外星系居酒屋
 

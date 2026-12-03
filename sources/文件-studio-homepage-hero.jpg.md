@@ -1,6 +1,6 @@
 # 文件:studio-homepage-hero.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\02\ns6%3Astudio-homepage-hero%2Ejpg.html -->
+<!-- source html: file/0/02/ns6%3Astudio-homepage-hero%2Ejpg.html -->
 
 授权商业二次创作手机游戏
 

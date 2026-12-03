@@ -1,6 +1,6 @@
 # 文件:广西THONLY3_宣传图3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f9\ns6%3A%E5%B9%BF%E8%A5%BFTHONLY3_%E5%AE%A3%E4%BC%A0%E5%9B%BE3%2Epng.html -->
+<!-- source html: file/f/f9/ns6%3A%E5%B9%BF%E8%A5%BFTHONLY3_%E5%AE%A3%E4%BC%A0%E5%9B%BE3%2Epng.html -->
 
 幻想桂风颂
 

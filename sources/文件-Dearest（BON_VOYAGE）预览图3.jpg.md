@@ -1,6 +1,6 @@
 # 文件:Dearest（BON_VOYAGE）预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\ff\ns6%3ADearest%EF%BC%88BON_VOYAGE%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/f/ff/ns6%3ADearest%EF%BC%88BON_VOYAGE%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 BON_VOYAGE | 同人志预览图片
 

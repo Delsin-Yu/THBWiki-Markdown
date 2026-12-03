@@ -1,6 +1,6 @@
 # 文件:CureLancy!／百无一二预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\91\ns6%3ACureLancy%21%EF%BC%8F%E7%99%BE%E6%97%A0%E4%B8%80%E4%BA%8C%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/9/91/ns6%3ACureLancy%21%EF%BC%8F%E7%99%BE%E6%97%A0%E4%B8%80%E4%BA%8C%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 CureLancy! | 周边预览图片
 

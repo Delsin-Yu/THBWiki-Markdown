@@ -1,6 +1,6 @@
 # 文件:西行寺幽幽子LoV背面（III）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5a\ns6%3A%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90LoV%E8%83%8C%E9%9D%A2%EF%BC%88III%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/5/5a/ns6%3A%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90LoV%E8%83%8C%E9%9D%A2%EF%BC%88III%EF%BC%89%2Ejpg.html -->
 
 西行寺幽幽子
 

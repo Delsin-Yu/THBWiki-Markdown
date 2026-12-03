@@ -1,6 +1,6 @@
 # 文件:Knife秘封限定LIVE6-7海报1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\60\ns6%3AKnife%E7%A7%98%E5%B0%81%E9%99%90%E5%AE%9ALIVE6-7%E6%B5%B7%E6%8A%A51%2Ejpg.html -->
+<!-- source html: file/6/60/ns6%3AKnife%E7%A7%98%E5%B0%81%E9%99%90%E5%AE%9ALIVE6-7%E6%B5%B7%E6%8A%A51%2Ejpg.html -->
 
 Knife_秘封限定LIVE
 

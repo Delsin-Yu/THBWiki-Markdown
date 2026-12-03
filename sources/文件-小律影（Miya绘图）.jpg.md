@@ -1,6 +1,6 @@
 # 文件:小律影（Miya绘图）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\27\ns6%3A%E5%B0%8F%E5%BE%8B%E5%BD%B1%EF%BC%88Miya%E7%BB%98%E5%9B%BE%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/2/27/ns6%3A%E5%B0%8F%E5%BE%8B%E5%BD%B1%EF%BC%88Miya%E7%BB%98%E5%9B%BE%EF%BC%89%2Ejpg.html -->
 
 Miya | 律影映幻
 

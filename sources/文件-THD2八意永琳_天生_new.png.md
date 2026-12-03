@@ -1,6 +1,6 @@
 # 文件:THD2八意永琳_天生_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f1\ns6%3ATHD2%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3_%E5%A4%A9%E7%94%9F_new%2Epng.html -->
+<!-- source html: file/f/f1/ns6%3ATHD2%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3_%E5%A4%A9%E7%94%9F_new%2Epng.html -->
 
 东方DOTS玩家社群
 

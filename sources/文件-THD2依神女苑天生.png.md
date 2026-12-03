@@ -1,6 +1,6 @@
 # 文件:THD2依神女苑天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1c\ns6%3ATHD2%E4%BE%9D%E7%A5%9E%E5%A5%B3%E8%8B%91%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/1/1c/ns6%3ATHD2%E4%BE%9D%E7%A5%9E%E5%A5%B3%E8%8B%91%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFON绵月的绯苍色八意永琳-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\44\ns6%3AGRIFFON%E7%BB%B5%E6%9C%88%E7%9A%84%E7%BB%AF%E8%8B%8D%E8%89%B2%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3-1%2Ejpg.html -->
+<!-- source html: file/4/44/ns6%3AGRIFFON%E7%BB%B5%E6%9C%88%E7%9A%84%E7%BB%AF%E8%8B%8D%E8%89%B2%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3-1%2Ejpg.html -->
 
 GRIFFON | 八意永琳 | 模型预览图片
 

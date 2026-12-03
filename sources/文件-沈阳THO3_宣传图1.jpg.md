@@ -1,6 +1,6 @@
 # 文件:沈阳THO3_宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\68\ns6%3A%E6%B2%88%E9%98%B3THO3_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/6/68/ns6%3A%E6%B2%88%E9%98%B3THO3_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 東方冴樂凜
 

@@ -1,6 +1,6 @@
 # 文件:THD2圣白莲2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3ATHD2%E5%9C%A3%E7%99%BD%E8%8E%B22%2Egif.html -->
+<!-- source html: file/5/5b/ns6%3ATHD2%E5%9C%A3%E7%99%BD%E8%8E%B22%2Egif.html -->
 
 THD2
 

@@ -1,6 +1,6 @@
 # 文件:WHERE'S_SEIJA?封面.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3AWHERE%27S_SEIJA%3F%E5%B0%81%E9%9D%A2%2Epng.html -->
+<!-- source html: file/b/b6/ns6%3AWHERE%27S_SEIJA%3F%E5%B0%81%E9%9D%A2%2Epng.html -->
 
 rack_pinion | 专辑封面 | 封面图片
 

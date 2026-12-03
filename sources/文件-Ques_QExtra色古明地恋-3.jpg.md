@@ -1,6 +1,6 @@
 # 文件:Ques_QExtra色古明地恋-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\35\ns6%3AQues_QExtra%E8%89%B2%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-3%2Ejpg.html -->
+<!-- source html: file/3/35/ns6%3AQues_QExtra%E8%89%B2%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-3%2Ejpg.html -->
 
 Ques_Q | 古明地恋 | 模型预览图片
 

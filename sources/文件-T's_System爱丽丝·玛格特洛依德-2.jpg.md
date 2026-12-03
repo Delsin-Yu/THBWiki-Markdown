@@ -1,6 +1,6 @@
 # 文件:T's_System爱丽丝·玛格特洛依德-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\29\ns6%3AT%27s_System%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E6%B4%9B%E4%BE%9D%E5%BE%B7-2%2Ejpg.html -->
+<!-- source html: file/2/29/ns6%3AT%27s_System%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E6%B4%9B%E4%BE%9D%E5%BE%B7-2%2Ejpg.html -->
 
 T's_System | 模型预览图片 | 爱丽丝·玛格特洛依德
 

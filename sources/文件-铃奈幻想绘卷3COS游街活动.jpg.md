@@ -1,6 +1,6 @@
 # 文件:铃奈幻想绘卷3COS游街活动.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a0\ns6%3A%E9%93%83%E5%A5%88%E5%B9%BB%E6%83%B3%E7%BB%98%E5%8D%B73COS%E6%B8%B8%E8%A1%97%E6%B4%BB%E5%8A%A8%2Ejpg.html -->
+<!-- source html: file/a/a0/ns6%3A%E9%93%83%E5%A5%88%E5%B9%BB%E6%83%B3%E7%BB%98%E5%8D%B73COS%E6%B8%B8%E8%A1%97%E6%B4%BB%E5%8A%A8%2Ejpg.html -->
 
 铃奈幻想绘卷
 

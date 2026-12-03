@@ -1,6 +1,6 @@
 # 文件:THD2犬走椛.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\15\ns6%3ATHD2%E7%8A%AC%E8%B5%B0%E6%A4%9B%2Epng.html -->
+<!-- source html: file/1/15/ns6%3ATHD2%E7%8A%AC%E8%B5%B0%E6%A4%9B%2Epng.html -->
 
 THD2
 

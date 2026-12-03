@@ -1,6 +1,6 @@
 # 文件:蛇丛剑国主雀巳GoodEnding1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ee\ns6%3A%E8%9B%87%E4%B8%9B%E5%89%91%E5%9B%BD%E4%B8%BB%E9%9B%80%E5%B7%B3GoodEnding1%2Epng.html -->
+<!-- source html: file/e/ee/ns6%3A%E8%9B%87%E4%B8%9B%E5%89%91%E5%9B%BD%E4%B8%BB%E9%9B%80%E5%B7%B3GoodEnding1%2Epng.html -->
 
 トリック・ノスタルジー
 

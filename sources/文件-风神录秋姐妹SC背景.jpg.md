@@ -1,6 +1,6 @@
 # 文件:风神录秋姐妹SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\44\ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95%E7%A7%8B%E5%A7%90%E5%A6%B9SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/4/44/ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95%E7%A7%8B%E5%A7%90%E5%A6%B9SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方风神录
 

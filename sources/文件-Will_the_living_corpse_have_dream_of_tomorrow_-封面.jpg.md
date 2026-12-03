@@ -1,6 +1,6 @@
 # 文件:Will_the_living_corpse_have_dream_of_tomorrow_?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f3\ns6%3AWill_the_living_corpse_have_dream_of_tomorrow_%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/f/f3/ns6%3AWill_the_living_corpse_have_dream_of_tomorrow_%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 专辑封面 | 回路-kairo- | 封面图片
 

@@ -1,6 +1,6 @@
 # 文件:东方PracticeSP名华祭前日插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\09\ns6%3A%E4%B8%9C%E6%96%B9PracticeSP%E5%90%8D%E5%8D%8E%E7%A5%AD%E5%89%8D%E6%97%A5%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/0/09/ns6%3A%E4%B8%9C%E6%96%B9PracticeSP%E5%90%8D%E5%8D%8E%E7%A5%AD%E5%89%8D%E6%97%A5%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 东方Practice
 

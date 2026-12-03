@@ -1,6 +1,6 @@
 # 文件:東方遊撃隊_弐_会場限定Limited_Version.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\56\ns6%3A%E6%9D%B1%E6%96%B9%E9%81%8A%E6%92%83%E9%9A%8A_%E5%BC%90_%E4%BC%9A%E5%A0%B4%E9%99%90%E5%AE%9ALimited_Version%2Ejpg.html -->
+<!-- source html: file/5/56/ns6%3A%E6%9D%B1%E6%96%B9%E9%81%8A%E6%92%83%E9%9A%8A_%E5%BC%90_%E4%BC%9A%E5%A0%B4%E9%99%90%E5%AE%9ALimited_Version%2Ejpg.html -->
 
 封面图片 | 没有被使用的封面文件
 

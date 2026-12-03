@@ -1,6 +1,6 @@
 # 文件:Ques_Q古明地恋-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\18\ns6%3AQues_Q%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-1%2Ejpg.html -->
+<!-- source html: file/1/18/ns6%3AQues_Q%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-1%2Ejpg.html -->
 
 Ques_Q | 古明地恋 | 模型预览图片
 

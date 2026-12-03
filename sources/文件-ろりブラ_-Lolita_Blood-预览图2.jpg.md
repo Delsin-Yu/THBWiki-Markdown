@@ -1,6 +1,6 @@
 # 文件:ろりブラ_-Lolita_Blood-预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\00\ns6%3A%E3%82%8D%E3%82%8A%E3%83%96%E3%83%A9_-Lolita_Blood-%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/0/00/ns6%3A%E3%82%8D%E3%82%8A%E3%83%96%E3%83%A9_-Lolita_Blood-%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 ぜのさいど | 同人志预览图片
 

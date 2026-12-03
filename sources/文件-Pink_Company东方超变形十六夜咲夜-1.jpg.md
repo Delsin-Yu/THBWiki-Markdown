@@ -1,6 +1,6 @@
 # 文件:Pink_Company东方超变形十六夜咲夜-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\47\ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-1%2Ejpg.html -->
+<!-- source html: file/4/47/ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-1%2Ejpg.html -->
 
 Pink_Company | 十六夜咲夜 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:红魔乡Staff背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a8\ns6%3A%E7%BA%A2%E9%AD%94%E4%B9%A1Staff%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/a/a8/ns6%3A%E7%BA%A2%E9%AD%94%E4%B9%A1Staff%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方红魔乡
 

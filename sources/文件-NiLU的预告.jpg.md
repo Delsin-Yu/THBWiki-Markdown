@@ -1,6 +1,6 @@
 # 文件:NiLU的预告.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c8\ns6%3ANiLU%E7%9A%84%E9%A2%84%E5%91%8A%2Ejpg.html -->
+<!-- source html: file/c/c8/ns6%3ANiLU%E7%9A%84%E9%A2%84%E5%91%8A%2Ejpg.html -->
 
 NiLU
 

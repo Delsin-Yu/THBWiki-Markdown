@@ -1,6 +1,6 @@
 # 文件:THD2丰聪耳神子.天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\19\ns6%3ATHD2%E4%B8%B0%E8%81%AA%E8%80%B3%E7%A5%9E%E5%AD%90%2E%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/1/19/ns6%3ATHD2%E4%B8%B0%E8%81%AA%E8%80%B3%E7%A5%9E%E5%AD%90%2E%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

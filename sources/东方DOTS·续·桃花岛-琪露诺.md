@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/琪露诺
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\19\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%90%AA%E9%9C%B2%E8%AF%BA.html -->
+<!-- source html: main/1/19/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%90%AA%E9%9C%B2%E8%AF%BA.html -->
 
 东方DOTS玩家社群
 
@@ -731,6 +731,7 @@
 ### 出门装备
 ```
 [](./文件-THD2御币.png.md) [](./文件-THD2衰人卡.png.md) [](./文件-THD2思兼生命药.png.md)或者[](./文件-THD2练习手套.png.md) [](./文件-THD2练习手套.png.md) [](./文件-THD2无色水晶.png.md) [](./文件-THD2衰人卡.png.md) [](./文件-THD2思兼生命药.png.md)
+
 ```
 
   
@@ -741,6 +742,7 @@
 ### 前期装备
 ```
 [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2很值钱的礼物.png.md) [](./文件-THD2闪耀的宝玉.png.md) [](./文件-THD2博丽御币.png.md)
+
 ```
 
   
@@ -759,6 +761,7 @@
 ### 核心装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2奇迹之星.png.md)
+
 ```
 
   

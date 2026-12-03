@@ -1,6 +1,6 @@
 # 文件:东方天空璋ebg03.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%A9%E7%A9%BA%E7%92%8Bebg03%2Epng.html -->
+<!-- source html: file/5/5b/ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%A9%E7%A9%BA%E7%92%8Bebg03%2Epng.html -->
 
 东方天空璋结局图
 

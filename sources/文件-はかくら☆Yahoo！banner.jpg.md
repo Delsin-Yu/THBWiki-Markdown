@@ -1,6 +1,6 @@
 # 文件:はかくら☆Yahoo！banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1c\ns6%3A%E3%81%AF%E3%81%8B%E3%81%8F%E3%82%89%E2%98%86Yahoo%EF%BC%81banner%2Ejpg.html -->
+<!-- source html: file/1/1c/ns6%3A%E3%81%AF%E3%81%8B%E3%81%8F%E3%82%89%E2%98%86Yahoo%EF%BC%81banner%2Ejpg.html -->
 
 墓地☆Yahoo！ | 活动Banner
 

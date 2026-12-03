@@ -1,6 +1,6 @@
 # 模板:Selflink
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\other\c\cf\ns10%3ASelflink.html -->
+<!-- source html: other/c/cf/ns10%3ASelflink.html -->
 
 
 

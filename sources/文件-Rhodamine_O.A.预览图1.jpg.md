@@ -1,6 +1,6 @@
 # 文件:Rhodamine_O.A.预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8d\ns6%3ARhodamine_O%2EA%2E%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/8/8d/ns6%3ARhodamine_O%2EA%2E%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 ColorprisM | 同人志预览图片
 

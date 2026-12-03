@@ -1,6 +1,6 @@
 # 文件:虹色的北斗七星disc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f3\ns6%3A%E8%99%B9%E8%89%B2%E7%9A%84%E5%8C%97%E6%96%97%E4%B8%83%E6%98%9Fdisc%2Ejpg.html -->
+<!-- source html: file/f/f3/ns6%3A%E8%99%B9%E8%89%B2%E7%9A%84%E5%8C%97%E6%96%97%E4%B8%83%E6%98%9Fdisc%2Ejpg.html -->
 
 官方CD光盘扫图 | 虹色的北斗七星
 

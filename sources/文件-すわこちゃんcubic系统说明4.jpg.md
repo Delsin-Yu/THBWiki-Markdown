@@ -1,6 +1,6 @@
 # 文件:すわこちゃんcubic系统说明4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bb\ns6%3A%E3%81%99%E3%82%8F%E3%81%93%E3%81%A1%E3%82%83%E3%82%93cubic%E7%B3%BB%E7%BB%9F%E8%AF%B4%E6%98%8E4%2Ejpg.html -->
+<!-- source html: file/b/bb/ns6%3A%E3%81%99%E3%82%8F%E3%81%93%E3%81%A1%E3%82%83%E3%82%93cubic%E7%B3%BB%E7%BB%9F%E8%AF%B4%E6%98%8E4%2Ejpg.html -->
 
 UTG_Software
 

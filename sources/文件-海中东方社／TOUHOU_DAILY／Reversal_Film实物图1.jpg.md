@@ -1,6 +1,6 @@
 # 文件:海中东方社／TOUHOU_DAILY／Reversal_Film实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b2\ns6%3A%E6%B5%B7%E4%B8%AD%E4%B8%9C%E6%96%B9%E7%A4%BE%EF%BC%8FTOUHOU_DAILY%EF%BC%8FReversal_Film%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/b/b2/ns6%3A%E6%B5%B7%E4%B8%AD%E4%B8%9C%E6%96%B9%E7%A4%BE%EF%BC%8FTOUHOU_DAILY%EF%BC%8FReversal_Film%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 海中东方社
 

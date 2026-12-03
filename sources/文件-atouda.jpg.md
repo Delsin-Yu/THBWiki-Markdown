@@ -1,6 +1,6 @@
 # 文件:atouda.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d9\ns6%3Aatouda%2Ejpg.html -->
+<!-- source html: file/d/d9/ns6%3Aatouda%2Ejpg.html -->
 
 曲奇
 

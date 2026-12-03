@@ -1,6 +1,6 @@
 # 文件:PhatPixtone隐藏角色米斯蒂娅·萝蕾拉-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\43\ns6%3APhatPixtone%E9%9A%90%E8%97%8F%E8%A7%92%E8%89%B2%E7%B1%B3%E6%96%AF%E8%92%82%E5%A8%85%C2%B7%E8%90%9D%E8%95%BE%E6%8B%89-3%2Ejpg.html -->
+<!-- source html: file/4/43/ns6%3APhatPixtone%E9%9A%90%E8%97%8F%E8%A7%92%E8%89%B2%E7%B1%B3%E6%96%AF%E8%92%82%E5%A8%85%C2%B7%E8%90%9D%E8%95%BE%E6%8B%89-3%2Ejpg.html -->
 
 Phat | 模型预览图片 | 米斯蒂娅·萝蕾拉
 

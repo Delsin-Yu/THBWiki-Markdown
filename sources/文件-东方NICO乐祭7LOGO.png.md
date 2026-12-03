@@ -1,6 +1,6 @@
 # 文件:东方NICO乐祭7LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\24\ns6%3A%E4%B8%9C%E6%96%B9NICO%E4%B9%90%E7%A5%AD7LOGO%2Epng.html -->
+<!-- source html: file/2/24/ns6%3A%E4%B8%9C%E6%96%B9NICO%E4%B9%90%E7%A5%AD7LOGO%2Epng.html -->
 
 东方NICO乐祭 | 活动LOGO
 

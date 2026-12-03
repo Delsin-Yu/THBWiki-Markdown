@@ -1,6 +1,6 @@
 # 文件:Le04PreschoolTeamGoodEnding.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9f\ns6%3ALe04PreschoolTeamGoodEnding%2Ejpg.html -->
+<!-- source html: file/9/9f/ns6%3ALe04PreschoolTeamGoodEnding%2Ejpg.html -->
 
 连缘天影战记
 

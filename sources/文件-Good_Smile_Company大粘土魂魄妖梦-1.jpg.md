@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土魂魄妖梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\25\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/2/25/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-1%2Ejpg.html -->
 
 Good_Smile_Company | 模型预览图片 | 魂魄妖梦
 

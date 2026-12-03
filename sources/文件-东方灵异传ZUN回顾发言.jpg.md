@@ -1,6 +1,6 @@
 # 文件:东方灵异传ZUN回顾发言.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\57\ns6%3A%E4%B8%9C%E6%96%B9%E7%81%B5%E5%BC%82%E4%BC%A0ZUN%E5%9B%9E%E9%A1%BE%E5%8F%91%E8%A8%80%2Ejpg.html -->
+<!-- source html: file/5/57/ns6%3A%E4%B8%9C%E6%96%B9%E7%81%B5%E5%BC%82%E4%BC%A0ZUN%E5%9B%9E%E9%A1%BE%E5%8F%91%E8%A8%80%2Ejpg.html -->
 
 东方灵异传
 

@@ -1,6 +1,6 @@
 # 文件:THD2射命丸文灵异珠.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\66\ns6%3ATHD2%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87%E7%81%B5%E5%BC%82%E7%8F%A0%2Epng.html -->
+<!-- source html: file/6/66/ns6%3ATHD2%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87%E7%81%B5%E5%BC%82%E7%8F%A0%2Epng.html -->
 
 东方DOTS玩家社群
 

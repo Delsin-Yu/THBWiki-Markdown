@@ -1,6 +1,6 @@
 # SUNFISH
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\96\ns0%3ASUNFISH.html -->
+<!-- source html: main/9/96/ns0%3ASUNFISH.html -->
 
 有限会社SUNFISH，有限公司（有限会社）
 

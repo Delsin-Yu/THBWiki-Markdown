@@ -1,6 +1,6 @@
 # 文件:音频TAG介绍.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\95\ns6%3A%E9%9F%B3%E9%A2%91TAG%E4%BB%8B%E7%BB%8D%2Epng.html -->
+<!-- source html: file/9/95/ns6%3A%E9%9F%B3%E9%A2%91TAG%E4%BB%8B%E7%BB%8D%2Epng.html -->
 
 帮助文档
 

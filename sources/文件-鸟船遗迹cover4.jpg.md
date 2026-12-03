@@ -1,6 +1,6 @@
 # 文件:鸟船遗迹cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\af\ns6%3A%E9%B8%9F%E8%88%B9%E9%81%97%E8%BF%B9cover4%2Ejpg.html -->
+<!-- source html: file/a/af/ns6%3A%E9%B8%9F%E8%88%B9%E9%81%97%E8%BF%B9cover4%2Ejpg.html -->
 
 官方CD光盘扫图 | 鸟船遗迹
 

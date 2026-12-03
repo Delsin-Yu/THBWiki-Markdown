@@ -1,6 +1,6 @@
 # 文件:东方鬼形兽ebg00.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e6\ns6%3A%E4%B8%9C%E6%96%B9%E9%AC%BC%E5%BD%A2%E5%85%BDebg00%2Epng.html -->
+<!-- source html: file/e/e6/ns6%3A%E4%B8%9C%E6%96%B9%E9%AC%BC%E5%BD%A2%E5%85%BDebg00%2Epng.html -->
 
 东方鬼形兽结局图
 

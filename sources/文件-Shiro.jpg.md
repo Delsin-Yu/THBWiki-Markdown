@@ -1,6 +1,6 @@
 # 文件:Shiro.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\30\ns6%3AShiro%2Ejpg.html -->
+<!-- source html: file/3/30/ns6%3AShiro%2Ejpg.html -->
 
 诹访云奏
 

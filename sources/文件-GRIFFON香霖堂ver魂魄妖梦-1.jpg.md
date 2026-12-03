@@ -1,6 +1,6 @@
 # 文件:GRIFFON香霖堂ver魂魄妖梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\54\ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/5/54/ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 魂魄妖梦
 

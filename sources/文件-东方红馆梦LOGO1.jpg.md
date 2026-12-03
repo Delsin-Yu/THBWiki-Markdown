@@ -1,6 +1,6 @@
 # 文件:东方红馆梦LOGO1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7a\ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E9%A6%86%E6%A2%A6LOGO1%2Ejpg.html -->
+<!-- source html: file/7/7a/ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E9%A6%86%E6%A2%A6LOGO1%2Ejpg.html -->
 
 东方红馆梦 | 活动LOGO
 

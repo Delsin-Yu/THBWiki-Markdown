@@ -1,6 +1,6 @@
 # 文件:灵异传魔界线BE.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a5\ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E9%AD%94%E7%95%8C%E7%BA%BFBE%2Epng.html -->
+<!-- source html: file/a/a5/ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E9%AD%94%E7%95%8C%E7%BA%BFBE%2Epng.html -->
 
 东方灵异传结局图
 

@@ -1,6 +1,6 @@
 # 文件:Ques_Q八云紫-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b1\ns6%3AQues_Q%E5%85%AB%E4%BA%91%E7%B4%AB-3%2Ejpg.html -->
+<!-- source html: file/b/b1/ns6%3AQues_Q%E5%85%AB%E4%BA%91%E7%B4%AB-3%2Ejpg.html -->
 
 QuesQ | 八云紫 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:弹幕天邪鬼cover3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\82\ns6%3A%E5%BC%B9%E5%B9%95%E5%A4%A9%E9%82%AA%E9%AC%BCcover3%2Ejpg.html -->
+<!-- source html: file/8/82/ns6%3A%E5%BC%B9%E5%B9%95%E5%A4%A9%E9%82%AA%E9%AC%BCcover3%2Ejpg.html -->
 
 官方游戏光盘扫图 | 弹幕天邪鬼
 

@@ -1,6 +1,6 @@
 # 文件:THD-Keine-D.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4e\ns6%3ATHD-Keine-D%2Ejpg.html -->
+<!-- source html: file/4/4e/ns6%3ATHD-Keine-D%2Ejpg.html -->
 
 东方DOTS制作组
 

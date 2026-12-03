@@ -1,6 +1,6 @@
 # 文件:THD2霍青娥_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c5\ns6%3ATHD2%E9%9C%8D%E9%9D%92%E5%A8%A5_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/c/c5/ns6%3ATHD2%E9%9C%8D%E9%9D%92%E5%A8%A5_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

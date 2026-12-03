@@ -1,6 +1,6 @@
 # 文件:happy?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d2\ns6%3Ahappy%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/d/d2/ns6%3Ahappy%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 同人志封面 | 封面图片 | 赤橙
 

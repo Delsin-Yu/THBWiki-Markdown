@@ -1,6 +1,6 @@
 # 文件:唯心主义idealism／火焰猫燐毛绒团子预览图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\18\ns6%3A%E5%94%AF%E5%BF%83%E4%B8%BB%E4%B9%89idealism%EF%BC%8F%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90%E6%AF%9B%E7%BB%92%E5%9B%A2%E5%AD%90%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/1/18/ns6%3A%E5%94%AF%E5%BF%83%E4%B8%BB%E4%B9%89idealism%EF%BC%8F%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90%E6%AF%9B%E7%BB%92%E5%9B%A2%E5%AD%90%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
 
 周边预览图片 | 唯心主义idealism
 

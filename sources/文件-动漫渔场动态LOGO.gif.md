@@ -1,6 +1,6 @@
 # 文件:动漫渔场动态LOGO.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a9\ns6%3A%E5%8A%A8%E6%BC%AB%E6%B8%94%E5%9C%BA%E5%8A%A8%E6%80%81LOGO%2Egif.html -->
+<!-- source html: file/a/a9/ns6%3A%E5%8A%A8%E6%BC%AB%E6%B8%94%E5%9C%BA%E5%8A%A8%E6%80%81LOGO%2Egif.html -->
 
 动漫渔场
 

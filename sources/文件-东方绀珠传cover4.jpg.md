@@ -1,6 +1,6 @@
 # 文件:东方绀珠传cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\67\ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%80%E7%8F%A0%E4%BC%A0cover4%2Ejpg.html -->
+<!-- source html: file/6/67/ns6%3A%E4%B8%9C%E6%96%B9%E7%BB%80%E7%8F%A0%E4%BC%A0cover4%2Ejpg.html -->
 
 东方绀珠传 | 官方游戏光盘扫图
 

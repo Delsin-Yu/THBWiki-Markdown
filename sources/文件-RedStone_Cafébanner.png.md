@@ -1,6 +1,6 @@
 # 文件:RedStone_Cafébanner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\24\ns6%3ARedStone_Caf%C3%A9banner%2Epng.html -->
+<!-- source html: file/2/24/ns6%3ARedStone_Caf%C3%A9banner%2Epng.html -->
 
 RedStone_Café | 社团LOGO
 

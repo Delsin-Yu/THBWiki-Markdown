@@ -1,6 +1,6 @@
 # 文件:GRIFFONver2小野塚小町-4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5a\ns6%3AGRIFFONver2%E5%B0%8F%E9%87%8E%E5%A1%9A%E5%B0%8F%E7%94%BA-4%2Ejpg.html -->
+<!-- source html: file/5/5a/ns6%3AGRIFFONver2%E5%B0%8F%E9%87%8E%E5%A1%9A%E5%B0%8F%E7%94%BA-4%2Ejpg.html -->
 
 GRIFFON | 小野塚小町 | 模型预览图片
 

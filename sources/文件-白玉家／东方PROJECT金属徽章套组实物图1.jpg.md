@@ -1,6 +1,6 @@
 # 文件:白玉家／东方PROJECT金属徽章套组实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4e\ns6%3A%E7%99%BD%E7%8E%89%E5%AE%B6%EF%BC%8F%E4%B8%9C%E6%96%B9PROJECT%E9%87%91%E5%B1%9E%E5%BE%BD%E7%AB%A0%E5%A5%97%E7%BB%84%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/4/4e/ns6%3A%E7%99%BD%E7%8E%89%E5%AE%B6%EF%BC%8F%E4%B8%9C%E6%96%B9PROJECT%E9%87%91%E5%B1%9E%E5%BE%BD%E7%AB%A0%E5%A5%97%E7%BB%84%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 白玉家
 

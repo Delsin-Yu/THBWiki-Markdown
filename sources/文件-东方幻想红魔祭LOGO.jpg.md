@@ -1,11 +1,12 @@
 # 文件:东方幻想红魔祭LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dd\ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E7%BA%A2%E9%AD%94%E7%A5%ADLOGO%2Ejpg.html -->
+<!-- source html: file/d/dd/ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E7%BA%A2%E9%AD%94%E7%A5%ADLOGO%2Ejpg.html -->
 
 东方幻想红魔祭 | 活动LOGO
 
 ```
 源地址：[[1]](http://koumasai.jp/sozai/title.jpg)
+
 ```
 
 

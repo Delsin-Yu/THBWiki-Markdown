@@ -1,6 +1,6 @@
 # 文件:Super东方投稿祭2023动画投稿企划.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0f\ns6%3ASuper%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%AD2023%E5%8A%A8%E7%94%BB%E6%8A%95%E7%A8%BF%E4%BC%81%E5%88%92%2Epng.html -->
+<!-- source html: file/0/0f/ns6%3ASuper%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%AD2023%E5%8A%A8%E7%94%BB%E6%8A%95%E7%A8%BF%E4%BC%81%E5%88%92%2Epng.html -->
 
 Super东方投稿祭
 

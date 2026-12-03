@@ -1,6 +1,6 @@
 # 文件:长沙THO5宣传1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\54\ns6%3A%E9%95%BF%E6%B2%99THO5%E5%AE%A3%E4%BC%A01%2Ejpg.html -->
+<!-- source html: file/5/54/ns6%3A%E9%95%BF%E6%B2%99THO5%E5%AE%A3%E4%BC%A01%2Ejpg.html -->
 
 东方烛夜凝
 

@@ -1,6 +1,6 @@
 # 文件:寿屋KOTOBUKIYA松倉ねむver_雾雨魔理沙-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e3\ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYA%E6%9D%BE%E5%80%89%E3%81%AD%E3%82%80ver_%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-1%2Ejpg.html -->
+<!-- source html: file/e/e3/ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYA%E6%9D%BE%E5%80%89%E3%81%AD%E3%82%80ver_%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-1%2Ejpg.html -->
 
 寿屋KOTOBUKIYA | 模型预览图片 | 雾雨魔理沙
 

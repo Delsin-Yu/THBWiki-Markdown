@@ -1,6 +1,6 @@
 # 文件:蓬莱人形C63版cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\af\ns6%3A%E8%93%AC%E8%8E%B1%E4%BA%BA%E5%BD%A2C63%E7%89%88cover4%2Ejpg.html -->
+<!-- source html: file/a/af/ns6%3A%E8%93%AC%E8%8E%B1%E4%BA%BA%E5%BD%A2C63%E7%89%88cover4%2Ejpg.html -->
 
 官方CD光盘扫图 | 蓬莱人形
 

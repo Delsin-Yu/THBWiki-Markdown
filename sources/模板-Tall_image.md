@@ -1,6 +1,6 @@
 # 模板:Tall_image
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\other\3\3c\ns10%3ATall_image.html -->
+<!-- source html: other/3/3c/ns10%3ATall_image.html -->
 
 
 

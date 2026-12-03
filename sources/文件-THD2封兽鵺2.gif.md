@@ -1,6 +1,6 @@
 # 文件:THD2封兽鵺2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\69\ns6%3ATHD2%E5%B0%81%E5%85%BD%E9%B5%BA2%2Egif.html -->
+<!-- source html: file/6/69/ns6%3ATHD2%E5%B0%81%E5%85%BD%E9%B5%BA2%2Egif.html -->
 
 AvalonStudioOfficial
 

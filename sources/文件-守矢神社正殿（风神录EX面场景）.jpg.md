@@ -1,6 +1,6 @@
 # 文件:守矢神社正殿（风神录EX面场景）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3A%E5%AE%88%E7%9F%A2%E7%A5%9E%E7%A4%BE%E6%AD%A3%E6%AE%BF%EF%BC%88%E9%A3%8E%E7%A5%9E%E5%BD%95EX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/4/4d/ns6%3A%E5%AE%88%E7%9F%A2%E7%A5%9E%E7%A4%BE%E6%AD%A3%E6%AE%BF%EF%BC%88%E9%A3%8E%E7%A5%9E%E5%BD%95EX%E9%9D%A2%E5%9C%BA%E6%99%AF%EF%BC%89%2Ejpg.html -->
 
 东方风神录 | 守矢神社
 

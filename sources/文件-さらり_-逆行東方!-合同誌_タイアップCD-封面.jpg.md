@@ -1,6 +1,6 @@
 # 文件:さらり_-逆行東方!?合同誌_タイアップCD-封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fe\ns6%3A%E3%81%95%E3%82%89%E3%82%8A_-%E9%80%86%E8%A1%8C%E6%9D%B1%E6%96%B9%21%3F%E5%90%88%E5%90%8C%E8%AA%8C_%E3%82%BF%E3%82%A4%E3%82%A2%E3%83%83%E3%83%97CD-%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/f/fe/ns6%3A%E3%81%95%E3%82%89%E3%82%8A_-%E9%80%86%E8%A1%8C%E6%9D%B1%E6%96%B9%21%3F%E5%90%88%E5%90%8C%E8%AA%8C_%E3%82%BF%E3%82%A4%E3%82%A2%E3%83%83%E3%83%97CD-%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 ミーハーナルオト | 专辑封面 | 封面图片
 

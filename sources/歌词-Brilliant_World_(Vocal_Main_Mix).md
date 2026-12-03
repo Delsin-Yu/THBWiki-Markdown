@@ -1,6 +1,6 @@
 # 歌词:Brilliant_World
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\92\ns512%3ABrilliant_World.html -->
+<!-- source html: main/9/92/ns512%3ABrilliant_World.html -->
 
 FELT | 使用了翻译表的页面 | 有翻译的歌词 | 歌词 | 英文歌词
 

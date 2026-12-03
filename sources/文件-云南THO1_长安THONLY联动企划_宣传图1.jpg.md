@@ -1,6 +1,6 @@
 # 文件:云南THO1_长安THONLY联动企划_宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b2\ns6%3A%E4%BA%91%E5%8D%97THO1_%E9%95%BF%E5%AE%89THONLY%E8%81%94%E5%8A%A8%E4%BC%81%E5%88%92_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/b/b2/ns6%3A%E4%BA%91%E5%8D%97THO1_%E9%95%BF%E5%AE%89THONLY%E8%81%94%E5%8A%A8%E4%BC%81%E5%88%92_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 云上南椿宴 | 长乐未央
 

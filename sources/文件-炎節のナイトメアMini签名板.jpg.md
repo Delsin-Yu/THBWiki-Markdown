@@ -1,6 +1,6 @@
 # 文件:炎節のナイトメアMini签名板.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c7\ns6%3A%E7%82%8E%E7%AF%80%E3%81%AE%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
+<!-- source html: file/c/c7/ns6%3A%E7%82%8E%E7%AF%80%E3%81%AE%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
 
 baba精米所 | 特典图片
 

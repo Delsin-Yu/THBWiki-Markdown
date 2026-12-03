@@ -1,6 +1,6 @@
 # 文件:EUCHARIS_6th预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\17\ns6%3AEUCHARIS_6th%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/1/17/ns6%3AEUCHARIS_6th%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 EnHANCE_HEART | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:THD2村纱水蜜2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\55\ns6%3ATHD2%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C2%2Egif.html -->
+<!-- source html: file/5/55/ns6%3ATHD2%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C2%2Egif.html -->
 
 AvalonStudioOfficial
 

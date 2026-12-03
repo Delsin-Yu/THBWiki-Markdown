@@ -1,6 +1,6 @@
 # 文件:これだけ読めばLightroomがなんとなく使える本预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\36\ns6%3A%E3%81%93%E3%82%8C%E3%81%A0%E3%81%91%E8%AA%AD%E3%82%81%E3%81%B0Lightroom%E3%81%8C%E3%81%AA%E3%82%93%E3%81%A8%E3%81%AA%E3%81%8F%E4%BD%BF%E3%81%88%E3%82%8B%E6%9C%AC%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/3/36/ns6%3A%E3%81%93%E3%82%8C%E3%81%A0%E3%81%91%E8%AA%AD%E3%82%81%E3%81%B0Lightroom%E3%81%8C%E3%81%AA%E3%82%93%E3%81%A8%E3%81%AA%E3%81%8F%E4%BD%BF%E3%81%88%E3%82%8B%E6%9C%AC%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 Drawers_Come_True | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:稗田のRock_you!!预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0c\ns6%3A%E7%A8%97%E7%94%B0%E3%81%AERock_you%21%21%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/0/0c/ns6%3A%E7%A8%97%E7%94%B0%E3%81%AERock_you%21%21%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 Public_Planet | 同人志预览图片
 

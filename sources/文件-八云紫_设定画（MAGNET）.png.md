@@ -1,6 +1,6 @@
 # 文件:八云紫_设定画（MAGNET）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\93\ns6%3A%E5%85%AB%E4%BA%91%E7%B4%AB_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88MAGNET%EF%BC%89%2Epng.html -->
+<!-- source html: file/9/93/ns6%3A%E5%85%AB%E4%BA%91%E7%B4%AB_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88MAGNET%EF%BC%89%2Epng.html -->
 
 ZUN绘 | 八云紫
 

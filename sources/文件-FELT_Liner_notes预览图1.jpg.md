@@ -1,6 +1,6 @@
 # 文件:FELT_Liner_notes预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\72\ns6%3AFELT_Liner_notes%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/7/72/ns6%3AFELT_Liner_notes%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 FELT | 同人志预览图片
 

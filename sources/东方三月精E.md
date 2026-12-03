@@ -1,6 +1,6 @@
 # 东方三月精_～_Eastern_and_Little_Nature_Deity.
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\17\ns0%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Eastern_and_Little_Nature_Deity%2E.html -->
+<!-- source html: main/1/17/ns0%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Eastern_and_Little_Nature_Deity%2E.html -->
 
 官方漫画东方三月精系列的第一季。
 
@@ -38,7 +38,7 @@
 <tr><td height="20"><a href="./东方三月精_～_Eastern_and_Little_Nature_Deity.-附属CD.md" title="东方三月精 ～ Eastern and Little Nature Deity./附属CD">音乐CD</a></td></tr>
 <tr><td></td></tr>
 </tbody></table>
-</td></tr><tr><th colspan="4" class="titleH1">东方三月精第一季单行本</th></tr>
+</td></tr><tr><th colspan="1" class="titleH1">东方三月精第一季单行本</th></tr>
 <tr><th scope="row" class="titleH2" width="60px">出版信息</th><td><a href="./角川书店.md" title="角川书店">角川书店</a></td><td>2007年1月26日</td><td>1500日元</td></tr><tr><th scope="row" class="titleH2"><b>店铺特典</b></th><td colspan="3"><a href="/%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BE_%EF%BD%9E_Eastern_and_Little_Nature_Deity./%E7%89%B9%E5%85%B8#第一卷" title="东方三月精 ～ Eastern and Little Nature Deity./特典">特典信息</a></td></tr><tr><th scope="row" class="titleH2"><b>ISBN</b></th><td colspan="3"><a href="http://thwiki.cc/Special:BookSources/9784047072343" class="extiw" title="isbn:9784047072343">9784047072343</a></td></tr></tbody></table>
 
 

@@ -1,6 +1,6 @@
 # 文件:グーシャンダグーbanner3.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6d\ns6%3A%E3%82%B0%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%80%E3%82%B0%E3%83%BCbanner3%2Egif.html -->
+<!-- source html: file/6/6d/ns6%3A%E3%82%B0%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%80%E3%82%B0%E3%83%BCbanner3%2Egif.html -->
 
 グーシャンダグー | 社团LOGO
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFON琪露诺-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a8\ns6%3AGRIFFON%E7%90%AA%E9%9C%B2%E8%AF%BA-2%2Ejpg.html -->
+<!-- source html: file/a/a8/ns6%3AGRIFFON%E7%90%AA%E9%9C%B2%E8%AF%BA-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 琪露诺
 

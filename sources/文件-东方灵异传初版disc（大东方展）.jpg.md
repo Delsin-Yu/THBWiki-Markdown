@@ -1,6 +1,6 @@
 # 文件:东方灵异传初版disc（大东方展）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bc\ns6%3A%E4%B8%9C%E6%96%B9%E7%81%B5%E5%BC%82%E4%BC%A0%E5%88%9D%E7%89%88disc%EF%BC%88%E5%A4%A7%E4%B8%9C%E6%96%B9%E5%B1%95%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/b/bc/ns6%3A%E4%B8%9C%E6%96%B9%E7%81%B5%E5%BC%82%E4%BC%A0%E5%88%9D%E7%89%88disc%EF%BC%88%E5%A4%A7%E4%B8%9C%E6%96%B9%E5%B1%95%EF%BC%89%2Ejpg.html -->
 
 东方灵异传
 

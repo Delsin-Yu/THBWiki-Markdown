@@ -1,6 +1,6 @@
 # 文件:4gamer_23.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\24\ns6%3A4gamer_23%2Ejpeg.html -->
+<!-- source html: file/2/24/ns6%3A4gamer_23%2Ejpeg.html -->
 
 东方花映塚
 

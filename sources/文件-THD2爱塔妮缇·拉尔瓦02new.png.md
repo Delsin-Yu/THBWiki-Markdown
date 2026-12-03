@@ -1,6 +1,6 @@
 # 文件:THD2爱塔妮缇·拉尔瓦02new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3ATHD2%E7%88%B1%E5%A1%94%E5%A6%AE%E7%BC%87%C2%B7%E6%8B%89%E5%B0%94%E7%93%A602new%2Epng.html -->
+<!-- source html: file/b/b6/ns6%3ATHD2%E7%88%B1%E5%A1%94%E5%A6%AE%E7%BC%87%C2%B7%E6%8B%89%E5%B0%94%E7%93%A602new%2Epng.html -->
 
 东方DOTS玩家社群
 

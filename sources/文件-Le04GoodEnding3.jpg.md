@@ -1,6 +1,6 @@
 # 文件:Le04GoodEnding3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3ALe04GoodEnding3%2Ejpg.html -->
+<!-- source html: file/5/53/ns6%3ALe04GoodEnding3%2Ejpg.html -->
 
 连缘天影战记
 

@@ -1,6 +1,6 @@
 # 文件:内蒙古THP北国幻想纪行插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bc\ns6%3A%E5%86%85%E8%92%99%E5%8F%A4THP%E5%8C%97%E5%9B%BD%E5%B9%BB%E6%83%B3%E7%BA%AA%E8%A1%8C%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/b/bc/ns6%3A%E5%86%85%E8%92%99%E5%8F%A4THP%E5%8C%97%E5%9B%BD%E5%B9%BB%E6%83%B3%E7%BA%AA%E8%A1%8C%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 北国幻想纪行
 

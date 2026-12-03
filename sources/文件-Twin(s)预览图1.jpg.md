@@ -1,6 +1,6 @@
 # 文件:Twin(s)预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4a\ns6%3ATwin%28s%29%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/4/4a/ns6%3ATwin%28s%29%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 なないろしっぽ団 | 同人志预览图片
 

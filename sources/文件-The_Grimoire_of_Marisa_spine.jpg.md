@@ -1,6 +1,6 @@
 # 文件:The_Grimoire_of_Marisa_spine.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0c\ns6%3AThe_Grimoire_of_Marisa_spine%2Ejpg.html -->
+<!-- source html: file/0/0c/ns6%3AThe_Grimoire_of_Marisa_spine%2Ejpg.html -->
 
 魔理沙的魔法书
 

@@ -1,6 +1,6 @@
 # 文件:THD2永江衣玖2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3ATHD2%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%962%2Egif.html -->
+<!-- source html: file/e/ef/ns6%3ATHD2%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%962%2Egif.html -->
 
 THD2
 

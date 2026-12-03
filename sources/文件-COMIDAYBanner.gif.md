@@ -1,6 +1,6 @@
 # 文件:COMIDAYBanner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\70\ns6%3ACOMIDAYBanner%2Egif.html -->
+<!-- source html: file/7/70/ns6%3ACOMIDAYBanner%2Egif.html -->
 
 COMIDAY | 活动LOGO
 

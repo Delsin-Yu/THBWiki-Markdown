@@ -1,6 +1,6 @@
 # 文件:TOKA预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\62\ns6%3ATOKA%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/6/62/ns6%3ATOKA%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 同人志预览图片 | 扶養家族
 

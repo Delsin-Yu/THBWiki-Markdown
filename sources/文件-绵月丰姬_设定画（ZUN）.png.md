@@ -1,6 +1,6 @@
 # 文件:绵月丰姬_设定画（ZUN）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3A%E7%BB%B5%E6%9C%88%E4%B8%B0%E5%A7%AC_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88ZUN%EF%BC%89%2Epng.html -->
+<!-- source html: file/9/92/ns6%3A%E7%BB%B5%E6%9C%88%E4%B8%B0%E5%A7%AC_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88ZUN%EF%BC%89%2Epng.html -->
 
 ZUN绘 | 东方外来韦编 | 绵月丰姬 | 角色设定
 

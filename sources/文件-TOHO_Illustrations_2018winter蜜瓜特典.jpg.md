@@ -1,6 +1,6 @@
 # 文件:TOHO_Illustrations_2018winter蜜瓜特典.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\de\ns6%3ATOHO_Illustrations_2018winter%E8%9C%9C%E7%93%9C%E7%89%B9%E5%85%B8%2Ejpg.html -->
+<!-- source html: file/d/de/ns6%3ATOHO_Illustrations_2018winter%E8%9C%9C%E7%93%9C%E7%89%B9%E5%85%B8%2Ejpg.html -->
 
 MONEけしごむ | 特典图片
 

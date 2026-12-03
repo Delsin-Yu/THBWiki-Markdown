@@ -1,6 +1,6 @@
 # 文件:Phoenixx_LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4f\ns6%3APhoenixx_LOGO%2Epng.html -->
+<!-- source html: file/4/4f/ns6%3APhoenixx_LOGO%2Epng.html -->
 
 Phoenixx_Inc. | 企业LOGO
 

@@ -1,6 +1,6 @@
 # 文件:Ques_Q上海人偶，蓬莱人偶-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1b\ns6%3AQues_Q%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%81%B6%EF%BC%8C%E8%93%AC%E8%8E%B1%E4%BA%BA%E5%81%B6-1%2Ejpg.html -->
+<!-- source html: file/1/1b/ns6%3AQues_Q%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%81%B6%EF%BC%8C%E8%93%AC%E8%8E%B1%E4%BA%BA%E5%81%B6-1%2Ejpg.html -->
 
 Ques_Q | 上海人偶 | 模型预览图片 | 蓬莱人偶
 

@@ -1,12 +1,8 @@
 # 文件:CYTOKINE_banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8c\ns6%3ACYTOKINE_banner%2Epng.html -->
+<!-- source html: file/8/8c/ns6%3ACYTOKINE_banner%2Epng.html -->
 
 CYTOKINE | 社团LOGO
-
-
-
-
 
 
 ---

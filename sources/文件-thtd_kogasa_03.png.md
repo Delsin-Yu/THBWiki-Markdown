@@ -1,6 +1,6 @@
 # 文件:thtd_kogasa_03.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\33\ns6%3Athtd_kogasa_03%2Epng.html -->
+<!-- source html: file/3/33/ns6%3Athtd_kogasa_03%2Epng.html -->
 
 东方DOTS玩家社群
 

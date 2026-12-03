@@ -1,6 +1,6 @@
 # 文件:CANDY＊CHAPUSlogo.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cb\ns6%3ACANDY%EF%BC%8ACHAPUSlogo%2Egif.html -->
+<!-- source html: file/c/cb/ns6%3ACANDY%EF%BC%8ACHAPUSlogo%2Egif.html -->
 
 CANDY＊CHAPUS | 社团LOGO
 

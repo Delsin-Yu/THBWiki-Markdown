@@ -1,6 +1,6 @@
 # 文件:THD2琪露诺.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\26\ns6%3ATHD2%E7%90%AA%E9%9C%B2%E8%AF%BA%2Epng.html -->
+<!-- source html: file/2/26/ns6%3ATHD2%E7%90%AA%E9%9C%B2%E8%AF%BA%2Epng.html -->
 
 THD2
 

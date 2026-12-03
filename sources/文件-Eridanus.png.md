@@ -1,6 +1,6 @@
 # 文件:Eridanus.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d3\ns6%3AEridanus%2Epng.html -->
+<!-- source html: file/d/d3/ns6%3AEridanus%2Epng.html -->
 
 键山雏
 

@@ -1,6 +1,6 @@
 # 文件:Defense_Distributed_Liberator_v1.1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ee\ns6%3ADefense_Distributed_Liberator_v1%2E1%2Epng.html -->
+<!-- source html: file/e/ee/ns6%3ADefense_Distributed_Liberator_v1%2E1%2Epng.html -->
 
 宇佐见堇子
 

@@ -1,6 +1,6 @@
 # 文件:Wineglass.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\96\ns6%3AWineglass%2Epng.html -->
+<!-- source html: file/9/96/ns6%3AWineglass%2Epng.html -->
 
 旧约酒馆
 

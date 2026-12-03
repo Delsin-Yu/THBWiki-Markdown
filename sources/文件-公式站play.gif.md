@@ -1,6 +1,6 @@
 # 文件:公式站play.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2e\ns6%3A%E5%85%AC%E5%BC%8F%E7%AB%99play%2Egif.html -->
+<!-- source html: file/2/2e/ns6%3A%E5%85%AC%E5%BC%8F%E7%AB%99play%2Egif.html -->
 
 幻乐团官网
 

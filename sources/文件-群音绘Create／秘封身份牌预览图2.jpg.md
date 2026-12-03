@@ -1,6 +1,6 @@
 # 文件:群音绘Create／秘封身份牌预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\18\ns6%3A%E7%BE%A4%E9%9F%B3%E7%BB%98Create%EF%BC%8F%E7%A7%98%E5%B0%81%E8%BA%AB%E4%BB%BD%E7%89%8C%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/1/18/ns6%3A%E7%BE%A4%E9%9F%B3%E7%BB%98Create%EF%BC%8F%E7%A7%98%E5%B0%81%E8%BA%AB%E4%BB%BD%E7%89%8C%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 周边预览图片 | 群音绘Create
 

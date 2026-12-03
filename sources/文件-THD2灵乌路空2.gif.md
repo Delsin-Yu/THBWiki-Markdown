@@ -1,6 +1,6 @@
 # 文件:THD2灵乌路空2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c8\ns6%3ATHD2%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA2%2Egif.html -->
+<!-- source html: file/c/c8/ns6%3ATHD2%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA2%2Egif.html -->
 
 THD2
 

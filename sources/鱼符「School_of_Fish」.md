@@ -1,6 +1,6 @@
 # School_of_Fish
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\19\ns0%3ASchool_of_Fish.html -->
+<!-- source html: main/1/19/ns0%3ASchool_of_Fish.html -->
 
 官方符卡
 

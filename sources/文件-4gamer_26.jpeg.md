@@ -1,6 +1,6 @@
 # 文件:4gamer_26.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8d\ns6%3A4gamer_26%2Ejpeg.html -->
+<!-- source html: file/8/8d/ns6%3A4gamer_26%2Ejpeg.html -->
 
 东方妖妖梦 | 采访
 

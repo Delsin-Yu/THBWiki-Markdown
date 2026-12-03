@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/永江衣玖
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\49\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96.html -->
+<!-- source html: main/4/49/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96.html -->
 
 AvalonStudioOfficial
 
@@ -711,24 +711,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2爱人卡.png.md) [](./文件-THD2天狗护符.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2四叶草.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2月面之弩.png.md) [](./文件-THD2迅捷扫把.png.md) [](./文件-THD2月兔幻觉兵器.png.md) [](./文件-THD2神枪冈格尼尔.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2楼观剑.png.md) [](./文件-THD2替身人偶.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2真实割夺之刃.png.md) [](./文件-THD2月兔粉碎巨刃.png.md)
+
 ```
 
 

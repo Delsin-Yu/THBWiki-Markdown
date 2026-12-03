@@ -1,6 +1,6 @@
 # 文件:山步（DS游戏）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dd\ns6%3A%E5%B1%B1%E6%AD%A5%EF%BC%88DS%E6%B8%B8%E6%88%8F%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/d/dd/ns6%3A%E5%B1%B1%E6%AD%A5%EF%BC%88DS%E6%B8%B8%E6%88%8F%EF%BC%89%2Ejpg.html -->
 
 山步
 

@@ -1,6 +1,6 @@
 # 文件:露娜萨（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\be\ns6%3A%E9%9C%B2%E5%A8%9C%E8%90%A8%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/b/be/ns6%3A%E9%9C%B2%E5%A8%9C%E8%90%A8%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

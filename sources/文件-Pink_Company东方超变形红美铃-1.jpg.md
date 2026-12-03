@@ -1,6 +1,6 @@
 # 文件:Pink_Company东方超变形红美铃-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c3\ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E7%BA%A2%E7%BE%8E%E9%93%83-1%2Ejpg.html -->
+<!-- source html: file/c/c3/ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E7%BA%A2%E7%BE%8E%E9%93%83-1%2Ejpg.html -->
 
 Pink_Company | 模型预览图片 | 红美铃
 

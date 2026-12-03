@@ -1,6 +1,6 @@
 # 文件:GRIFFON凤凰ver限定色藤原妹红-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3AGRIFFON%E5%87%A4%E5%87%B0ver%E9%99%90%E5%AE%9A%E8%89%B2%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2-1%2Ejpg.html -->
+<!-- source html: file/3/38/ns6%3AGRIFFON%E5%87%A4%E5%87%B0ver%E9%99%90%E5%AE%9A%E8%89%B2%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 藤原妹红
 

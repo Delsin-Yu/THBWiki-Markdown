@@ -1,6 +1,6 @@
 # 文件:OLD_CITY_POP封面2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\28\ns6%3AOLD_CITY_POP%E5%B0%81%E9%9D%A22%2Ejpg.html -->
+<!-- source html: file/2/28/ns6%3AOLD_CITY_POP%E5%B0%81%E9%9D%A22%2Ejpg.html -->
 
 LSD | activity
 

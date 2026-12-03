@@ -1,6 +1,6 @@
 # 文件:THD2八意永琳2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3ATHD2%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B32%2Egif.html -->
+<!-- source html: file/5/53/ns6%3ATHD2%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B32%2Egif.html -->
 
 THD2
 

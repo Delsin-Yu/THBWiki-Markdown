@@ -1,6 +1,6 @@
 # 文件:This_BLACK预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ae\ns6%3AThis_BLACK%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/a/ae/ns6%3AThis_BLACK%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 Fear_Love_Paranoia | 同人志预览图片
 

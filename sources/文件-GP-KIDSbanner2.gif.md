@@ -1,6 +1,6 @@
 # 文件:GP-KIDSbanner2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d6\ns6%3AGP-KIDSbanner2%2Egif.html -->
+<!-- source html: file/d/d6/ns6%3AGP-KIDSbanner2%2Egif.html -->
 
 GP-KIDS | 社团LOGO
 

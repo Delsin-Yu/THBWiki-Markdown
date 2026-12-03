@@ -1,6 +1,6 @@
 # 文件:THD2古明地恋.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3ATHD2%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B%2Epng.html -->
+<!-- source html: file/b/b6/ns6%3ATHD2%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B%2Epng.html -->
 
 THD2
 

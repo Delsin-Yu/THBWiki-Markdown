@@ -1,6 +1,6 @@
 # End_of_History
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\a\a7\ns0%3AEnd_of_History.html -->
+<!-- source html: main/a/a7/ns0%3AEnd_of_History.html -->
 
 End_of_History | JynX作曲 | 引用了翻译表的页面 | 连缘Project | 连缘Project官方音乐
 

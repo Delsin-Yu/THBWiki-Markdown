@@ -1,6 +1,6 @@
 # 歌词:I've_Ever_Know
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\f\fd\ns512%3AI%27ve_Ever_Know.html -->
+<!-- source html: main/f/fd/ns512%3AI%27ve_Ever_Know.html -->
 
 Attrielectrock | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 英文歌词
 

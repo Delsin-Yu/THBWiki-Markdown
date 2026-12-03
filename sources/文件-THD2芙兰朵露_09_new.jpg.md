@@ -1,6 +1,6 @@
 # 文件:THD2芙兰朵露_09_new.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b0\ns6%3ATHD2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2_09_new%2Ejpg.html -->
+<!-- source html: file/b/b0/ns6%3ATHD2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2_09_new%2Ejpg.html -->
 
 东方DOTS玩家社群
 

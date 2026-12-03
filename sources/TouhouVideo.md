@@ -1,6 +1,6 @@
 # TouhouVideo弹幕视频网
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b4\ns0%3ATouhouVideo%E5%BC%B9%E5%B9%95%E8%A7%86%E9%A2%91%E7%BD%91.html -->
+<!-- source html: main/b/b4/ns0%3ATouhouVideo%E5%BC%B9%E5%B9%95%E8%A7%86%E9%A2%91%E7%BD%91.html -->
 
 网站
 

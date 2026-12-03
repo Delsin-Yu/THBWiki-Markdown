@@ -1,6 +1,6 @@
 # 文件:THD2风见幽香2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cd\ns6%3ATHD2%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%992%2Egif.html -->
+<!-- source html: file/c/cd/ns6%3ATHD2%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%992%2Egif.html -->
 
 AvalonStudioOfficial
 

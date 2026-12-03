@@ -1,6 +1,6 @@
 # 文件:THD2秋静叶大图.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3c\ns6%3ATHD2%E7%A7%8B%E9%9D%99%E5%8F%B6%E5%A4%A7%E5%9B%BE%2Epng.html -->
+<!-- source html: file/3/3c/ns6%3ATHD2%E7%A7%8B%E9%9D%99%E5%8F%B6%E5%A4%A7%E5%9B%BE%2Epng.html -->
 
 东方DOTS玩家社群
 

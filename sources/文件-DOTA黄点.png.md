@@ -1,6 +1,6 @@
 # 文件:DOTA黄点.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\49\ns6%3ADOTA%E9%BB%84%E7%82%B9%2Epng.html -->
+<!-- source html: file/4/49/ns6%3ADOTA%E9%BB%84%E7%82%B9%2Epng.html -->
 
 AvalonStudioOfficial
 

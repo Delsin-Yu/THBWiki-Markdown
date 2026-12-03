@@ -1,6 +1,6 @@
 # 文件:东方香霖堂cover1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\77\ns6%3A%E4%B8%9C%E6%96%B9%E9%A6%99%E9%9C%96%E5%A0%82cover1%2Ejpg.html -->
+<!-- source html: file/7/77/ns6%3A%E4%B8%9C%E6%96%B9%E9%A6%99%E9%9C%96%E5%A0%82cover1%2Ejpg.html -->
 
 东方香霖堂
 

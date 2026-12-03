@@ -1,12 +1,8 @@
 # 文件:GC_D_HOLD.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\82\ns6%3AGC_D_HOLD%2Epng.html -->
+<!-- source html: file/8/82/ns6%3AGC_D_HOLD%2Epng.html -->
 
 GROOVE_COASTER | 太东
-
-
-
-
 
 
 ---

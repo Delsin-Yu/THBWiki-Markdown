@@ -1,6 +1,6 @@
 # 文件:THD2桑尼·米尔克_EX.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\20\ns6%3ATHD2%E6%A1%91%E5%B0%BC%C2%B7%E7%B1%B3%E5%B0%94%E5%85%8B_EX%2Epng.html -->
+<!-- source html: file/2/20/ns6%3ATHD2%E6%A1%91%E5%B0%BC%C2%B7%E7%B1%B3%E5%B0%94%E5%85%8B_EX%2Epng.html -->
 
 东方DOTS玩家社群
 

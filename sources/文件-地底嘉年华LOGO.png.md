@@ -1,11 +1,12 @@
 # 文件:地底嘉年华LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7c\ns6%3A%E5%9C%B0%E5%BA%95%E5%98%89%E5%B9%B4%E5%8D%8ELOGO%2Epng.html -->
+<!-- source html: file/7/7c/ns6%3A%E5%9C%B0%E5%BA%95%E5%98%89%E5%B9%B4%E5%8D%8ELOGO%2Epng.html -->
 
 地底嘉年华 | 活动LOGO
 
 ```
 源地址：[[1]](http://chireisai.com/img/title.png)
+
 ```
 
 

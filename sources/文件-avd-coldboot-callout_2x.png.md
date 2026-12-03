@@ -1,6 +1,6 @@
 # 文件:avd-coldboot-callout_2x.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\97\ns6%3Aavd-coldboot-callout_2x%2Epng.html -->
+<!-- source html: file/9/97/ns6%3Aavd-coldboot-callout_2x%2Epng.html -->
 
 授权商业二次创作手机游戏
 

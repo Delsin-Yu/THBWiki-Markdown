@@ -1,6 +1,6 @@
 # 文件:魔法少女们的音乐祭banner1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\25\ns6%3A%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E9%9F%B3%E4%B9%90%E7%A5%ADbanner1%2Ejpg.html -->
+<!-- source html: file/2/25/ns6%3A%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E4%BB%AC%E7%9A%84%E9%9F%B3%E4%B9%90%E7%A5%ADbanner1%2Ejpg.html -->
 
 活动Banner | 魔法少女们的音乐祭
 

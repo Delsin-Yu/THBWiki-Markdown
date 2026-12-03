@@ -1,6 +1,6 @@
 # 文件:东方铃奈庵第五卷inside_cover1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\06\ns6%3A%E4%B8%9C%E6%96%B9%E9%93%83%E5%A5%88%E5%BA%B5%E7%AC%AC%E4%BA%94%E5%8D%B7inside_cover1%2Ejpg.html -->
+<!-- source html: file/0/06/ns6%3A%E4%B8%9C%E6%96%B9%E9%93%83%E5%A5%88%E5%BA%B5%E7%AC%AC%E4%BA%94%E5%8D%B7inside_cover1%2Ejpg.html -->
 
 东方铃奈庵
 

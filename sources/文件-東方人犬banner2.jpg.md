@@ -1,6 +1,6 @@
 # 文件:東方人犬banner2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3A%E6%9D%B1%E6%96%B9%E4%BA%BA%E7%8A%ACbanner2%2Ejpg.html -->
+<!-- source html: file/3/32/ns6%3A%E6%9D%B1%E6%96%B9%E4%BA%BA%E7%8A%ACbanner2%2Ejpg.html -->
 
 東方人犬 | 社团LOGO
 

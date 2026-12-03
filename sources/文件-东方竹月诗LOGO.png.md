@@ -1,6 +1,6 @@
 # 文件:东方竹月诗LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\eb\ns6%3A%E4%B8%9C%E6%96%B9%E7%AB%B9%E6%9C%88%E8%AF%97LOGO%2Epng.html -->
+<!-- source html: file/e/eb/ns6%3A%E4%B8%9C%E6%96%B9%E7%AB%B9%E6%9C%88%E8%AF%97LOGO%2Epng.html -->
 
 東方冴樂凜 | 活动LOGO
 

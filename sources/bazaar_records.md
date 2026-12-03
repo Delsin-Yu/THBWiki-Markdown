@@ -1,6 +1,6 @@
 # ＿bazaar_records
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\f\f0\ns0%3A%EF%BC%BFbazaar_records.html -->
+<!-- source html: main/f/f0/ns0%3A%EF%BC%BFbazaar_records.html -->
 
 ＿bazaar records ，主要制作 同人音乐 的日本同人社团，主催是 as key＿，当前状态为 活动
 

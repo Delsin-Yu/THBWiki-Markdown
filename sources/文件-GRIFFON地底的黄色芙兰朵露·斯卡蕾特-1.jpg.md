@@ -1,6 +1,6 @@
 # 文件:GRIFFON地底的黄色芙兰朵露·斯卡蕾特-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ae\ns6%3AGRIFFON%E5%9C%B0%E5%BA%95%E7%9A%84%E9%BB%84%E8%89%B2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-1%2Ejpg.html -->
+<!-- source html: file/a/ae/ns6%3AGRIFFON%E5%9C%B0%E5%BA%95%E7%9A%84%E9%BB%84%E8%89%B2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E8%95%BE%E7%89%B9-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 芙兰朵露·斯卡蕾特
 

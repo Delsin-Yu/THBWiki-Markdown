@@ -1,6 +1,6 @@
 # Subterranean_Rose
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\f\f3\ns0%3ASubterranean_Rose.html -->
+<!-- source html: main/f/f3/ns0%3ASubterranean_Rose.html -->
 
 官方符卡
 

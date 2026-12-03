@@ -1,6 +1,6 @@
 # 文件:秘封サナトリウム_～_Ghostly_Field_Sanatorium封面（漫画插画）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e6\ns6%3A%E7%A7%98%E5%B0%81%E3%82%B5%E3%83%8A%E3%83%88%E3%83%AA%E3%82%A6%E3%83%A0_%EF%BD%9E_Ghostly_Field_Sanatorium%E5%B0%81%E9%9D%A2%EF%BC%88%E6%BC%AB%E7%94%BB%E6%8F%92%E7%94%BB%EF%BC%89%2Epng.html -->
+<!-- source html: file/e/e6/ns6%3A%E7%A7%98%E5%B0%81%E3%82%B5%E3%83%8A%E3%83%88%E3%83%AA%E3%82%A6%E3%83%A0_%EF%BD%9E_Ghostly_Field_Sanatorium%E5%B0%81%E9%9D%A2%EF%BC%88%E6%BC%AB%E7%94%BB%E6%8F%92%E7%94%BB%EF%BC%89%2Epng.html -->
 
 世界秘封病学会
 

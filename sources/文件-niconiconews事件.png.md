@@ -1,6 +1,6 @@
 # 文件:niconiconews事件.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\37\ns6%3Aniconiconews%E4%BA%8B%E4%BB%B6%2Epng.html -->
+<!-- source html: file/3/37/ns6%3Aniconiconews%E4%BA%8B%E4%BB%B6%2Epng.html -->
 
 东方警察
 

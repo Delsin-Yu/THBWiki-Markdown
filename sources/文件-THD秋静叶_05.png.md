@@ -1,6 +1,6 @@
 # 文件:THD秋静叶_05.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\39\ns6%3ATHD%E7%A7%8B%E9%9D%99%E5%8F%B6_05%2Epng.html -->
+<!-- source html: file/3/39/ns6%3ATHD%E7%A7%8B%E9%9D%99%E5%8F%B6_05%2Epng.html -->
 
 AvalonStudioOfficial | THD2
 

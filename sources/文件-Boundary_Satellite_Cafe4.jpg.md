@@ -1,6 +1,6 @@
 # 文件:Boundary_Satellite_Cafe4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\02\ns6%3ABoundary_Satellite_Cafe4%2Ejpg.html -->
+<!-- source html: file/0/02/ns6%3ABoundary_Satellite_Cafe4%2Ejpg.html -->
 
 Boundary_Satellite_Cafe
 

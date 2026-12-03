@@ -1,6 +1,6 @@
 # 文件:东方辉针城ebg01.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6f\ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E5%9F%8Eebg01%2Epng.html -->
+<!-- source html: file/6/6f/ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E5%9F%8Eebg01%2Epng.html -->
 
 东方辉针城结局图
 

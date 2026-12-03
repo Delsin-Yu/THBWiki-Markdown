@@ -1,6 +1,6 @@
 # 文件:灵异传魔界Staff3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\10\ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E9%AD%94%E7%95%8CStaff3%2Epng.html -->
+<!-- source html: file/1/10/ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E9%AD%94%E7%95%8CStaff3%2Epng.html -->
 
 东方灵异传结局图
 

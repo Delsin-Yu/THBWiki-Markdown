@@ -1,6 +1,6 @@
 # 文件:第17回二轩目_zun脸.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3A%E7%AC%AC17%E5%9B%9E%E4%BA%8C%E8%BD%A9%E7%9B%AE_zun%E8%84%B8%2Epng.html -->
+<!-- source html: file/c/ce/ns6%3A%E7%AC%AC17%E5%9B%9E%E4%BA%8C%E8%BD%A9%E7%9B%AE_zun%E8%84%B8%2Epng.html -->
 
 2軒目から始まるラジオ
 

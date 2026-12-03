@@ -1,6 +1,6 @@
 # 文件:PhatPixtone透明ver琪露诺-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1f\ns6%3APhatPixtone%E9%80%8F%E6%98%8Ever%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
+<!-- source html: file/1/1f/ns6%3APhatPixtone%E9%80%8F%E6%98%8Ever%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
 
 PhatPixtone | 模型预览图片 | 琪露诺
 

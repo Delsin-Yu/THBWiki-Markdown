@@ -1,6 +1,6 @@
 # 文件:墓地☆Yahoo！第1届插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5f\ns6%3A%E5%A2%93%E5%9C%B0%E2%98%86Yahoo%EF%BC%81%E7%AC%AC1%E5%B1%8A%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/5/5f/ns6%3A%E5%A2%93%E5%9C%B0%E2%98%86Yahoo%EF%BC%81%E7%AC%AC1%E5%B1%8A%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 墓地☆Yahoo！
 

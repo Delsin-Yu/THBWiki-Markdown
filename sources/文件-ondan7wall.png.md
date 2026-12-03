@@ -1,6 +1,6 @@
 # 文件:ondan7wall.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f6\ns6%3Aondan7wall%2Epng.html -->
+<!-- source html: file/f/f6/ns6%3Aondan7wall%2Epng.html -->
 
 东方音弹游戏
 

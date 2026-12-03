@@ -1,6 +1,6 @@
 # 文件:Twilight_festaBanner（黑）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\28\ns6%3ATwilight_festaBanner%EF%BC%88%E9%BB%91%EF%BC%89%2Epng.html -->
+<!-- source html: file/2/28/ns6%3ATwilight_festaBanner%EF%BC%88%E9%BB%91%EF%BC%89%2Epng.html -->
 
 Twilight_festa | 活动Banner
 

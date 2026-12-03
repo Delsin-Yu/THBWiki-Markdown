@@ -1,6 +1,6 @@
 # 文件:GRIFFON紫影色比那名居天子-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\96\ns6%3AGRIFFON%E7%B4%AB%E5%BD%B1%E8%89%B2%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90-1%2Ejpg.html -->
+<!-- source html: file/9/96/ns6%3AGRIFFON%E7%B4%AB%E5%BD%B1%E8%89%B2%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 比那名居天子
 

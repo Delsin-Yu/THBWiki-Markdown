@@ -1,6 +1,6 @@
 # 文件:THD2娜兹琳2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5e\ns6%3ATHD2%E5%A8%9C%E5%85%B9%E7%90%B32%2Epng.html -->
+<!-- source html: file/5/5e/ns6%3ATHD2%E5%A8%9C%E5%85%B9%E7%90%B32%2Epng.html -->
 
 东方DOTS玩家社群
 

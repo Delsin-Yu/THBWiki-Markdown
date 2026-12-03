@@ -1,6 +1,6 @@
 # 文件:平行幻想乡标题a.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c1\ns6%3A%E5%B9%B3%E8%A1%8C%E5%B9%BB%E6%83%B3%E4%B9%A1%E6%A0%87%E9%A2%98a%2Epng.html -->
+<!-- source html: file/c/c1/ns6%3A%E5%B9%B3%E8%A1%8C%E5%B9%BB%E6%83%B3%E4%B9%A1%E6%A0%87%E9%A2%98a%2Epng.html -->
 
 平行幻想乡 | 幻乐团官网
 

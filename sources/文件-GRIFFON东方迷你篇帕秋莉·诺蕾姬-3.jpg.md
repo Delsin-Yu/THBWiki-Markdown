@@ -1,6 +1,6 @@
 # 文件:GRIFFON东方迷你篇帕秋莉·诺蕾姬-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5f\ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-3%2Ejpg.html -->
+<!-- source html: file/5/5f/ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-3%2Ejpg.html -->
 
 GRIFFON | 帕秋莉·诺蕾姬 | 模型预览图片
 

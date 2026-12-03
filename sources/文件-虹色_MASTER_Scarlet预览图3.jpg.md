@@ -1,6 +1,6 @@
 # 文件:虹色_MASTER_Scarlet预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3A%E8%99%B9%E8%89%B2_MASTER_Scarlet%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/3/38/ns6%3A%E8%99%B9%E8%89%B2_MASTER_Scarlet%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 七輪大社 | 同人志预览图片
 

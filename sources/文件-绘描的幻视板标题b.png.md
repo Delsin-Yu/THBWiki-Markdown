@@ -1,6 +1,6 @@
 # 文件:绘描的幻视板标题b.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\97\ns6%3A%E7%BB%98%E6%8F%8F%E7%9A%84%E5%B9%BB%E8%A7%86%E6%9D%BF%E6%A0%87%E9%A2%98b%2Epng.html -->
+<!-- source html: file/9/97/ns6%3A%E7%BB%98%E6%8F%8F%E7%9A%84%E5%B9%BB%E8%A7%86%E6%9D%BF%E6%A0%87%E9%A2%98b%2Epng.html -->
 
 幻乐团官网 | 绘描的幻视板
 

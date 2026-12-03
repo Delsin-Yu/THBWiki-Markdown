@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company小粘土伊吹萃香-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\28\ns6%3AGood_Smile_Company%E5%B0%8F%E7%B2%98%E5%9C%9F%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99-2%2Ejpg.html -->
+<!-- source html: file/2/28/ns6%3AGood_Smile_Company%E5%B0%8F%E7%B2%98%E5%9C%9F%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99-2%2Ejpg.html -->
 
 Good_Smile_Company | 伊吹萃香 | 模型预览图片
 

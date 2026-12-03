@@ -1,6 +1,6 @@
 # 文件:Better_Halfbanner2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3b\ns6%3ABetter_Halfbanner2%2Ejpg.html -->
+<!-- source html: file/3/3b/ns6%3ABetter_Halfbanner2%2Ejpg.html -->
 
 Better_Half | 社团LOGO
 

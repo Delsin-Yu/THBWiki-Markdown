@@ -1,6 +1,6 @@
 # 文件:虎之穴LOGO.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\01\ns6%3A%E8%99%8E%E4%B9%8B%E7%A9%B4LOGO%2Egif.html -->
+<!-- source html: file/0/01/ns6%3A%E8%99%8E%E4%B9%8B%E7%A9%B4LOGO%2Egif.html -->
 
 企业LOGO | 虎之穴
 

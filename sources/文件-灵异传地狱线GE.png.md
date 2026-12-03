@@ -1,6 +1,6 @@
 # 文件:灵异传地狱线GE.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9d\ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E5%9C%B0%E7%8B%B1%E7%BA%BFGE%2Epng.html -->
+<!-- source html: file/9/9d/ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E5%9C%B0%E7%8B%B1%E7%BA%BFGE%2Epng.html -->
 
 东方灵异传结局图
 

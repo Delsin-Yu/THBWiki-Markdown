@@ -1,6 +1,6 @@
 # 文件:mag-net书架.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f1\ns6%3Amag-net%E4%B9%A6%E6%9E%B6%2Ejpg.html -->
+<!-- source html: file/f/f1/ns6%3Amag-net%E4%B9%A6%E6%9E%B6%2Ejpg.html -->
 
 ZUN
 

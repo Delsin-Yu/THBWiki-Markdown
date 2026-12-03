@@ -1,6 +1,6 @@
 # 文件:沙拉社／B点P点钥匙扣实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c6\ns6%3A%E6%B2%99%E6%8B%89%E7%A4%BE%EF%BC%8FB%E7%82%B9P%E7%82%B9%E9%92%A5%E5%8C%99%E6%89%A3%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/c/c6/ns6%3A%E6%B2%99%E6%8B%89%E7%A4%BE%EF%BC%8FB%E7%82%B9P%E7%82%B9%E9%92%A5%E5%8C%99%E6%89%A3%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 沙拉社
 

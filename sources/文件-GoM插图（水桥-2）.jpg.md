@@ -1,6 +1,6 @@
 # 文件:GoM插图（水桥-2）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\66\ns6%3AGoM%E6%8F%92%E5%9B%BE%EF%BC%88%E6%B0%B4%E6%A1%A5-2%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/6/66/ns6%3AGoM%E6%8F%92%E5%9B%BE%EF%BC%88%E6%B0%B4%E6%A1%A5-2%EF%BC%89%2Ejpg.html -->
 
 水桥帕露西 | 魔理沙的魔法书
 

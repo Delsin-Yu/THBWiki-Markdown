@@ -1,6 +1,6 @@
 # 文件:东方辉针祭Z_LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f3\ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E7%A5%ADZ_LOGO%2Epng.html -->
+<!-- source html: file/f/f3/ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E7%A5%ADZ_LOGO%2Epng.html -->
 
 东方辉针祭 | 活动LOGO
 

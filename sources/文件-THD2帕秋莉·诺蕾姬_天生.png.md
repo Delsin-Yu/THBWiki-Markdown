@@ -1,6 +1,6 @@
 # 文件:THD2帕秋莉·诺蕾姬_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\80\ns6%3ATHD2%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/8/80/ns6%3ATHD2%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

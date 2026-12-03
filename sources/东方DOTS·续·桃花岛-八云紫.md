@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/八云紫
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\49\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%85%AB%E4%BA%91%E7%B4%AB.html -->
+<!-- source html: main/4/49/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%85%AB%E4%BA%91%E7%B4%AB.html -->
 
 东方DOTS玩家社群
 
@@ -838,6 +838,7 @@
 ### 出门装备
 ```
 [](./文件-THD2鬼天王腰带.png.md) [](./文件-THD2无色水晶.png.md)
+
 ```
 
   
@@ -848,6 +849,7 @@
 ### 前期装备
 ```
 [](./文件-THD2红魔火箭1级.png.md) 或 [](./文件-THD2白玉楼的扇子.png.md) [](./文件-THD2四叶草.png.md) [](./文件-THD2四叶草.png.md)
+
 ```
 
   
@@ -862,6 +864,7 @@
 ### 核心装备
 ```
 [](./文件-THD2红魔火箭5级.png.md) [](./文件-THD2万宝槌.png.md) [](./文件-THD2油库里之杖.png.md)
+
 ```
 
   
@@ -872,6 +875,7 @@
 ### 可选装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2香霖的礼服.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2奇迹之星.png.md) [](./文件-THD2巴瓦鲁幽魂之书.png.md) [](./文件-THD2魔法使的帽子.png.md) [](./文件-THD2破魔净灵札.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2迷你八卦炉.png.md)
+
 ```
 
 

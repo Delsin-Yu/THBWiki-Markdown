@@ -1,6 +1,6 @@
 # 文件:GRIFFON白泽ver限定色上白泽慧音-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\87\ns6%3AGRIFFON%E7%99%BD%E6%B3%BDver%E9%99%90%E5%AE%9A%E8%89%B2%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B3-1%2Ejpg.html -->
+<!-- source html: file/8/87/ns6%3AGRIFFON%E7%99%BD%E6%B3%BDver%E9%99%90%E5%AE%9A%E8%89%B2%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B3-1%2Ejpg.html -->
 
 GRIFFON | 上白泽慧音 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:托蒂（TLMBomb立绘）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\64\ns6%3A%E6%89%98%E8%92%82%EF%BC%88TLMBomb%E7%AB%8B%E7%BB%98%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/6/64/ns6%3A%E6%89%98%E8%92%82%EF%BC%88TLMBomb%E7%AB%8B%E7%BB%98%EF%BC%89%2Ejpg.html -->
 
 Torte_Le_Magic | 托蒂
 

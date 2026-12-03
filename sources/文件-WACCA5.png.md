@@ -1,6 +1,6 @@
 # 文件:WACCA5.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9a\ns6%3AWACCA5%2Epng.html -->
+<!-- source html: file/9/9a/ns6%3AWACCA5%2Epng.html -->
 
 Marvelous
 

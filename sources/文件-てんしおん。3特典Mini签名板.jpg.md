@@ -1,6 +1,6 @@
 # 文件:てんしおん。3特典Mini签名板.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3A%E3%81%A6%E3%82%93%E3%81%97%E3%81%8A%E3%82%93%E3%80%823%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
+<!-- source html: file/3/32/ns6%3A%E3%81%A6%E3%82%93%E3%81%97%E3%81%8A%E3%82%93%E3%80%823%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
 
 StrangeChameleon | 特典图片
 

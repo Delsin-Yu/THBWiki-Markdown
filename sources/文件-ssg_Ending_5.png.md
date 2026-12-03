@@ -1,6 +1,6 @@
 # 文件:ssg_Ending_5.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\33\ns6%3Assg_Ending_5%2Epng.html -->
+<!-- source html: file/3/33/ns6%3Assg_Ending_5%2Epng.html -->
 
 秋霜玉
 

@@ -1,6 +1,6 @@
 # 文件:Phat橙-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\35\ns6%3APhat%E6%A9%99-3%2Ejpg.html -->
+<!-- source html: file/3/35/ns6%3APhat%E6%A9%99-3%2Ejpg.html -->
 
 Phat | 模型预览图片 | 橙
 

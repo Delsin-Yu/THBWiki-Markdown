@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/十六夜咲夜
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\1a\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C.html -->
+<!-- source html: main/1/1a/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C.html -->
 
 东方DOTS玩家社群
 
@@ -850,6 +850,7 @@
 ### 前期装备
 ```
 [](./文件-THD2元素秘法石.png.md) [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2妖精护符.png.md) [](./文件-THD2妖精护符.png.md)
+
 ```
 
   
@@ -864,6 +865,7 @@
 ### 核心装备
 ```
 [](./文件-THD2迅捷扫把.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2油库里之杖.png.md) 
+
 ```
 
   
@@ -878,6 +880,7 @@
 ### 可选装备
 ```
 [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2速融的核聚变棒.png.md) [](./文件-THD2月曜秘石.png.md) [](./文件-THD2迷你八卦炉.png.md) [](./文件-THD2破魔净灵札.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2高科技相机.png.md) [](./文件-THD2冰精完美钻石.png.md)
+
 ```
 
   

@@ -1,6 +1,6 @@
 # 文件:广西THONY3_宣传图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\96\ns6%3A%E5%B9%BF%E8%A5%BFTHONY3_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/9/96/ns6%3A%E5%B9%BF%E8%A5%BFTHONY3_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Epng.html -->
 
 幻想桂风颂
 

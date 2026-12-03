@@ -1,6 +1,6 @@
 # 文件:THD2露米娅.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\af\ns6%3ATHD2%E9%9C%B2%E7%B1%B3%E5%A8%85%2Epng.html -->
+<!-- source html: file/a/af/ns6%3ATHD2%E9%9C%B2%E7%B1%B3%E5%A8%85%2Epng.html -->
 
 THD2
 

@@ -1,6 +1,6 @@
 # 文件:fumoism／FUMO捕捉包预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3e\ns6%3Afumoism%EF%BC%8FFUMO%E6%8D%95%E6%8D%89%E5%8C%85%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/3/3e/ns6%3Afumoism%EF%BC%8FFUMO%E6%8D%95%E6%8D%89%E5%8C%85%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 fumoism | 周边预览图片
 

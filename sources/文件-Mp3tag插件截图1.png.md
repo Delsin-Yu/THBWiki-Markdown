@@ -1,6 +1,6 @@
 # 文件:Mp3tag插件截图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\44\ns6%3AMp3tag%E6%8F%92%E4%BB%B6%E6%88%AA%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/4/44/ns6%3AMp3tag%E6%8F%92%E4%BB%B6%E6%88%AA%E5%9B%BE1%2Epng.html -->
 
 帮助文档
 

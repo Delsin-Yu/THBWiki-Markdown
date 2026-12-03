@@ -1,6 +1,6 @@
 # 文件:东方Project旧作CDBooklet.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\99\ns6%3A%E4%B8%9C%E6%96%B9Project%E6%97%A7%E4%BD%9CCDBooklet%2Epng.html -->
+<!-- source html: file/9/99/ns6%3A%E4%B8%9C%E6%96%B9Project%E6%97%A7%E4%BD%9CCDBooklet%2Epng.html -->
 
 官方游戏光盘扫图 | 旧作
 

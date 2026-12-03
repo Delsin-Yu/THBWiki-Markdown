@@ -1,11 +1,10 @@
 # 向着无现之里_～_chain_link?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\6b\ns0%3A%E5%90%91%E7%9D%80%E6%97%A0%E7%8E%B0%E4%B9%8B%E9%87%8C_%EF%BD%9E_chain_link%3F.html -->
+<!-- source html: main/6/6b/ns0%3A%E5%90%91%E7%9D%80%E6%97%A0%E7%8E%B0%E4%B9%8B%E9%87%8C_%EF%BD%9E_chain_link%3F.html -->
 
 JynX作曲 | 向着无现之里_～_chain_link | 引用了翻译表的页面 | 连缘Project | 连缘Project官方音乐
 
-本页是关于 **向[东方Project](./东方Project.md)  
-致敬、形式类似的作品** 的词条
+本页是关于 **向[东方Project](./东方Project.md) 致敬、形式类似的作品** 的词条
 
 ## 目录
 

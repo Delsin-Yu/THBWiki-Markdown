@@ -1,6 +1,6 @@
 # 文件:Penguin_Parade坐姿娘博丽灵梦-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3APenguin_Parade%E5%9D%90%E5%A7%BF%E5%A8%98%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-2%2Ejpg.html -->
+<!-- source html: file/c/ce/ns6%3APenguin_Parade%E5%9D%90%E5%A7%BF%E5%A8%98%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-2%2Ejpg.html -->
 
 Penguin_Parade | 博丽灵梦 | 模型预览图片
 

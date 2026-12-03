@@ -1,6 +1,6 @@
 # 文件:WNSPExtraStageOpening2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f1\ns6%3AWNSPExtraStageOpening2%2Epng.html -->
+<!-- source html: file/f/f1/ns6%3AWNSPExtraStageOpening2%2Epng.html -->
 
 東方邪星章製作チーム
 

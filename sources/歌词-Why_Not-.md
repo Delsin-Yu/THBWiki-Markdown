@@ -1,6 +1,6 @@
 # 歌词:Why_Not?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\11\ns512%3AWhy_Not%3F.html -->
+<!-- source html: main/1/11/ns512%3AWhy_Not%3F.html -->
 
 QUINTET | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词
 

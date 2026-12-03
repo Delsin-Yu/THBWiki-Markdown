@@ -1,6 +1,6 @@
 # 文件:T's_System_东风谷早苗-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\27\ns6%3AT%27s_System_%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-3%2Ejpg.html -->
+<!-- source html: file/2/27/ns6%3AT%27s_System_%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-3%2Ejpg.html -->
 
 T's_System | 东风谷早苗 | 模型预览图片
 

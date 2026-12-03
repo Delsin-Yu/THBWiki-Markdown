@@ -1,6 +1,6 @@
 # 文件:THD-Nightbug.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f3\ns6%3ATHD-Nightbug%2Ejpg.html -->
+<!-- source html: file/f/f3/ns6%3ATHD-Nightbug%2Ejpg.html -->
 
 东方DOTS制作组
 

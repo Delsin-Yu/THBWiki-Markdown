@@ -1,6 +1,6 @@
 # 文件:HENTAKE预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d4\ns6%3AHENTAKE%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/d/d4/ns6%3AHENTAKE%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 az+play | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:STGSGT预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b8\ns6%3ASTGSGT%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/b/b8/ns6%3ASTGSGT%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 トリプルフォルト | 同人志预览图片
 

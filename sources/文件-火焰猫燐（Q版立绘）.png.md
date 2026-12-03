@@ -1,6 +1,6 @@
 # 文件:火焰猫燐（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7d\ns6%3A%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/7/7d/ns6%3A%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

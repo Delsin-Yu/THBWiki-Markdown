@@ -1,6 +1,6 @@
 # 文件:白上さん家banner1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ac\ns6%3A%E7%99%BD%E4%B8%8A%E3%81%95%E3%82%93%E5%AE%B6banner1%2Epng.html -->
+<!-- source html: file/a/ac/ns6%3A%E7%99%BD%E4%B8%8A%E3%81%95%E3%82%93%E5%AE%B6banner1%2Epng.html -->
 
 白上さん家 | 社团LOGO
 

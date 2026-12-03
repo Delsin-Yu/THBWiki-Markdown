@@ -1,6 +1,6 @@
 # 文件:4gamer_31.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7c\ns6%3A4gamer_31%2Ejpeg.html -->
+<!-- source html: file/7/7c/ns6%3A4gamer_31%2Ejpeg.html -->
 
 东方怪绮谈 | 采访
 

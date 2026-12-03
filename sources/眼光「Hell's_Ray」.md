@@ -1,6 +1,6 @@
 # Hell's_Ray
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\09\ns0%3AHell%27s_Ray.html -->
+<!-- source html: main/0/09/ns0%3AHell%27s_Ray.html -->
 
 官方符卡
 

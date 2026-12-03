@@ -1,6 +1,6 @@
 # 文件:文花帖DS载入界面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3c\ns6%3A%E6%96%87%E8%8A%B1%E5%B8%96DS%E8%BD%BD%E5%85%A5%E7%95%8C%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/3/3c/ns6%3A%E6%96%87%E8%8A%B1%E5%B8%96DS%E8%BD%BD%E5%85%A5%E7%95%8C%E9%9D%A2%2Ejpg.html -->
 
 东方文花帖DS | 游戏载入界面
 

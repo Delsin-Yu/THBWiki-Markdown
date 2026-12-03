@@ -1,6 +1,6 @@
 # 文件:布都ちゃんがドS!?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9f\ns6%3A%E5%B8%83%E9%83%BD%E3%81%A1%E3%82%83%E3%82%93%E3%81%8C%E3%83%89S%21%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/9/9f/ns6%3A%E5%B8%83%E9%83%BD%E3%81%A1%E3%82%83%E3%82%93%E3%81%8C%E3%83%89S%21%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 ちずこん | 同人志封面 | 封面图片
 

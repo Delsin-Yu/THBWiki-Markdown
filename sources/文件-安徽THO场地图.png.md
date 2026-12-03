@@ -1,6 +1,6 @@
 # 文件:安徽THO场地图.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\40\ns6%3A%E5%AE%89%E5%BE%BDTHO%E5%9C%BA%E5%9C%B0%E5%9B%BE%2Epng.html -->
+<!-- source html: file/4/40/ns6%3A%E5%AE%89%E5%BE%BDTHO%E5%9C%BA%E5%9C%B0%E5%9B%BE%2Epng.html -->
 
 东方红馆梦
 

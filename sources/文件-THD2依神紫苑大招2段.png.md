@@ -1,6 +1,6 @@
 # 文件:THD2依神紫苑大招2段.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2c\ns6%3ATHD2%E4%BE%9D%E7%A5%9E%E7%B4%AB%E8%8B%91%E5%A4%A7%E6%8B%9B2%E6%AE%B5%2Epng.html -->
+<!-- source html: file/2/2c/ns6%3ATHD2%E4%BE%9D%E7%A5%9E%E7%B4%AB%E8%8B%91%E5%A4%A7%E6%8B%9B2%E6%AE%B5%2Epng.html -->
 
 东方DOTS玩家社群
 

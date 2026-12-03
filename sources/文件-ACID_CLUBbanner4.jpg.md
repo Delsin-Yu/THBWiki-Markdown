@@ -1,6 +1,6 @@
 # 文件:ACID_CLUBbanner4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4c\ns6%3AACID_CLUBbanner4%2Ejpg.html -->
+<!-- source html: file/4/4c/ns6%3AACID_CLUBbanner4%2Ejpg.html -->
 
 ACID_CLUB | 社团LOGO
 

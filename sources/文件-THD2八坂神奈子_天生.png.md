@@ -1,6 +1,6 @@
 # 文件:THD2八坂神奈子_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e8\ns6%3ATHD2%E5%85%AB%E5%9D%82%E7%A5%9E%E5%A5%88%E5%AD%90_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/e/e8/ns6%3ATHD2%E5%85%AB%E5%9D%82%E7%A5%9E%E5%A5%88%E5%AD%90_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 THD2
 

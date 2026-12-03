@@ -1,6 +1,6 @@
 # 文件:东方神灵庙disc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7d\ns6%3A%E4%B8%9C%E6%96%B9%E7%A5%9E%E7%81%B5%E5%BA%99disc%2Ejpg.html -->
+<!-- source html: file/7/7d/ns6%3A%E4%B8%9C%E6%96%B9%E7%A5%9E%E7%81%B5%E5%BA%99disc%2Ejpg.html -->
 
 东方神灵庙 | 官方游戏光盘扫图 | 官方游戏碟面图
 

@@ -1,6 +1,6 @@
 # 文件:Le04ShrineTeamHazeEnding3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cc\ns6%3ALe04ShrineTeamHazeEnding3%2Ejpg.html -->
+<!-- source html: file/c/cc/ns6%3ALe04ShrineTeamHazeEnding3%2Ejpg.html -->
 
 トリック・ノスタルジー
 

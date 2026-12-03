@@ -1,6 +1,6 @@
 # 文件:魔界神_S.O.S预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8d\ns6%3A%E9%AD%94%E7%95%8C%E7%A5%9E_S%2EO%2ES%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/8/8d/ns6%3A%E9%AD%94%E7%95%8C%E7%A5%9E_S%2EO%2ES%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 七輪大社 | 同人志预览图片
 

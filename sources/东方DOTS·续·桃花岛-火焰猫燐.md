@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/火焰猫燐
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\9b\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90.html -->
+<!-- source html: main/9/9b/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%81%AB%E7%84%B0%E7%8C%AB%E7%87%90.html -->
 
 东方DOTS玩家社群
 

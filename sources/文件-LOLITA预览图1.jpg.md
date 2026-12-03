@@ -1,6 +1,6 @@
 # 文件:LOLITA预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b7\ns6%3ALOLITA%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/b/b7/ns6%3ALOLITA%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 まろんスナイパー | 同人志预览图片
 

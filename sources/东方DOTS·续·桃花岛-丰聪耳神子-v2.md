@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/丰聪耳神子/v2
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\41\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E4%B8%B0%E8%81%AA%E8%80%B3%E7%A5%9E%E5%AD%90%2Fv2.html -->
+<!-- source html: main/4/41/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E4%B8%B0%E8%81%AA%E8%80%B3%E7%A5%9E%E5%AD%90%2Fv2.html -->
 
 东方DOTS玩家社群
 

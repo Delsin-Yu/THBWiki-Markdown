@@ -1,6 +1,6 @@
 # 文件:LiLA'c_Recordsbanner2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c8\ns6%3ALiLA%27c_Recordsbanner2%2Epng.html -->
+<!-- source html: file/c/c8/ns6%3ALiLA%27c_Recordsbanner2%2Epng.html -->
 
 LiLA'c_Records | 社团LOGO
 

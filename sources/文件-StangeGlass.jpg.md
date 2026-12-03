@@ -1,6 +1,6 @@
 # 文件:StangeGlass.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\79\ns6%3AStangeGlass%2Ejpg.html -->
+<!-- source html: file/7/79/ns6%3AStangeGlass%2Ejpg.html -->
 
 旧约酒馆
 

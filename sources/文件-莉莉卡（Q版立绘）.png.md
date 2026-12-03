@@ -1,6 +1,6 @@
 # 文件:莉莉卡（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c2\ns6%3A%E8%8E%89%E8%8E%89%E5%8D%A1%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/c/c2/ns6%3A%E8%8E%89%E8%8E%89%E5%8D%A1%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

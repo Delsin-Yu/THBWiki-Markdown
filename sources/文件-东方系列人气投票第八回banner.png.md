@@ -1,6 +1,6 @@
 # 文件:东方系列人气投票第八回banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a1\ns6%3A%E4%B8%9C%E6%96%B9%E7%B3%BB%E5%88%97%E4%BA%BA%E6%B0%94%E6%8A%95%E7%A5%A8%E7%AC%AC%E5%85%AB%E5%9B%9Ebanner%2Epng.html -->
+<!-- source html: file/a/a1/ns6%3A%E4%B8%9C%E6%96%B9%E7%B3%BB%E5%88%97%E4%BA%BA%E6%B0%94%E6%8A%95%E7%A5%A8%E7%AC%AC%E5%85%AB%E5%9B%9Ebanner%2Epng.html -->
 
 东方系列人气投票 | 活动Banner
 

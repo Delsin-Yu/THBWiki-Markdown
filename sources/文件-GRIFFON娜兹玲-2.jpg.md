@@ -1,6 +1,6 @@
 # 文件:GRIFFON娜兹玲-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\be\ns6%3AGRIFFON%E5%A8%9C%E5%85%B9%E7%8E%B2-2%2Ejpg.html -->
+<!-- source html: file/b/be/ns6%3AGRIFFON%E5%A8%9C%E5%85%B9%E7%8E%B2-2%2Ejpg.html -->
 
 GRIFFON | 娜兹玲 | 模型预览图片
 

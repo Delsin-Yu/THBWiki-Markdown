@@ -1,6 +1,6 @@
 # 文件:Hyper_Diving!?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e5\ns6%3AHyper_Diving%21%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/e/e5/ns6%3AHyper_Diving%21%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 Technological-Frontier-Spirits | 专辑封面 | 封面图片
 

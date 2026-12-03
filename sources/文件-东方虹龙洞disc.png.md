@@ -1,6 +1,6 @@
 # 文件:东方虹龙洞disc.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cf\ns6%3A%E4%B8%9C%E6%96%B9%E8%99%B9%E9%BE%99%E6%B4%9Edisc%2Epng.html -->
+<!-- source html: file/c/cf/ns6%3A%E4%B8%9C%E6%96%B9%E8%99%B9%E9%BE%99%E6%B4%9Edisc%2Epng.html -->
 
 东方虹龙洞 | 官方游戏光盘扫图
 

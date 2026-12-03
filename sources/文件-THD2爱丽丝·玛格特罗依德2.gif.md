@@ -1,6 +1,6 @@
 # 文件:THD2爱丽丝·玛格特罗依德2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cb\ns6%3ATHD2%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E7%BD%97%E4%BE%9D%E5%BE%B72%2Egif.html -->
+<!-- source html: file/c/cb/ns6%3ATHD2%E7%88%B1%E4%B8%BD%E4%B8%9D%C2%B7%E7%8E%9B%E6%A0%BC%E7%89%B9%E7%BD%97%E4%BE%9D%E5%BE%B72%2Egif.html -->
 
 AvalonStudioOfficial
 

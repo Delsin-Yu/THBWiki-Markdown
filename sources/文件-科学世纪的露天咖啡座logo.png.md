@@ -1,6 +1,6 @@
 # 文件:科学世纪的露天咖啡座logo.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\45\ns6%3A%E7%A7%91%E5%AD%A6%E4%B8%96%E7%BA%AA%E7%9A%84%E9%9C%B2%E5%A4%A9%E5%92%96%E5%95%A1%E5%BA%A7logo%2Epng.html -->
+<!-- source html: file/4/45/ns6%3A%E7%A7%91%E5%AD%A6%E4%B8%96%E7%BA%AA%E7%9A%84%E9%9C%B2%E5%A4%A9%E5%92%96%E5%95%A1%E5%BA%A7logo%2Epng.html -->
 
 活动LOGO | 科学世纪的露天咖啡座
 

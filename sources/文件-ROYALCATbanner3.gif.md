@@ -1,6 +1,6 @@
 # 文件:ROYALCATbanner3.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3AROYALCATbanner3%2Egif.html -->
+<!-- source html: file/9/92/ns6%3AROYALCATbanner3%2Egif.html -->
 
 ROYALCAT | 社团LOGO
 

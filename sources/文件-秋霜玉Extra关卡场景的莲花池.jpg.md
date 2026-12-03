@@ -1,6 +1,6 @@
 # 文件:秋霜玉Extra关卡场景的莲花池.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\72\ns6%3A%E7%A7%8B%E9%9C%9C%E7%8E%89Extra%E5%85%B3%E5%8D%A1%E5%9C%BA%E6%99%AF%E7%9A%84%E8%8E%B2%E8%8A%B1%E6%B1%A0%2Ejpg.html -->
+<!-- source html: file/7/72/ns6%3A%E7%A7%8B%E9%9C%9C%E7%8E%89Extra%E5%85%B3%E5%8D%A1%E5%9C%BA%E6%99%AF%E7%9A%84%E8%8E%B2%E8%8A%B1%E6%B1%A0%2Ejpg.html -->
 
 博丽灵梦
 

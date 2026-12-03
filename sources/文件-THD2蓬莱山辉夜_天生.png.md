@@ -1,6 +1,6 @@
 # 文件:THD2蓬莱山辉夜_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c9\ns6%3ATHD2%E8%93%AC%E8%8E%B1%E5%B1%B1%E8%BE%89%E5%A4%9C_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/c/c9/ns6%3ATHD2%E8%93%AC%E8%8E%B1%E5%B1%B1%E8%BE%89%E5%A4%9C_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

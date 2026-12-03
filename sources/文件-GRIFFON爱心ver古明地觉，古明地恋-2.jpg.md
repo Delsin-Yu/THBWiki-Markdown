@@ -1,6 +1,6 @@
 # 文件:GRIFFON爱心ver古明地觉，古明地恋-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\67\ns6%3AGRIFFON%E7%88%B1%E5%BF%83ver%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89%EF%BC%8C%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-2%2Ejpg.html -->
+<!-- source html: file/6/67/ns6%3AGRIFFON%E7%88%B1%E5%BF%83ver%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89%EF%BC%8C%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-2%2Ejpg.html -->
 
 GRIFFON | 古明地恋 | 古明地觉 | 模型预览图片
 

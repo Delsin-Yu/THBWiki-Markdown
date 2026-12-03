@@ -1,6 +1,6 @@
 # 文件:东方兽王园ebg05.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b5\ns6%3A%E4%B8%9C%E6%96%B9%E5%85%BD%E7%8E%8B%E5%9B%ADebg05%2Ejpg.html -->
+<!-- source html: file/b/b5/ns6%3A%E4%B8%9C%E6%96%B9%E5%85%BD%E7%8E%8B%E5%9B%ADebg05%2Ejpg.html -->
 
 东方兽王园结局图
 

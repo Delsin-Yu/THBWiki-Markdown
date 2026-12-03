@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色茨木华扇-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b8\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87-2%2Ejpg.html -->
+<!-- source html: file/b/b8/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87-2%2Ejpg.html -->
 
 Ques_Q | 模型预览图片 | 茨木华扇
 

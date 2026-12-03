@@ -1,6 +1,6 @@
 # 文件:永夜抄辉夜SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1d\ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E8%BE%89%E5%A4%9CSC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/1/1d/ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E8%BE%89%E5%A4%9CSC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方永夜抄
 

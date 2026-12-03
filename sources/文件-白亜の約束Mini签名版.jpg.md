@@ -1,6 +1,6 @@
 # 文件:白亜の約束Mini签名版.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3A%E7%99%BD%E4%BA%9C%E3%81%AE%E7%B4%84%E6%9D%9FMini%E7%AD%BE%E5%90%8D%E7%89%88%2Ejpg.html -->
+<!-- source html: file/5/53/ns6%3A%E7%99%BD%E4%BA%9C%E3%81%AE%E7%B4%84%E6%9D%9FMini%E7%AD%BE%E5%90%8D%E7%89%88%2Ejpg.html -->
 
 アトキンソン | 特典图片
 

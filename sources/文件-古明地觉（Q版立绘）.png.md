@@ -1,6 +1,6 @@
 # 文件:古明地觉（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4e\ns6%3A%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/4/4e/ns6%3A%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

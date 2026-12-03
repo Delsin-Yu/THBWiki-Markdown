@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/露米娅
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\f\fc\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E9%9C%B2%E7%B1%B3%E5%A8%85.html -->
+<!-- source html: main/f/fc/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E9%9C%B2%E7%B1%B3%E5%A8%85.html -->
 
 AvalonStudioOfficial
 
@@ -710,24 +710,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2木盾.png.md) [](./文件-THD2四叶草.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2爱人卡.png.md) [](./文件-THD2好人卡.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2博丽供奉箱.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2念缚灵的船勾.png.md) [](./文件-THD2龙星.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2恶魔的乳牙.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2花毒的连衣裙.png.md) [](./文件-THD2花之领主阳伞.png.md) [](./文件-THD2真澄之镜.png.md) [](./文件-THD2火凤凰之翼.png.md) [](./文件-THD2月兔粉碎巨刃.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2魔人经卷.png.md)
+
 ```
 
 

@@ -1,6 +1,6 @@
 # 文件:超东方LIVE舞台LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9b\ns6%3A%E8%B6%85%E4%B8%9C%E6%96%B9LIVE%E8%88%9E%E5%8F%B0LOGO%2Ejpg.html -->
+<!-- source html: file/9/9b/ns6%3A%E8%B6%85%E4%B8%9C%E6%96%B9LIVE%E8%88%9E%E5%8F%B0LOGO%2Ejpg.html -->
 
 niconico超会议 | 博丽神社崇敬会 | 活动LOGO | 超东方LIVE舞台
 

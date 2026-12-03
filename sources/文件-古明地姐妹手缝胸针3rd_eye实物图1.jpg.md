@@ -1,6 +1,6 @@
 # 文件:古明地姐妹手缝胸针3rd_eye实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b2\ns6%3A%E5%8F%A4%E6%98%8E%E5%9C%B0%E5%A7%90%E5%A6%B9%E6%89%8B%E7%BC%9D%E8%83%B8%E9%92%883rd_eye%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/b/b2/ns6%3A%E5%8F%A4%E6%98%8E%E5%9C%B0%E5%A7%90%E5%A6%B9%E6%89%8B%E7%BC%9D%E8%83%B8%E9%92%883rd_eye%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 异想少女秘语集
 

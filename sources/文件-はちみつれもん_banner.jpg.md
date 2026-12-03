@@ -1,6 +1,6 @@
 # 文件:はちみつれもん_banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3A%E3%81%AF%E3%81%A1%E3%81%BF%E3%81%A4%E3%82%8C%E3%82%82%E3%82%93_banner%2Ejpg.html -->
+<!-- source html: file/9/92/ns6%3A%E3%81%AF%E3%81%A1%E3%81%BF%E3%81%A4%E3%82%8C%E3%82%82%E3%82%93_banner%2Ejpg.html -->
 
 はちみつれもん | 社团LOGO
 

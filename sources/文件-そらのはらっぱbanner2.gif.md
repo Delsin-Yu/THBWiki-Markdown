@@ -1,6 +1,6 @@
 # 文件:そらのはらっぱbanner2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5d\ns6%3A%E3%81%9D%E3%82%89%E3%81%AE%E3%81%AF%E3%82%89%E3%81%A3%E3%81%B1banner2%2Egif.html -->
+<!-- source html: file/5/5d/ns6%3A%E3%81%9D%E3%82%89%E3%81%AE%E3%81%AF%E3%82%89%E3%81%A3%E3%81%B1banner2%2Egif.html -->
 
 そらのはらっぱ | 社团LOGO
 

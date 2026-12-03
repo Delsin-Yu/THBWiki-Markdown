@@ -1,6 +1,6 @@
 # 文件:七宝万华（N站视频）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9b\ns6%3A%E4%B8%83%E5%AE%9D%E4%B8%87%E5%8D%8E%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/9/9b/ns6%3A%E4%B8%83%E5%AE%9D%E4%B8%87%E5%8D%8E%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
 
 七宝万华 | 東方宝天京制作委员会
 

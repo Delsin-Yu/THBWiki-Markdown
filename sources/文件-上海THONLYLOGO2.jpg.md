@@ -1,6 +1,6 @@
 # 文件:上海THONLYLOGO2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3A%E4%B8%8A%E6%B5%B7THONLYLOGO2%2Ejpg.html -->
+<!-- source html: file/3/38/ns6%3A%E4%B8%8A%E6%B5%B7THONLYLOGO2%2Ejpg.html -->
 
 上海THONLY | 活动LOGO
 

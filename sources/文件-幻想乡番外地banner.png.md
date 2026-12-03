@@ -1,11 +1,12 @@
 # 文件:幻想乡番外地banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\55\ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%A1%E7%95%AA%E5%A4%96%E5%9C%B0banner%2Epng.html -->
+<!-- source html: file/5/55/ns6%3A%E5%B9%BB%E6%83%B3%E4%B9%A1%E7%95%AA%E5%A4%96%E5%9C%B0banner%2Epng.html -->
 
 幻想乡番外地
 
 ```
 源地址：[[1]](http://toybox-adv.com/bangaichi/banner.png)
+
 ```
 
 

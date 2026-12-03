@@ -1,6 +1,6 @@
 # 信取Pica
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\d2\ns0%3A%E4%BF%A1%E5%8F%96Pica.html -->
+<!-- source html: main/d/d2/ns0%3A%E4%BF%A1%E5%8F%96Pica.html -->
 
 二次同人角色
 

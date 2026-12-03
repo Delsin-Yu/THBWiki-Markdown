@@ -1,6 +1,6 @@
 # 歌词:Shanghai_Eliminator
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\44\ns512%3AShanghai_Eliminator.html -->
+<!-- source html: main/4/44/ns512%3AShanghai_Eliminator.html -->
 
 Kissing_the_Mirror | 使用了翻译表的页面 | 歌词 | 没有翻译的歌词 | 英文歌词
 

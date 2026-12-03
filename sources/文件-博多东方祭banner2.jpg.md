@@ -1,11 +1,12 @@
 # 文件:博多东方祭banner2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\27\ns6%3A%E5%8D%9A%E5%A4%9A%E4%B8%9C%E6%96%B9%E7%A5%ADbanner2%2Ejpg.html -->
+<!-- source html: file/2/27/ns6%3A%E5%8D%9A%E5%A4%9A%E4%B8%9C%E6%96%B9%E7%A5%ADbanner2%2Ejpg.html -->
 
 博多东方祭 | 活动Banner
 
 ```
 源地址：[[1]](http://www8.atpages.jp/hakatatohosai/bnr_02.jpg)
+
 ```
 
 

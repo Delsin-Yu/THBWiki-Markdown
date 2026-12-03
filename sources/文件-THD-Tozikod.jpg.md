@@ -1,6 +1,6 @@
 # 文件:THD-Tozikod.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ed\ns6%3ATHD-Tozikod%2Ejpg.html -->
+<!-- source html: file/e/ed/ns6%3ATHD-Tozikod%2Ejpg.html -->
 
 东方DOTS制作组
 

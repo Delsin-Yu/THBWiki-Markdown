@@ -1,6 +1,6 @@
 # 文件:公式站music.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c9\ns6%3A%E5%85%AC%E5%BC%8F%E7%AB%99music%2Egif.html -->
+<!-- source html: file/c/c9/ns6%3A%E5%85%AC%E5%BC%8F%E7%AB%99music%2Egif.html -->
 
 幻乐团官网
 

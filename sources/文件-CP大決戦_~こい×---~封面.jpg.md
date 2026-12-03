@@ -1,6 +1,6 @@
 # 文件:CP大決戦_~こい×???~封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3ACP%E5%A4%A7%E6%B1%BA%E6%88%A6_%7E%E3%81%93%E3%81%84%C3%97%3F%3F%3F%7E%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/b/b6/ns6%3ACP%E5%A4%A7%E6%B1%BA%E6%88%A6_%7E%E3%81%93%E3%81%84%C3%97%3F%3F%3F%7E%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 じゃんだらりん。 | 同人志封面 | 封面图片
 

@@ -1,6 +1,6 @@
 # 文件:thd2华扇3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e9\ns6%3Athd2%E5%8D%8E%E6%89%873%2Epng.html -->
+<!-- source html: file/e/e9/ns6%3Athd2%E5%8D%8E%E6%89%873%2Epng.html -->
 
 东方DOTS玩家社群
 

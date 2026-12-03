@@ -1,6 +1,6 @@
 # 文件:未知之花魅知之旅disc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b5\ns6%3A%E6%9C%AA%E7%9F%A5%E4%B9%8B%E8%8A%B1%E9%AD%85%E7%9F%A5%E4%B9%8B%E6%97%85disc%2Ejpg.html -->
+<!-- source html: file/b/b5/ns6%3A%E6%9C%AA%E7%9F%A5%E4%B9%8B%E8%8A%B1%E9%AD%85%E7%9F%A5%E4%B9%8B%E6%97%85disc%2Ejpg.html -->
 
 官方CD光盘扫图 | 未知之花_魅知之旅
 

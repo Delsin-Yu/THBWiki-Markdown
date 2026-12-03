@@ -1,6 +1,6 @@
 # 文件:王贵人也（N站视频）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6b\ns6%3A%E7%8E%8B%E8%B4%B5%E4%BA%BA%E4%B9%9F%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/6/6b/ns6%3A%E7%8E%8B%E8%B4%B5%E4%BA%BA%E4%B9%9F%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
 
 王贵人也
 

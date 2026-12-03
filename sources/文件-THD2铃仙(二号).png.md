@@ -1,6 +1,6 @@
 # 文件:THD2铃仙(二号).png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ca\ns6%3ATHD2%E9%93%83%E4%BB%99%28%E4%BA%8C%E5%8F%B7%29%2Epng.html -->
+<!-- source html: file/c/ca/ns6%3ATHD2%E9%93%83%E4%BB%99%28%E4%BA%8C%E5%8F%B7%29%2Epng.html -->
 
 东方DOTS玩家社群
 

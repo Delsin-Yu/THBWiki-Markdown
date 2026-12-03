@@ -1,6 +1,6 @@
 # 文件:北京THONLY1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\91\ns6%3A%E5%8C%97%E4%BA%ACTHONLY1%2Ejpg.html -->
+<!-- source html: file/9/91/ns6%3A%E5%8C%97%E4%BA%ACTHONLY1%2Ejpg.html -->
 
 京华万象展
 

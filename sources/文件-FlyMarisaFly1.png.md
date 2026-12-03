@@ -1,6 +1,6 @@
 # 文件:FlyMarisaFly1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3AFlyMarisaFly1%2Epng.html -->
+<!-- source html: file/9/92/ns6%3AFlyMarisaFly1%2Epng.html -->
 
 2D_Emotion
 

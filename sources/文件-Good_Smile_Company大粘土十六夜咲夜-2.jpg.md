@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土十六夜咲夜-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\05\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
+<!-- source html: file/0/05/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
 
 Good_Smile_Company | 十六夜咲夜 | 模型预览图片
 

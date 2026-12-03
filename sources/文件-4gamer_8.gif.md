@@ -1,6 +1,6 @@
 # 文件:4gamer_8.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a1\ns6%3A4gamer_8%2Egif.html -->
+<!-- source html: file/a/a1/ns6%3A4gamer_8%2Egif.html -->
 
 东方灵异传
 

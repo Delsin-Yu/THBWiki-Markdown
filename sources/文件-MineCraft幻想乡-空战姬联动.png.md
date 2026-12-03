@@ -1,6 +1,6 @@
 # 文件:MineCraft幻想乡-空战姬联动.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\29\ns6%3AMineCraft%E5%B9%BB%E6%83%B3%E4%B9%A1-%E7%A9%BA%E6%88%98%E5%A7%AC%E8%81%94%E5%8A%A8%2Epng.html -->
+<!-- source html: file/2/29/ns6%3AMineCraft%E5%B9%BB%E6%83%B3%E4%B9%A1-%E7%A9%BA%E6%88%98%E5%A7%AC%E8%81%94%E5%8A%A8%2Epng.html -->
 
 MineCraft幻想乡
 

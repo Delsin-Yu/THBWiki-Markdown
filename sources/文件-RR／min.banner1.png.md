@@ -1,6 +1,6 @@
 # 文件:RR／min.banner1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3ARR%EF%BC%8Fmin%2Ebanner1%2Epng.html -->
+<!-- source html: file/b/b6/ns6%3ARR%EF%BC%8Fmin%2Ebanner1%2Epng.html -->
 
 RR／min. | 社团LOGO
 

@@ -1,6 +1,6 @@
 # 文件:东方Practice2022-2插画.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6e\ns6%3A%E4%B8%9C%E6%96%B9Practice2022-2%E6%8F%92%E7%94%BB%2Epng.html -->
+<!-- source html: file/6/6e/ns6%3A%E4%B8%9C%E6%96%B9Practice2022-2%E6%8F%92%E7%94%BB%2Epng.html -->
 
 东方Practice
 

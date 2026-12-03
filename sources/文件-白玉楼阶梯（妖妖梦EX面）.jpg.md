@@ -1,6 +1,6 @@
 # 文件:白玉楼阶梯（妖妖梦EX面）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\23\ns6%3A%E7%99%BD%E7%8E%89%E6%A5%BC%E9%98%B6%E6%A2%AF%EF%BC%88%E5%A6%96%E5%A6%96%E6%A2%A6EX%E9%9D%A2%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/2/23/ns6%3A%E7%99%BD%E7%8E%89%E6%A5%BC%E9%98%B6%E6%A2%AF%EF%BC%88%E5%A6%96%E5%A6%96%E6%A2%A6EX%E9%9D%A2%EF%BC%89%2Ejpg.html -->
 
 东方妖妖梦 | 冥界
 

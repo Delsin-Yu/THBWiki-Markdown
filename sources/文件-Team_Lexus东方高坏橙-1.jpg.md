@@ -1,6 +1,6 @@
 # 文件:Team_Lexus东方高坏橙-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8b\ns6%3ATeam_Lexus%E4%B8%9C%E6%96%B9%E9%AB%98%E5%9D%8F%E6%A9%99-1%2Ejpg.html -->
+<!-- source html: file/8/8b/ns6%3ATeam_Lexus%E4%B8%9C%E6%96%B9%E9%AB%98%E5%9D%8F%E6%A9%99-1%2Ejpg.html -->
 
 Team_Lexus | 模型预览图片 | 橙
 

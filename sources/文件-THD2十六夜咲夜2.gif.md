@@ -1,6 +1,6 @@
 # 文件:THD2十六夜咲夜2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d0\ns6%3ATHD2%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C2%2Egif.html -->
+<!-- source html: file/d/d0/ns6%3ATHD2%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C2%2Egif.html -->
 
 THD2
 

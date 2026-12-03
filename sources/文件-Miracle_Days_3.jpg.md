@@ -1,11 +1,12 @@
 # 文件:Miracle_Days_3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\27\ns6%3AMiracle_Days_3%2Ejpg.html -->
+<!-- source html: file/2/27/ns6%3AMiracle_Days_3%2Ejpg.html -->
 
 Miracle_Days
 
 ```
 Illustration by エビゾメ（SYS-LILA[[1]](http://www.pixiv.net/member.php?id=9779)） 源地址：[[2]](http://gensami.com/hp_sozai/image/3/top_miradei3.jpg)
+
 ```
 
 

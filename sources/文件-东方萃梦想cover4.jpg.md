@@ -1,6 +1,6 @@
 # 文件:东方萃梦想cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\21\ns6%3A%E4%B8%9C%E6%96%B9%E8%90%83%E6%A2%A6%E6%83%B3cover4%2Ejpg.html -->
+<!-- source html: file/2/21/ns6%3A%E4%B8%9C%E6%96%B9%E8%90%83%E6%A2%A6%E6%83%B3cover4%2Ejpg.html -->
 
 东方萃梦想 | 官方游戏光盘扫图
 

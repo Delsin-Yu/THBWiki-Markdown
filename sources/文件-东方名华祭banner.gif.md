@@ -1,6 +1,6 @@
 # 文件:东方名华祭banner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\74\ns6%3A%E4%B8%9C%E6%96%B9%E5%90%8D%E5%8D%8E%E7%A5%ADbanner%2Egif.html -->
+<!-- source html: file/7/74/ns6%3A%E4%B8%9C%E6%96%B9%E5%90%8D%E5%8D%8E%E7%A5%ADbanner%2Egif.html -->
 
 东方名华祭
 

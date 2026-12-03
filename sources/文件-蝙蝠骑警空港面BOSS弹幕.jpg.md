@@ -1,6 +1,6 @@
 # 文件:蝙蝠骑警空港面BOSS弹幕.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\59\ns6%3A%E8%9D%99%E8%9D%A0%E9%AA%91%E8%AD%A6%E7%A9%BA%E6%B8%AF%E9%9D%A2BOSS%E5%BC%B9%E5%B9%95%2Ejpg.html -->
+<!-- source html: file/5/59/ns6%3A%E8%9D%99%E8%9D%A0%E9%AA%91%E8%AD%A6%E7%A9%BA%E6%B8%AF%E9%9D%A2BOSS%E5%BC%B9%E5%B9%95%2Ejpg.html -->
 
 藤原妹红
 

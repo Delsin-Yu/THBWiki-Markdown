@@ -1,6 +1,6 @@
 # 文件:THD2红美铃2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\df\ns6%3ATHD2%E7%BA%A2%E7%BE%8E%E9%93%832%2Epng.html -->
+<!-- source html: file/d/df/ns6%3ATHD2%E7%BA%A2%E7%BE%8E%E9%93%832%2Epng.html -->
 
 东方DOTS玩家社群
 

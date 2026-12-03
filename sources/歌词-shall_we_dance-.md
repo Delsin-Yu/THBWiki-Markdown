@@ -1,6 +1,6 @@
 # 歌词:shall_we_dance?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\47\ns512%3Ashall_we_dance%3F.html -->
+<!-- source html: main/4/47/ns512%3Ashall_we_dance%3F.html -->
 
 Liz_Triangle | 使用了翻译表的页面 | 含有受损文件链接的页面 | 日文歌词 | 有翻译的歌词 | 歌词 | 英文歌词
 

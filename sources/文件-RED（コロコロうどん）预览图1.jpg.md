@@ -1,6 +1,6 @@
 # 文件:RED（コロコロうどん）预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e7\ns6%3ARED%EF%BC%88%E3%82%B3%E3%83%AD%E3%82%B3%E3%83%AD%E3%81%86%E3%81%A9%E3%82%93%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/e7/ns6%3ARED%EF%BC%88%E3%82%B3%E3%83%AD%E3%82%B3%E3%83%AD%E3%81%86%E3%81%A9%E3%82%93%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 コロコロうどん | 同人志预览图片
 

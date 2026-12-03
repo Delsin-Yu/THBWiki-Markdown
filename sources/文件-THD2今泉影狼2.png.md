@@ -1,6 +1,6 @@
 # 文件:THD2今泉影狼2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ec\ns6%3ATHD2%E4%BB%8A%E6%B3%89%E5%BD%B1%E7%8B%BC2%2Epng.html -->
+<!-- source html: file/e/ec/ns6%3ATHD2%E4%BB%8A%E6%B3%89%E5%BD%B1%E7%8B%BC2%2Epng.html -->
 
 东方DOTS玩家社群
 

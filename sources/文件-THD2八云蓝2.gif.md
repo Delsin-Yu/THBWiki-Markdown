@@ -1,6 +1,6 @@
 # 文件:THD2八云蓝2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d7\ns6%3ATHD2%E5%85%AB%E4%BA%91%E8%93%9D2%2Egif.html -->
+<!-- source html: file/d/d7/ns6%3ATHD2%E5%85%AB%E4%BA%91%E8%93%9D2%2Egif.html -->
 
 AvalonStudioOfficial
 

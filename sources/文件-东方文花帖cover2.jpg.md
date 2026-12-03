@@ -1,6 +1,6 @@
 # 文件:东方文花帖cover2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8a\ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96cover2%2Ejpg.html -->
+<!-- source html: file/8/8a/ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96cover2%2Ejpg.html -->
 
 东方文花帖 | 官方游戏光盘扫图 | 官方游戏光盘说明书
 

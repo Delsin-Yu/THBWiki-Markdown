@@ -1,6 +1,6 @@
 # 文件:TouhouTech_6_Mexico_City宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cb\ns6%3ATouhouTech_6_Mexico_City%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/c/cb/ns6%3ATouhouTech_6_Mexico_City%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 TouhouTech
 

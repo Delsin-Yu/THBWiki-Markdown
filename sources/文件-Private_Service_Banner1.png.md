@@ -1,6 +1,6 @@
 # 文件:Private_Service_Banner1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3f\ns6%3APrivate_Service_Banner1%2Epng.html -->
+<!-- source html: file/3/3f/ns6%3APrivate_Service_Banner1%2Epng.html -->
 
 PrivateService | 活动Banner
 

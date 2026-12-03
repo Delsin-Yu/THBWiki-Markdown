@@ -1,6 +1,6 @@
 # 文件:秘封BL泡泡糖.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\84\ns6%3A%E7%A7%98%E5%B0%81BL%E6%B3%A1%E6%B3%A1%E7%B3%96%2Ejpg.html -->
+<!-- source html: file/8/84/ns6%3A%E7%A7%98%E5%B0%81BL%E6%B3%A1%E6%B3%A1%E7%B3%96%2Ejpg.html -->
 
 ぜのさいど | 特典图片
 

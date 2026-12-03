@@ -1,6 +1,6 @@
 # 文件:THD2东风谷早苗.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3ATHD2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97%2Epng.html -->
+<!-- source html: file/9/92/ns6%3ATHD2%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97%2Epng.html -->
 
 THD2
 

@@ -1,6 +1,6 @@
 # 文件:暗黑能乐集心绮楼booklet4-5.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4f\ns6%3A%E6%9A%97%E9%BB%91%E8%83%BD%E4%B9%90%E9%9B%86%E5%BF%83%E7%BB%AE%E6%A5%BCbooklet4-5%2Ejpg.html -->
+<!-- source html: file/4/4f/ns6%3A%E6%9A%97%E9%BB%91%E8%83%BD%E4%B9%90%E9%9B%86%E5%BF%83%E7%BB%AE%E6%A5%BCbooklet4-5%2Ejpg.html -->
 
 官方CD光盘扫图 | 暗黑能乐集心绮楼
 

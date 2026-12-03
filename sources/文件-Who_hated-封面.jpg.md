@@ -1,6 +1,6 @@
 # 文件:Who_hated?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7b\ns6%3AWho_hated%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/7/7b/ns6%3AWho_hated%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 MORATORIUM | 专辑封面 | 封面图片
 

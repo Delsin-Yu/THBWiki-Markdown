@@ -1,6 +1,6 @@
 # 文件:东方久远境Banner5.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\60\ns6%3A%E4%B8%9C%E6%96%B9%E4%B9%85%E8%BF%9C%E5%A2%83Banner5%2Epng.html -->
+<!-- source html: file/6/60/ns6%3A%E4%B8%9C%E6%96%B9%E4%B9%85%E8%BF%9C%E5%A2%83Banner5%2Epng.html -->
 
 东方久远境 | 活动Banner
 

@@ -1,6 +1,6 @@
 # 文件:东方深秘录booklet23.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\42\ns6%3A%E4%B8%9C%E6%96%B9%E6%B7%B1%E7%A7%98%E5%BD%95booklet23%2Ejpg.html -->
+<!-- source html: file/4/42/ns6%3A%E4%B8%9C%E6%96%B9%E6%B7%B1%E7%A7%98%E5%BD%95booklet23%2Ejpg.html -->
 
 东方深秘录 | 官方游戏光盘扫图
 

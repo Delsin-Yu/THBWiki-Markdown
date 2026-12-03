@@ -1,6 +1,6 @@
 # 文件:重庆THO3LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\45\ns6%3A%E9%87%8D%E5%BA%86THO3LOGO%2Ejpg.html -->
+<!-- source html: file/4/45/ns6%3A%E9%87%8D%E5%BA%86THO3LOGO%2Ejpg.html -->
 
 活动LOGO | 雾之异变
 

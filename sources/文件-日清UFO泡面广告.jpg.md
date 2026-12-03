@@ -1,6 +1,6 @@
 # 文件:日清UFO泡面广告.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\72\ns6%3A%E6%97%A5%E6%B8%85UFO%E6%B3%A1%E9%9D%A2%E5%B9%BF%E5%91%8A%2Ejpg.html -->
+<!-- source html: file/7/72/ns6%3A%E6%97%A5%E6%B8%85UFO%E6%B3%A1%E9%9D%A2%E5%B9%BF%E5%91%8A%2Ejpg.html -->
 
 八云紫
 

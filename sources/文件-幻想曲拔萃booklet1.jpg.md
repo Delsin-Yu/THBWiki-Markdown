@@ -1,6 +1,6 @@
 # 文件:幻想曲拔萃booklet1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bc\ns6%3A%E5%B9%BB%E6%83%B3%E6%9B%B2%E6%8B%94%E8%90%83booklet1%2Ejpg.html -->
+<!-- source html: file/b/bc/ns6%3A%E5%B9%BB%E6%83%B3%E6%9B%B2%E6%8B%94%E8%90%83booklet1%2Ejpg.html -->
 
 官方CD光盘扫图 | 幻想曲拔萃
 

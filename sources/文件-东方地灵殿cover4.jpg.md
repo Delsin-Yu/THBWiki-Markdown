@@ -1,6 +1,6 @@
 # 文件:东方地灵殿cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dc\ns6%3A%E4%B8%9C%E6%96%B9%E5%9C%B0%E7%81%B5%E6%AE%BFcover4%2Ejpg.html -->
+<!-- source html: file/d/dc/ns6%3A%E4%B8%9C%E6%96%B9%E5%9C%B0%E7%81%B5%E6%AE%BFcover4%2Ejpg.html -->
 
 东方地灵殿 | 官方游戏光盘扫图
 

@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company_LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\74\ns6%3AGood_Smile_Company_LOGO%2Epng.html -->
+<!-- source html: file/7/74/ns6%3AGood_Smile_Company_LOGO%2Epng.html -->
 
 企业LOGO
 

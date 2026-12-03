@@ -1,6 +1,6 @@
 # 文件:La_Niña_Pasa预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ed\ns6%3ALa_Ni%C3%B1a_Pasa%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/e/ed/ns6%3ALa_Ni%C3%B1a_Pasa%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 すずだんご | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:全人类的天乐录side1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b1\ns6%3A%E5%85%A8%E4%BA%BA%E7%B1%BB%E7%9A%84%E5%A4%A9%E4%B9%90%E5%BD%95side1%2Epng.html -->
+<!-- source html: file/b/b1/ns6%3A%E5%85%A8%E4%BA%BA%E7%B1%BB%E7%9A%84%E5%A4%A9%E4%B9%90%E5%BD%95side1%2Epng.html -->
 
 全人类的天乐录 | 官方CD光盘扫图
 

@@ -1,6 +1,6 @@
 # 文件:THD2依神紫苑天生技能.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ca\ns6%3ATHD2%E4%BE%9D%E7%A5%9E%E7%B4%AB%E8%8B%91%E5%A4%A9%E7%94%9F%E6%8A%80%E8%83%BD%2Epng.html -->
+<!-- source html: file/c/ca/ns6%3ATHD2%E4%BE%9D%E7%A5%9E%E7%B4%AB%E8%8B%91%E5%A4%A9%E7%94%9F%E6%8A%80%E8%83%BD%2Epng.html -->
 
 东方DOTS玩家社群
 

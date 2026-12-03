@@ -1,6 +1,6 @@
 # 文件:黄媛祸（N站视频）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\88\ns6%3A%E9%BB%84%E5%AA%9B%E7%A5%B8%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/8/88/ns6%3A%E9%BB%84%E5%AA%9B%E7%A5%B8%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
 
 東方宝天京制作委员会 | 黄妃己
 

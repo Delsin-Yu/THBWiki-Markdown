@@ -1,6 +1,6 @@
 # 文件:THD2爱莲2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3ATHD2%E7%88%B1%E8%8E%B22%2Epng.html -->
+<!-- source html: file/3/32/ns6%3ATHD2%E7%88%B1%E8%8E%B22%2Epng.html -->
 
 东方DOTS玩家社群
 

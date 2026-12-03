@@ -1,6 +1,6 @@
 # 文件:希恩招式南斗狱屠拳（AC北斗神拳）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8d\ns6%3A%E5%B8%8C%E6%81%A9%E6%8B%9B%E5%BC%8F%E5%8D%97%E6%96%97%E7%8B%B1%E5%B1%A0%E6%8B%B3%EF%BC%88AC%E5%8C%97%E6%96%97%E7%A5%9E%E6%8B%B3%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/8/8d/ns6%3A%E5%B8%8C%E6%81%A9%E6%8B%9B%E5%BC%8F%E5%8D%97%E6%96%97%E7%8B%B1%E5%B1%A0%E6%8B%B3%EF%BC%88AC%E5%8C%97%E6%96%97%E7%A5%9E%E6%8B%B3%EF%BC%89%2Ejpg.html -->
 
 红美铃
 

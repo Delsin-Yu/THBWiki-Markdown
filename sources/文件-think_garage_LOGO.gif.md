@@ -1,6 +1,6 @@
 # 文件:think_garage_LOGO.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\98\ns6%3Athink_garage_LOGO%2Egif.html -->
+<!-- source html: file/9/98/ns6%3Athink_garage_LOGO%2Egif.html -->
 
 think_garage | 企业LOGO
 

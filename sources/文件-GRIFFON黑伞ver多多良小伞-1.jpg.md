@@ -1,6 +1,6 @@
 # 文件:GRIFFON黑伞ver多多良小伞-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3AGRIFFON%E9%BB%91%E4%BC%9Ever%E5%A4%9A%E5%A4%9A%E8%89%AF%E5%B0%8F%E4%BC%9E-1%2Ejpg.html -->
+<!-- source html: file/9/92/ns6%3AGRIFFON%E9%BB%91%E4%BC%9Ever%E5%A4%9A%E5%A4%9A%E8%89%AF%E5%B0%8F%E4%BC%9E-1%2Ejpg.html -->
 
 GRIFFON | 多多良小伞 | 模型预览图片
 

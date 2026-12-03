@@ -1,6 +1,6 @@
 # 文件:THD2蓬莱山辉夜2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\05\ns6%3ATHD2%E8%93%AC%E8%8E%B1%E5%B1%B1%E8%BE%89%E5%A4%9C2%2Egif.html -->
+<!-- source html: file/0/05/ns6%3ATHD2%E8%93%AC%E8%8E%B1%E5%B1%B1%E8%BE%89%E5%A4%9C2%2Egif.html -->
 
 THD2
 

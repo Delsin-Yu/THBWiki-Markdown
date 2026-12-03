@@ -1,6 +1,6 @@
 # 文件:THD-Renkow.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d8\ns6%3ATHD-Renkow%2Ejpg.html -->
+<!-- source html: file/d/d8/ns6%3ATHD-Renkow%2Ejpg.html -->
 
 东方DOTS制作组
 

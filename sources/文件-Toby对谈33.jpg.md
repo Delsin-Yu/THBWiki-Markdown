@@ -1,12 +1,8 @@
 # 文件:Toby对谈33.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c5\ns6%3AToby%E5%AF%B9%E8%B0%8833%2Ejpg.html -->
+<!-- source html: file/c/c5/ns6%3AToby%E5%AF%B9%E8%B0%8833%2Ejpg.html -->
 
 Toby对谈 | ZUN
-
-
-
-
 
 
 ---

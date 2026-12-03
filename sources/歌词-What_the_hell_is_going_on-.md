@@ -1,6 +1,6 @@
 # 歌词:What_the_hell_is_going_on?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\c\c2\ns512%3AWhat_the_hell_is_going_on%3F.html -->
+<!-- source html: main/c/c2/ns512%3AWhat_the_hell_is_going_on%3F.html -->
 
 GET_IN_THE_RING | 使用了翻译表的页面 | 有翻译的歌词 | 歌词 | 英文歌词
 

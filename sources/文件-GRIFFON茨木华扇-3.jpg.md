@@ -1,6 +1,6 @@
 # 文件:GRIFFON茨木华扇-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cc\ns6%3AGRIFFON%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87-3%2Ejpg.html -->
+<!-- source html: file/c/cc/ns6%3AGRIFFON%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87-3%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 茨木华扇
 

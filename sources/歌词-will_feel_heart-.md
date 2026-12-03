@@ -1,6 +1,6 @@
 # 歌词:will_feel_heart?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\9e\ns512%3Awill_feel_heart%3F.html -->
+<!-- source html: main/9/9e/ns512%3Awill_feel_heart%3F.html -->
 
 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 石鹸屋
 

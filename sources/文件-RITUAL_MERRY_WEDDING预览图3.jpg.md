@@ -1,6 +1,6 @@
 # 文件:RITUAL_MERRY_WEDDING预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\95\ns6%3ARITUAL_MERRY_WEDDING%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/9/95/ns6%3ARITUAL_MERRY_WEDDING%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 マグロ一本釣り | 同人志预览图片
 
@@ -8,6 +8,7 @@
 ## 摘要
 ```
 源地址：[蜜瓜](https://melonbooks.akamaized.net/user_data/packages/resize_image.php?image=212001398691c.jpg)
+
 ```
 
 

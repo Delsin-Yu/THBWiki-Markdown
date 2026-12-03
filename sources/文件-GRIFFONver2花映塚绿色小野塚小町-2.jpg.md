@@ -1,6 +1,6 @@
 # 文件:GRIFFONver2花映塚绿色小野塚小町-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\78\ns6%3AGRIFFONver2%E8%8A%B1%E6%98%A0%E5%A1%9A%E7%BB%BF%E8%89%B2%E5%B0%8F%E9%87%8E%E5%A1%9A%E5%B0%8F%E7%94%BA-2%2Ejpg.html -->
+<!-- source html: file/7/78/ns6%3AGRIFFONver2%E8%8A%B1%E6%98%A0%E5%A1%9A%E7%BB%BF%E8%89%B2%E5%B0%8F%E9%87%8E%E5%A1%9A%E5%B0%8F%E7%94%BA-2%2Ejpg.html -->
 
 GRIFFON | 小野塚小町 | 模型预览图片
 

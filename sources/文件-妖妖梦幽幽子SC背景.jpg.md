@@ -1,6 +1,6 @@
 # 文件:妖妖梦幽幽子SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e2\ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6%E5%B9%BD%E5%B9%BD%E5%AD%90SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/e/e2/ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6%E5%B9%BD%E5%B9%BD%E5%AD%90SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方妖妖梦
 

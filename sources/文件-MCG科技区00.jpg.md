@@ -1,6 +1,6 @@
 # 文件:MCG科技区00.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\20\ns6%3AMCG%E7%A7%91%E6%8A%80%E5%8C%BA00%2Ejpg.html -->
+<!-- source html: file/2/20/ns6%3AMCG%E7%A7%91%E6%8A%80%E5%8C%BA00%2Ejpg.html -->
 
 MineCraft幻想乡
 

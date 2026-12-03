@@ -1,6 +1,6 @@
 # 文件:东方大新文LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b0\ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%A7%E6%96%B0%E6%96%87LOGO%2Epng.html -->
+<!-- source html: file/b/b0/ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%A7%E6%96%B0%E6%96%87LOGO%2Epng.html -->
 
 東方冴樂凜 | 活动LOGO
 

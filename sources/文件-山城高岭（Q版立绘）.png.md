@@ -1,6 +1,6 @@
 # 文件:山城高岭（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3A%E5%B1%B1%E5%9F%8E%E9%AB%98%E5%B2%AD%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/e/ef/ns6%3A%E5%B1%B1%E5%9F%8E%E9%AB%98%E5%B2%AD%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

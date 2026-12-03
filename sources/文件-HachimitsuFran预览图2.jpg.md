@@ -1,6 +1,6 @@
 # 文件:HachimitsuFran预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c5\ns6%3AHachimitsuFran%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/c/c5/ns6%3AHachimitsuFran%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 CrerpSucre | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFON圣白莲-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\96\ns6%3AGRIFFON%E5%9C%A3%E7%99%BD%E8%8E%B2-3%2Ejpg.html -->
+<!-- source html: file/9/96/ns6%3AGRIFFON%E5%9C%A3%E7%99%BD%E8%8E%B2-3%2Ejpg.html -->
 
 GRIFFON | 圣白莲 | 模型预览图片
 

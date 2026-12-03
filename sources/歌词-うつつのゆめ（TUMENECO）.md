@@ -1,6 +1,6 @@
 # 歌词:うつつのゆめ（凋叶棕）
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\72\ns512%3A%E3%81%86%E3%81%A4%E3%81%A4%E3%81%AE%E3%82%86%E3%82%81%EF%BC%88%E5%87%8B%E5%8F%B6%E6%A3%95%EF%BC%89.html -->
+<!-- source html: main/7/72/ns512%3A%E3%81%86%E3%81%A4%E3%81%A4%E3%81%AE%E3%82%86%E3%82%81%EF%BC%88%E5%87%8B%E5%8F%B6%E6%A3%95%EF%BC%89.html -->
 
 TUMENECO | 使用了翻译表的页面 | 凋叶棕 | 日文歌词 | 有翻译的歌词 | 歌词
 

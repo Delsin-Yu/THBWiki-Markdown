@@ -1,6 +1,6 @@
 # 文件:THD2姬海棠果_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\77\ns6%3ATHD2%E5%A7%AC%E6%B5%B7%E6%A3%A0%E6%9E%9C_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/7/77/ns6%3ATHD2%E5%A7%AC%E6%B5%B7%E6%A3%A0%E6%9E%9C_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

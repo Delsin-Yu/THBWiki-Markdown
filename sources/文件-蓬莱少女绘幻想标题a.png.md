@@ -1,6 +1,6 @@
 # 文件:蓬莱少女绘幻想标题a.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cd\ns6%3A%E8%93%AC%E8%8E%B1%E5%B0%91%E5%A5%B3%E7%BB%98%E5%B9%BB%E6%83%B3%E6%A0%87%E9%A2%98a%2Epng.html -->
+<!-- source html: file/c/cd/ns6%3A%E8%93%AC%E8%8E%B1%E5%B0%91%E5%A5%B3%E7%BB%98%E5%B9%BB%E6%83%B3%E6%A0%87%E9%A2%98a%2Epng.html -->
 
 幻乐团官网 | 蓬莱少女绘幻想
 

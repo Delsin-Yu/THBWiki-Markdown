@@ -1,6 +1,6 @@
 # 文件:IRODORI.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\73\ns6%3AIRODORI%2Ejpg.html -->
+<!-- source html: file/7/73/ns6%3AIRODORI%2Ejpg.html -->
 
 SEGA
 

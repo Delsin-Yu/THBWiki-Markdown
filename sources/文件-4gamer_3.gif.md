@@ -1,6 +1,6 @@
 # 文件:4gamer_3.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e1\ns6%3A4gamer_3%2Egif.html -->
+<!-- source html: file/e/e1/ns6%3A4gamer_3%2Egif.html -->
 
 东方花映塚
 

@@ -1,6 +1,6 @@
 # 文件:CYTOKINE_banner_2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\88\ns6%3ACYTOKINE_banner_2%2Egif.html -->
+<!-- source html: file/8/88/ns6%3ACYTOKINE_banner_2%2Egif.html -->
 
 CYTOKINE | 社团LOGO
 

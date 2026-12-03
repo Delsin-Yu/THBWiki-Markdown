@@ -1,6 +1,6 @@
 # 文件:嘘つき屋banner2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3A%E5%98%98%E3%81%A4%E3%81%8D%E5%B1%8Bbanner2%2Ejpg.html -->
+<!-- source html: file/b/b6/ns6%3A%E5%98%98%E3%81%A4%E3%81%8D%E5%B1%8Bbanner2%2Ejpg.html -->
 
 嘘つき屋 | 社团LOGO
 

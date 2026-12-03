@@ -1,6 +1,6 @@
 # 幻想科学_～_Doll's_Phantom
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\3f\ns0%3A%E5%B9%BB%E6%83%B3%E7%A7%91%E5%AD%A6_%EF%BD%9E_Doll%27s_Phantom.html -->
+<!-- source html: main/3/3f/ns0%3A%E5%B9%BB%E6%83%B3%E7%A7%91%E5%AD%A6_%EF%BD%9E_Doll%27s_Phantom.html -->
 
 由 ZUN 创作的官方曲目，原名 幻想科学　～ Doll's Phantom
 

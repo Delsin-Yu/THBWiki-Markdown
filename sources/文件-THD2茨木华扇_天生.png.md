@@ -1,6 +1,6 @@
 # 文件:THD2茨木华扇_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\03\ns6%3ATHD2%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/0/03/ns6%3ATHD2%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:頭文字T_T-SELECTION_Vol.08.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\47\ns6%3A%E9%A0%AD%E6%96%87%E5%AD%97T_T-SELECTION_Vol%2E08%2Ejpg.html -->
+<!-- source html: file/4/47/ns6%3A%E9%A0%AD%E6%96%87%E5%AD%97T_T-SELECTION_Vol%2E08%2Ejpg.html -->
 
 Crazy_Beats | 特典图片
 

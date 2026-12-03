@@ -1,6 +1,6 @@
 # 文件:Amateras_Records_10th_Anniversary_BestDL版封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7f\ns6%3AAmateras_Records_10th_Anniversary_BestDL%E7%89%88%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/7/7f/ns6%3AAmateras_Records_10th_Anniversary_BestDL%E7%89%88%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 封面图片 | 没有被使用的封面文件
 

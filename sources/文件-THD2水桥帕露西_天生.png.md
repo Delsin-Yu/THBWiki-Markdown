@@ -1,6 +1,6 @@
 # 文件:THD2水桥帕露西_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4c\ns6%3ATHD2%E6%B0%B4%E6%A1%A5%E5%B8%95%E9%9C%B2%E8%A5%BF_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/4/4c/ns6%3ATHD2%E6%B0%B4%E6%A1%A5%E5%B8%95%E9%9C%B2%E8%A5%BF_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

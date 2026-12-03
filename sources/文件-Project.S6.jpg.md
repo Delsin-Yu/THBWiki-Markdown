@@ -1,6 +1,6 @@
 # 文件:Project.S6.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\27\ns6%3AProject%2ES6%2Ejpg.html -->
+<!-- source html: file/2/27/ns6%3AProject%2ES6%2Ejpg.html -->
 
 Project.S
 

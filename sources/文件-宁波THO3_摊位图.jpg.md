@@ -1,6 +1,6 @@
 # 文件:宁波THO3_摊位图.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\22\ns6%3A%E5%AE%81%E6%B3%A2THO3_%E6%91%8A%E4%BD%8D%E5%9B%BE%2Ejpg.html -->
+<!-- source html: file/2/22/ns6%3A%E5%AE%81%E6%B3%A2THO3_%E6%91%8A%E4%BD%8D%E5%9B%BE%2Ejpg.html -->
 
 甬城秋宴
 

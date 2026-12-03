@@ -1,6 +1,6 @@
 # 歌词:Everlasting（CielArc）
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\64\ns512%3AEverlasting%EF%BC%88CielArc%EF%BC%89.html -->
+<!-- source html: main/6/64/ns512%3AEverlasting%EF%BC%88CielArc%EF%BC%89.html -->
 
 CielArc | 使用Tabber解析器标签的页面 | 使用了翻译表的页面 | 日文歌词 | 有翻译的歌词 | 歌词
 

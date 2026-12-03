@@ -1,6 +1,6 @@
 # 文件:MCG人类村落00.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3AMCG%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD00%2Epng.html -->
+<!-- source html: file/e/ef/ns6%3AMCG%E4%BA%BA%E7%B1%BB%E6%9D%91%E8%90%BD00%2Epng.html -->
 
 MineCraft幻想乡
 

@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/铃仙·优昙华院·因幡
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\77\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%93%83%E4%BB%99%C2%B7%E4%BC%98%E6%98%99%E5%8D%8E%E9%99%A2%C2%B7%E5%9B%A0%E5%B9%A1.html -->
+<!-- source html: main/7/77/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%93%83%E4%BB%99%C2%B7%E4%BC%98%E6%98%99%E5%8D%8E%E9%99%A2%C2%B7%E5%9B%A0%E5%B9%A1.html -->
 
 东方DOTS玩家社群
 
@@ -827,6 +827,7 @@
 ### 出门装备
 ```
 [](./文件-THD2爱人卡.png.md) [](./文件-THD2妖精护符.png.md) [](./文件-THD2思兼生命药.png.md)
+
 ```
 
   
@@ -843,6 +844,7 @@
 ### 前期装备
 ```
 [](./文件-THD2纳税阴阳玉.png.md) [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md)
+
 ```
 
   

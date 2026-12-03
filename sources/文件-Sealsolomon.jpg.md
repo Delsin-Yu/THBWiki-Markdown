@@ -1,6 +1,6 @@
 # 文件:Sealsolomon.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f4\ns6%3ASealsolomon%2Ejpg.html -->
+<!-- source html: file/f/f4/ns6%3ASealsolomon%2Ejpg.html -->
 
 萨丽爱尔
 

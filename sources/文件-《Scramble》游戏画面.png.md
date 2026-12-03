@@ -1,6 +1,6 @@
 # 文件:《Scramble》游戏画面.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d8\ns6%3A%E3%80%8AScramble%E3%80%8B%E6%B8%B8%E6%88%8F%E7%94%BB%E9%9D%A2%2Epng.html -->
+<!-- source html: file/d/d8/ns6%3A%E3%80%8AScramble%E3%80%8B%E6%B8%B8%E6%88%8F%E7%94%BB%E9%9D%A2%2Epng.html -->
 
 雾雨魔理沙
 

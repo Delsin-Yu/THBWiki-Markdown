@@ -1,6 +1,6 @@
 # 文件:THD-Rumiaf.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\55\ns6%3ATHD-Rumiaf%2Ejpg.html -->
+<!-- source html: file/5/55/ns6%3ATHD-Rumiaf%2Ejpg.html -->
 
 东方DOTS制作组
 

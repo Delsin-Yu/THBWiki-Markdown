@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/魂魄妖梦
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\05\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6.html -->
+<!-- source html: main/0/05/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6.html -->
 
 AvalonStudioOfficial
 
@@ -717,18 +717,21 @@ AvalonStudioOfficial
 ### 前期装备
 ```
 [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2妖精护符.png.md) [](./文件-THD2初阶魔法书.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2迅捷扫把.png.md) [](./文件-THD2不明的秒计时.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2月兔粉碎巨刃.png.md) [](./文件-THD2白楼剑.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2油库里之杖.png.md) [](./文件-THD2月面之弓弦.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2龙星.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2真澄之镜.png.md) [](./文件-THD2光龙雷云钻.png.md)
+
 ```
 
 

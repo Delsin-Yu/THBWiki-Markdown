@@ -1,6 +1,6 @@
 # 文件:Amusement_Makers.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d7\ns6%3AAmusement_Makers%2Egif.html -->
+<!-- source html: file/d/d7/ns6%3AAmusement_Makers%2Egif.html -->
 
 Amusement_Makers | 社团LOGO
 

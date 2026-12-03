@@ -1,6 +1,6 @@
 # 文件:Silver_Alchemy_Symbol.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0a\ns6%3ASilver_Alchemy_Symbol%2Epng.html -->
+<!-- source html: file/0/0a/ns6%3ASilver_Alchemy_Symbol%2Epng.html -->
 
 蕾蒂·霍瓦特洛克
 

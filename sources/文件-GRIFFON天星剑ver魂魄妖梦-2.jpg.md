@@ -1,6 +1,6 @@
 # 文件:GRIFFON天星剑ver魂魄妖梦-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\15\ns6%3AGRIFFON%E5%A4%A9%E6%98%9F%E5%89%91ver%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-2%2Ejpg.html -->
+<!-- source html: file/1/15/ns6%3AGRIFFON%E5%A4%A9%E6%98%9F%E5%89%91ver%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 魂魄妖梦
 

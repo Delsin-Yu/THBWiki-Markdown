@@ -1,6 +1,6 @@
 # 文件:BYAKUREN's_WARDROBE预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\81\ns6%3ABYAKUREN%27s_WARDROBE%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/8/81/ns6%3ABYAKUREN%27s_WARDROBE%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 あにす屋 | 同人志预览图片
 

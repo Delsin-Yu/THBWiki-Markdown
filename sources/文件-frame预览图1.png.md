@@ -1,6 +1,6 @@
 # 文件:frame预览图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\ba\ns6%3Aframe%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/b/ba/ns6%3Aframe%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
 
 35.8℃ | 同人志预览图片
 

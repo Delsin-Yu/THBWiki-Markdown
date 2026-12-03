@@ -1,6 +1,6 @@
 # Eternal_Dream_～_幽玄的枫树
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\05\ns0%3AEternal_Dream_%EF%BD%9E_%E5%B9%BD%E7%8E%84%E7%9A%84%E6%9E%AB%E6%A0%91.html -->
+<!-- source html: main/0/05/ns0%3AEternal_Dream_%EF%BD%9E_%E5%B9%BD%E7%8E%84%E7%9A%84%E6%9E%AB%E6%A0%91.html -->
 
 由 ZUN 创作的官方曲目，原名 Eternal Dream　～ 幽玄の槭樹
 

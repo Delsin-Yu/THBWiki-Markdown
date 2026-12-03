@@ -1,6 +1,6 @@
 # 文件:THD-Rumia.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6a\ns6%3ATHD-Rumia%2Ejpg.html -->
+<!-- source html: file/6/6a/ns6%3ATHD-Rumia%2Ejpg.html -->
 
 东方DOTS制作组
 

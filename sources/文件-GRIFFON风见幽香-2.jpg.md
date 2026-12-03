@@ -1,6 +1,6 @@
 # 文件:GRIFFON风见幽香-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9e\ns6%3AGRIFFON%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99-2%2Ejpg.html -->
+<!-- source html: file/9/9e/ns6%3AGRIFFON%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 风见幽香
 

@@ -1,6 +1,6 @@
 # 文件:天闻角川LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\65\ns6%3A%E5%A4%A9%E9%97%BB%E8%A7%92%E5%B7%9DLOGO%2Epng.html -->
+<!-- source html: file/6/65/ns6%3A%E5%A4%A9%E9%97%BB%E8%A7%92%E5%B7%9DLOGO%2Epng.html -->
 
 企业LOGO | 角川书店
 

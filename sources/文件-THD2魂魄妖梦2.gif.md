@@ -1,6 +1,6 @@
 # 文件:THD2魂魄妖梦2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\43\ns6%3ATHD2%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A62%2Egif.html -->
+<!-- source html: file/4/43/ns6%3ATHD2%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A62%2Egif.html -->
 
 THD2
 

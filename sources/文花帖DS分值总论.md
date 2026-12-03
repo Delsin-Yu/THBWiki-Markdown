@@ -1,6 +1,6 @@
 # 游戏攻略/东方文花帖DS/分值总论
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\e\e9\ns0%3A%E6%B8%B8%E6%88%8F%E6%94%BB%E7%95%A5%2F%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96DS%2F%E5%88%86%E5%80%BC%E6%80%BB%E8%AE%BA.html -->
+<!-- source html: main/e/e9/ns0%3A%E6%B8%B8%E6%88%8F%E6%94%BB%E7%95%A5%2F%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96DS%2F%E5%88%86%E5%80%BC%E6%80%BB%E8%AE%BA.html -->
 
 游戏攻略 | 资料
 

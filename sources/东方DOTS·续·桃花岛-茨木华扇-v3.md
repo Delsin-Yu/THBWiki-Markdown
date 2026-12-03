@@ -1,11 +1,11 @@
 # 东方DOTS·续·桃花岛/茨木华扇/v3
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\47\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87%2Fv3.html -->
+<!-- source html: main/4/47/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87%2Fv3.html -->
 
 东方DOTS玩家社群
 
   
-华扇拥有多套技能组，不同的技能组其天赋树也不同。在游戏开始后没有加技能点的情况下可以输入“-kasen3”来切换到特殊技能组。一旦切换或者分配技能点，本局游戏就不能再更换技能组。 **** 
+华扇拥有多套技能组，不同的技能组其天赋树也不同。在游戏开始后没有加技能点的情况下可以输入“-kasen3”来切换到特殊技能组。一旦切换或者分配技能点，本局游戏就不能再更换技能组。
   
 
 

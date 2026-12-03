@@ -1,6 +1,6 @@
 # 文件:THD2星熊勇仪2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\89\ns6%3ATHD2%E6%98%9F%E7%86%8A%E5%8B%87%E4%BB%AA2%2Egif.html -->
+<!-- source html: file/8/89/ns6%3ATHD2%E6%98%9F%E7%86%8A%E5%8B%87%E4%BB%AA2%2Egif.html -->
 
 THD2
 

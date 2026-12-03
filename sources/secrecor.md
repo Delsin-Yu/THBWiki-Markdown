@@ -1,6 +1,6 @@
 # 風力発電所
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b5\ns0%3A%E9%A2%A8%E5%8A%9B%E7%99%BA%E9%9B%BB%E6%89%80.html -->
+<!-- source html: main/b/b5/ns0%3A%E9%A2%A8%E5%8A%9B%E7%99%BA%E9%9B%BB%E6%89%80.html -->
 
 風力発電所 (secrecor) ，主要制作 周边，同人志 的日本同人社团，当前状态为 活动
 

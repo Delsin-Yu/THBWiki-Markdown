@@ -1,6 +1,6 @@
 # 文件:水族馆歌姬ver琪露诺-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\20\ns6%3A%E6%B0%B4%E6%97%8F%E9%A6%86%E6%AD%8C%E5%A7%ACver%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
+<!-- source html: file/2/20/ns6%3A%E6%B0%B4%E6%97%8F%E9%A6%86%E6%AD%8C%E5%A7%ACver%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
 
 模型预览图片 | 水族馆 | 琪露诺
 

@@ -1,6 +1,6 @@
 # 文件:东方幻想怀古曲标题a.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\68\ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E6%80%80%E5%8F%A4%E6%9B%B2%E6%A0%87%E9%A2%98a%2Epng.html -->
+<!-- source html: file/6/68/ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E6%80%80%E5%8F%A4%E6%9B%B2%E6%A0%87%E9%A2%98a%2Epng.html -->
 
 东方幻想怀古曲 | 幻乐团官网
 

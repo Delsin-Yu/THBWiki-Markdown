@@ -1,6 +1,6 @@
 # 文件:51CQMZS0E3L._AC_SY400.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6a\ns6%3A51CQMZS0E3L%2E_AC_SY400%2Ejpg.html -->
+<!-- source html: file/6/6a/ns6%3A51CQMZS0E3L%2E_AC_SY400%2Ejpg.html -->
 
 博丽灵梦
 

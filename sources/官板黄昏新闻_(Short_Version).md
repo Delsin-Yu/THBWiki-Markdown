@@ -1,6 +1,6 @@
 # 官板黄昏新闻
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\41\ns0%3A%E5%AE%98%E6%9D%BF%E9%BB%84%E6%98%8F%E6%96%B0%E9%97%BB.html -->
+<!-- source html: main/4/41/ns0%3A%E5%AE%98%E6%9D%BF%E9%BB%84%E6%98%8F%E6%96%B0%E9%97%BB.html -->
 
 由 あきやまうに 创作的官方曲目，原名 官板黄昏新聞
 

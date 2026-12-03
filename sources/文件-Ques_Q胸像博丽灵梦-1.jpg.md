@@ -1,6 +1,6 @@
 # 文件:Ques_Q胸像博丽灵梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\96\ns6%3AQues_Q%E8%83%B8%E5%83%8F%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/9/96/ns6%3AQues_Q%E8%83%B8%E5%83%8F%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
 
 Ques_Q | 博丽灵梦 | 模型预览图片
 

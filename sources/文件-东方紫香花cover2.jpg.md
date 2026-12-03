@@ -1,6 +1,6 @@
 # 文件:东方紫香花cover2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\80\ns6%3A%E4%B8%9C%E6%96%B9%E7%B4%AB%E9%A6%99%E8%8A%B1cover2%2Ejpg.html -->
+<!-- source html: file/8/80/ns6%3A%E4%B8%9C%E6%96%B9%E7%B4%AB%E9%A6%99%E8%8A%B1cover2%2Ejpg.html -->
 
 东方紫香花
 

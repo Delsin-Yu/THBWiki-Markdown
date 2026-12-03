@@ -1,6 +1,6 @@
 # 文件:Rmaind_Remote_Recognition预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fc\ns6%3ARmaind_Remote_Recognition%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/f/fc/ns6%3ARmaind_Remote_Recognition%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 Fear_Love_Paranoia | 同人志预览图片
 

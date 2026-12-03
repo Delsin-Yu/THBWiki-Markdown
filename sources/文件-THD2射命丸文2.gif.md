@@ -1,6 +1,6 @@
 # 文件:THD2射命丸文2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b2\ns6%3ATHD2%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%872%2Egif.html -->
+<!-- source html: file/b/b2/ns6%3ATHD2%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%872%2Egif.html -->
 
 THD2
 

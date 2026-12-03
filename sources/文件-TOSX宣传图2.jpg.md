@@ -1,6 +1,6 @@
 # 文件:TOSX宣传图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bc\ns6%3ATOSX%E5%AE%A3%E4%BC%A0%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/b/bc/ns6%3ATOSX%E5%AE%A3%E4%BC%A0%E5%9B%BE2%2Ejpg.html -->
 
 魂音泉10周年纪念单独巡回LIVE_-TOSX-
 

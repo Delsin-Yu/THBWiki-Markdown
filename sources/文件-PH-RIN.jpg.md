@@ -1,6 +1,6 @@
 # 文件:PH-RIN.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\24\ns6%3APH-RIN%2Ejpg.html -->
+<!-- source html: file/2/24/ns6%3APH-RIN%2Ejpg.html -->
 
 冴月麟
 

@@ -1,6 +1,6 @@
 # 文件:Penguin_Parade坐姿娘雾雨魔理沙-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\29\ns6%3APenguin_Parade%E5%9D%90%E5%A7%BF%E5%A8%98%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
+<!-- source html: file/2/29/ns6%3APenguin_Parade%E5%9D%90%E5%A7%BF%E5%A8%98%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
 
 Penguin_Parade | 模型预览图片 | 雾雨魔理沙
 

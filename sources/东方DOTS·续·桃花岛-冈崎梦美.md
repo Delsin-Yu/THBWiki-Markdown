@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/冈崎梦美
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\a\ac\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%86%88%E5%B4%8E%E6%A2%A6%E7%BE%8E.html -->
+<!-- source html: main/a/ac/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%86%88%E5%B4%8E%E6%A2%A6%E7%BE%8E.html -->
 
 东方DOTS玩家社群
 
@@ -841,24 +841,28 @@ Strawberry Crisis！！：「四次元核弹」引导时召唤6个十字架，�
 #### 出门装备
 ```
 [](./文件-THD2衰人卡.png.md) [](./文件-THD2天狗护符.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2雾雨魔力瓶.png.md)
+
 ```
 
 
 #### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2元素秘法石.png.md) [](./文件-THD2魔法使扫把.png.md)
+
 ```
 
 
 #### 核心装备
 ```
 [](./文件-THD2魔力扫把.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2月面之弓弦.png.md)
+
 ```
 
 
 #### 可选装备
 ```
 [](./文件-THD2油库里之杖.png.md)  [](./文件-THD2神枪冈格尼尔.png.md)  [](./文件-THD2月曜秘石.png.md)  [](./文件-THD2月面之弩.png.md)  [](./文件-THD2楼观剑.png.md)  [](./文件-THD2博丽神社护身符.png.md)  [](./文件-THD2恶魔的乳牙.png.md)  [](./文件-THD2土蜘蛛之丝.png.md)  [](./文件-THD2魔法使的帽子.png.md)
+
 ```
 
 

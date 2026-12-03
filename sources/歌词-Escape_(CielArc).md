@@ -1,6 +1,6 @@
 # 歌词:Escape（CielArc）
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\4a\ns512%3AEscape%EF%BC%88CielArc%EF%BC%89.html -->
+<!-- source html: main/4/4a/ns512%3AEscape%EF%BC%88CielArc%EF%BC%89.html -->
 
 CielArc | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词
 

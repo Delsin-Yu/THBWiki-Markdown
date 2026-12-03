@@ -1,6 +1,6 @@
 # 文件:AQUAMARINE哑采弦二Ver.博丽灵梦-4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3AAQUAMARINE%E5%93%91%E9%87%87%E5%BC%A6%E4%BA%8CVer%2E%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-4%2Ejpg.html -->
+<!-- source html: file/9/92/ns6%3AAQUAMARINE%E5%93%91%E9%87%87%E5%BC%A6%E4%BA%8CVer%2E%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-4%2Ejpg.html -->
 
 AQUAMARINE | 博丽灵梦 | 模型预览图片
 

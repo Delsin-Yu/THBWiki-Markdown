@@ -1,6 +1,6 @@
 # 文件:CLAUDIN预览图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\39\ns6%3ACLAUDIN%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/3/39/ns6%3ACLAUDIN%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
 
 シャレコーベ草原 | 同人志预览图片
 

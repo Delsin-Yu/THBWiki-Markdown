@@ -1,6 +1,6 @@
 # 文件:Le04ScoundrelTeamBrilliantEnding2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5e\ns6%3ALe04ScoundrelTeamBrilliantEnding2%2Ejpg.html -->
+<!-- source html: file/5/5e/ns6%3ALe04ScoundrelTeamBrilliantEnding2%2Ejpg.html -->
 
 连缘天影战记
 

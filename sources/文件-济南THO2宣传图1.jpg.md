@@ -1,6 +1,6 @@
 # 文件:济南THO2宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\58\ns6%3A%E6%B5%8E%E5%8D%97THO2%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/5/58/ns6%3A%E6%B5%8E%E5%8D%97THO2%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 东方清泉飨 | 东方雨川集
 

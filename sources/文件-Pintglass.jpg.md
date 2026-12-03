@@ -1,6 +1,6 @@
 # 文件:Pintglass.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ac\ns6%3APintglass%2Ejpg.html -->
+<!-- source html: file/a/ac/ns6%3APintglass%2Ejpg.html -->
 
 旧约酒馆
 

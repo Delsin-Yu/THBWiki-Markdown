@@ -1,6 +1,6 @@
 # 文件:东方乐祭Global2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3A%E4%B8%9C%E6%96%B9%E4%B9%90%E7%A5%ADGlobal2%2Ejpg.html -->
+<!-- source html: file/e/ef/ns6%3A%E4%B8%9C%E6%96%B9%E4%B9%90%E7%A5%ADGlobal2%2Ejpg.html -->
 
 东方乐祭Global
 

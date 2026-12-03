@@ -1,6 +1,6 @@
 # 文件:Ques_Q十六夜咲夜-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\84\ns6%3AQues_Q%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-3%2Ejpg.html -->
+<!-- source html: file/8/84/ns6%3AQues_Q%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-3%2Ejpg.html -->
 
 Ques_Q | 十六夜咲夜 | 模型预览图片
 

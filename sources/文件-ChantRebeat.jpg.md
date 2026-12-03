@@ -1,6 +1,6 @@
 # 文件:ChantRebeat.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7d\ns6%3AChantRebeat%2Ejpg.html -->
+<!-- source html: file/7/7d/ns6%3AChantRebeat%2Ejpg.html -->
 
 FocasLens
 

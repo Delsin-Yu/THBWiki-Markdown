@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/茨木华扇
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\d8\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87.html -->
+<!-- source html: main/d/d8/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8C%A8%E6%9C%A8%E5%8D%8E%E6%89%87.html -->
 
 东方DOTS玩家社群
 

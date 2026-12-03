@@ -1,6 +1,6 @@
 # 文件:Cirno_对比.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d1\ns6%3ACirno_%E5%AF%B9%E6%AF%94%2Ejpg.html -->
+<!-- source html: file/d/d1/ns6%3ACirno_%E5%AF%B9%E6%AF%94%2Ejpg.html -->
 
 琪露诺
 

@@ -1,6 +1,6 @@
 # 文件:超独立游戏麦酒w赠品杯垫.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3b\ns6%3A%E8%B6%85%E7%8B%AC%E7%AB%8B%E6%B8%B8%E6%88%8F%E9%BA%A6%E9%85%92w%E8%B5%A0%E5%93%81%E6%9D%AF%E5%9E%AB%2Ejpg.html -->
+<!-- source html: file/3/3b/ns6%3A%E8%B6%85%E7%8B%AC%E7%AB%8B%E6%B8%B8%E6%88%8F%E9%BA%A6%E9%85%92w%E8%B5%A0%E5%93%81%E6%9D%AF%E5%9E%AB%2Ejpg.html -->
 
 ZUN | ZUN自制啤酒
 

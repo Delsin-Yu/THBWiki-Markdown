@@ -1,6 +1,6 @@
 # 文件:THD-Rumiad.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f8\ns6%3ATHD-Rumiad%2Ejpg.html -->
+<!-- source html: file/f/f8/ns6%3ATHD-Rumiad%2Ejpg.html -->
 
 东方DOTS制作组
 

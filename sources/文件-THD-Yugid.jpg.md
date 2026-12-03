@@ -1,6 +1,6 @@
 # 文件:THD-Yugid.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7b\ns6%3ATHD-Yugid%2Ejpg.html -->
+<!-- source html: file/7/7b/ns6%3ATHD-Yugid%2Ejpg.html -->
 
 东方DOTS制作组
 

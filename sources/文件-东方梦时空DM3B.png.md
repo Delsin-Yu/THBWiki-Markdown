@@ -1,6 +1,6 @@
 # 文件:东方梦时空DM3B.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9b\ns6%3A%E4%B8%9C%E6%96%B9%E6%A2%A6%E6%97%B6%E7%A9%BADM3B%2Epng.html -->
+<!-- source html: file/9/9b/ns6%3A%E4%B8%9C%E6%96%B9%E6%A2%A6%E6%97%B6%E7%A9%BADM3B%2Epng.html -->
 
 东方梦时空结局图
 

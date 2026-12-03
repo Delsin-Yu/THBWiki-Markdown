@@ -1,6 +1,6 @@
 # 文件:MUGUET预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\28\ns6%3AMUGUET%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/2/28/ns6%3AMUGUET%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 ゆれる銀 | 同人志预览图片
 

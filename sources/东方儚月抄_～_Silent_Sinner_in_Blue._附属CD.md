@@ -1,6 +1,6 @@
 # 东方儚月抄_～_Silent_Sinner_in_Blue./附属CD
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\36\ns0%3A%E4%B8%9C%E6%96%B9%E5%84%9A%E6%9C%88%E6%8A%84_%EF%BD%9E_Silent_Sinner_in_Blue%2E%2F%E9%99%84%E5%B1%9ECD.html -->
+<!-- source html: main/3/36/ns0%3A%E4%B8%9C%E6%96%B9%E5%84%9A%E6%9C%88%E6%8A%84_%EF%BD%9E_Silent_Sinner_in_Blue%2E%2F%E9%99%84%E5%B1%9ECD.html -->
 
 官方专辑
 

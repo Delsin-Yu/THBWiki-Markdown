@@ -1,16 +1,12 @@
 # 模板:NCTHO
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\other\b\b1\ns10%3ANCTHO.html -->
+<!-- source html: other/b/b1/ns10%3ANCTHO.html -->
 
 活动名模板
 
   
 缺少参数
   
-
-
-
-
 
 ---
 

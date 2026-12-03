@@ -1,6 +1,6 @@
 # 文件:东方铃仙祭LOGO1.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\21\ns6%3A%E4%B8%9C%E6%96%B9%E9%93%83%E4%BB%99%E7%A5%ADLOGO1%2Egif.html -->
+<!-- source html: file/2/21/ns6%3A%E4%B8%9C%E6%96%B9%E9%93%83%E4%BB%99%E7%A5%ADLOGO1%2Egif.html -->
 
 东方铃仙祭 | 活动LOGO
 

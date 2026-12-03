@@ -1,6 +1,6 @@
 # 文件:レミ咲短編集_you特典文件夹.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\88\ns6%3A%E3%83%AC%E3%83%9F%E5%92%B2%E7%9F%AD%E7%B7%A8%E9%9B%86_you%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
+<!-- source html: file/8/88/ns6%3A%E3%83%AC%E3%83%9F%E5%92%B2%E7%9F%AD%E7%B7%A8%E9%9B%86_you%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
 
 KirororO | 特典图片
 

@@ -1,6 +1,6 @@
 # 文件:Can't_you_read_me?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e0\ns6%3ACan%27t_you_read_me%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/e/e0/ns6%3ACan%27t_you_read_me%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 Cold_Sleep_Girlfriend | 专辑封面 | 封面图片
 

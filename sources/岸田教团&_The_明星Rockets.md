@@ -1,6 +1,6 @@
 # 岸田教団&THE明星ロケッツ
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\4d\ns0%3A%E5%B2%B8%E7%94%B0%E6%95%99%E5%9B%A3%26THE%E6%98%8E%E6%98%9F%E3%83%AD%E3%82%B1%E3%83%83%E3%83%84.html -->
+<!-- source html: main/4/4d/ns0%3A%E5%B2%B8%E7%94%B0%E6%95%99%E5%9B%A3%26THE%E6%98%8E%E6%98%9F%E3%83%AD%E3%82%B1%E3%83%83%E3%83%84.html -->
 
 岸田教団&THE明星ロケッツ ，于 2004 年成立，主要制作 同人音乐 的日本同人社团，主催是 岸田，曾以 Studio K2 名义活动，当前状态为 活动
 

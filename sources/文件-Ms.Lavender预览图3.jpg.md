@@ -1,6 +1,6 @@
 # 文件:Ms.Lavender预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a6\ns6%3AMs%2ELavender%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/a/a6/ns6%3AMs%2ELavender%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 おいものたいたん | 同人志预览图片
 

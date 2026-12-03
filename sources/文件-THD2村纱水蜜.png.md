@@ -1,6 +1,6 @@
 # 文件:THD2村纱水蜜.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\95\ns6%3ATHD2%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C%2Epng.html -->
+<!-- source html: file/9/95/ns6%3ATHD2%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C%2Epng.html -->
 
 AvalonStudioOfficial
 

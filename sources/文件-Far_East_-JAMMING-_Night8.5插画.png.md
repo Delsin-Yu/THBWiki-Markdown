@@ -1,6 +1,6 @@
 # 文件:Far_East_"JAMMING"_Night8.5插画.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ee\ns6%3AFar_East_%22JAMMING%22_Night8%2E5%E6%8F%92%E7%94%BB%2Epng.html -->
+<!-- source html: file/e/ee/ns6%3AFar_East_%22JAMMING%22_Night8%2E5%E6%8F%92%E7%94%BB%2Epng.html -->
 
 Far_East_"JAMMING"_Night
 

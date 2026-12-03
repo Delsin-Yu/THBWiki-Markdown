@@ -1,6 +1,6 @@
 # 文件:东方风神录cover1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5d\ns6%3A%E4%B8%9C%E6%96%B9%E9%A3%8E%E7%A5%9E%E5%BD%95cover1%2Ejpg.html -->
+<!-- source html: file/5/5d/ns6%3A%E4%B8%9C%E6%96%B9%E9%A3%8E%E7%A5%9E%E5%BD%95cover1%2Ejpg.html -->
 
 东方风神录 | 官方游戏光盘扫图
 

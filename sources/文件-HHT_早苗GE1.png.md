@@ -1,6 +1,6 @@
 # 文件:HHT_早苗GE1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4a\ns6%3AHHT_%E6%97%A9%E8%8B%97GE1%2Epng.html -->
+<!-- source html: file/4/4a/ns6%3AHHT_%E6%97%A9%E8%8B%97GE1%2Epng.html -->
 
 原色空間
 

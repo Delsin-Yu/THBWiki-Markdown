@@ -1,6 +1,6 @@
 # 文件:Demon's_GenSouls_-デモンズゲンンウル-预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\07\ns6%3ADemon%27s_GenSouls_-%E3%83%87%E3%83%A2%E3%83%B3%E3%82%BA%E3%82%B2%E3%83%B3%E3%83%B3%E3%82%A6%E3%83%AB-%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/0/07/ns6%3ADemon%27s_GenSouls_-%E3%83%87%E3%83%A2%E3%83%B3%E3%82%BA%E3%82%B2%E3%83%B3%E3%83%B3%E3%82%A6%E3%83%AB-%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 ぜのさいど | 同人志预览图片
 

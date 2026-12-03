@@ -1,6 +1,6 @@
 # 文件:Fumo²Land／Fumo交通卡预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5f\ns6%3AFumo%C2%B2Land%EF%BC%8FFumo%E4%BA%A4%E9%80%9A%E5%8D%A1%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/5/5f/ns6%3AFumo%C2%B2Land%EF%BC%8FFumo%E4%BA%A4%E9%80%9A%E5%8D%A1%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 Fumo²Land | 上海交通 | 周边预览图片
 

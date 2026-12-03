@@ -1,6 +1,6 @@
 # 文件:东方Project×Cure_Maid_Cafe东方妖妖梦20thCafe.webp
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a0\ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97Cure_Maid_Cafe%E4%B8%9C%E6%96%B9%E5%A6%96%E5%A6%96%E6%A2%A620thCafe%2Ewebp.html -->
+<!-- source html: file/a/a0/ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97Cure_Maid_Cafe%E4%B8%9C%E6%96%B9%E5%A6%96%E5%A6%96%E6%A2%A620thCafe%2Ewebp.html -->
 
 东方Project×百货商场活动
 

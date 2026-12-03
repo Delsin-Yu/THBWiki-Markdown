@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/魂魄妖梦/v2
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\df\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6%2Fv2.html -->
+<!-- source html: main/d/df/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6%2Fv2.html -->
 
 东方DOTS玩家社群
 

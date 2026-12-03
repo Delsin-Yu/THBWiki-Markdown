@@ -1,6 +1,6 @@
 # 文件:はかくら☆Yahoo！第2届插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d0\ns6%3A%E3%81%AF%E3%81%8B%E3%81%8F%E3%82%89%E2%98%86Yahoo%EF%BC%81%E7%AC%AC2%E5%B1%8A%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/d/d0/ns6%3A%E3%81%AF%E3%81%8B%E3%81%8F%E3%82%89%E2%98%86Yahoo%EF%BC%81%E7%AC%AC2%E5%B1%8A%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 墓地☆Yahoo！
 

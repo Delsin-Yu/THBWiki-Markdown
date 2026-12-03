@@ -1,6 +1,6 @@
 # 文件:THD2冈崎梦美.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3ATHD2%E5%86%88%E5%B4%8E%E6%A2%A6%E7%BE%8E%2Epng.html -->
+<!-- source html: file/c/ce/ns6%3ATHD2%E5%86%88%E5%B4%8E%E6%A2%A6%E7%BE%8E%2Epng.html -->
 
 THD2
 

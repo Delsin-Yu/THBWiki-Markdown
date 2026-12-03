@@ -1,6 +1,6 @@
 # 文件:Very_Berry_Pink赠品杯垫.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f6\ns6%3AVery_Berry_Pink%E8%B5%A0%E5%93%81%E6%9D%AF%E5%9E%AB%2Ejpg.html -->
+<!-- source html: file/f/f6/ns6%3AVery_Berry_Pink%E8%B5%A0%E5%93%81%E6%9D%AF%E5%9E%AB%2Ejpg.html -->
 
 ZUN自制啤酒 | 西村博之
 

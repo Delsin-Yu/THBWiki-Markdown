@@ -1,6 +1,6 @@
 # 文件:东方求闻口授flap1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5c\ns6%3A%E4%B8%9C%E6%96%B9%E6%B1%82%E9%97%BB%E5%8F%A3%E6%8E%88flap1%2Ejpg.html -->
+<!-- source html: file/5/5c/ns6%3A%E4%B8%9C%E6%96%B9%E6%B1%82%E9%97%BB%E5%8F%A3%E6%8E%88flap1%2Ejpg.html -->
 
 东方求闻口授
 

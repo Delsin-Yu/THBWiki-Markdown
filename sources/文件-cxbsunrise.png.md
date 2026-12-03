@@ -1,6 +1,6 @@
 # 文件:cxbsunrise.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1f\ns6%3Acxbsunrise%2Epng.html -->
+<!-- source html: file/1/1f/ns6%3Acxbsunrise%2Epng.html -->
 
 crossbeats_REV. | 社团LOGO
 

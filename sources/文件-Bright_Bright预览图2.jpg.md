@@ -1,6 +1,6 @@
 # 文件:Bright_Bright预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\36\ns6%3ABright_Bright%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/3/36/ns6%3ABright_Bright%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 せとらん | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:Torus.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6b\ns6%3ATorus%2Epng.html -->
+<!-- source html: file/6/6b/ns6%3ATorus%2Epng.html -->
 
 八坂神奈子
 

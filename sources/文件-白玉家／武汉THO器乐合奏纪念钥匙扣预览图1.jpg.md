@@ -1,6 +1,6 @@
 # 文件:白玉家／武汉THO器乐合奏纪念钥匙扣预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e0\ns6%3A%E7%99%BD%E7%8E%89%E5%AE%B6%EF%BC%8F%E6%AD%A6%E6%B1%89THO%E5%99%A8%E4%B9%90%E5%90%88%E5%A5%8F%E7%BA%AA%E5%BF%B5%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/e0/ns6%3A%E7%99%BD%E7%8E%89%E5%AE%B6%EF%BC%8F%E6%AD%A6%E6%B1%89THO%E5%99%A8%E4%B9%90%E5%90%88%E5%A5%8F%E7%BA%AA%E5%BF%B5%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 九十九八桥 | 九十九弁弁 | 周边预览图片 | 堀川雷鼓 | 白玉家
 

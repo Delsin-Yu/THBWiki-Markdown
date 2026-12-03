@@ -1,6 +1,6 @@
 # 文件:幽闭乐祭6banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3A%E5%B9%BD%E9%97%AD%E4%B9%90%E7%A5%AD6banner%2Epng.html -->
+<!-- source html: file/5/53/ns6%3A%E5%B9%BD%E9%97%AD%E4%B9%90%E7%A5%AD6banner%2Epng.html -->
 
 幽闭乐祭 | 活动Banner
 

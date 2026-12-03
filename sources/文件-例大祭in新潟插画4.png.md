@@ -1,6 +1,6 @@
 # 文件:例大祭in新潟插画4.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\75\ns6%3A%E4%BE%8B%E5%A4%A7%E7%A5%ADin%E6%96%B0%E6%BD%9F%E6%8F%92%E7%94%BB4%2Epng.html -->
+<!-- source html: file/7/75/ns6%3A%E4%BE%8B%E5%A4%A7%E7%A5%ADin%E6%96%B0%E6%BD%9F%E6%8F%92%E7%94%BB4%2Epng.html -->
 
 博丽神社例大祭_in_新潟
 

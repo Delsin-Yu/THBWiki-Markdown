@@ -1,6 +1,6 @@
 # 文件:THD-Renkof.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\26\ns6%3ATHD-Renkof%2Ejpg.html -->
+<!-- source html: file/2/26/ns6%3ATHD-Renkof%2Ejpg.html -->
 
 东方DOTS制作组
 

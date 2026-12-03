@@ -1,6 +1,6 @@
 # 文件:THD-Youmud.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b4\ns6%3ATHD-Youmud%2Ejpg.html -->
+<!-- source html: file/b/b4/ns6%3ATHD-Youmud%2Ejpg.html -->
 
 东方DOTS制作组
 

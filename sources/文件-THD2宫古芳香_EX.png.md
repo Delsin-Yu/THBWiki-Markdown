@@ -1,6 +1,6 @@
 # 文件:THD2宫古芳香_EX.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9d\ns6%3ATHD2%E5%AE%AB%E5%8F%A4%E8%8A%B3%E9%A6%99_EX%2Epng.html -->
+<!-- source html: file/9/9d/ns6%3ATHD2%E5%AE%AB%E5%8F%A4%E8%8A%B3%E9%A6%99_EX%2Epng.html -->
 
 东方DOTS玩家社群
 

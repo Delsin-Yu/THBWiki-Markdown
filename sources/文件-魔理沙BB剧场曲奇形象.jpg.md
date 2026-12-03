@@ -1,6 +1,6 @@
 # 文件:魔理沙BB剧场曲奇形象.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4a\ns6%3A%E9%AD%94%E7%90%86%E6%B2%99BB%E5%89%A7%E5%9C%BA%E6%9B%B2%E5%A5%87%E5%BD%A2%E8%B1%A1%2Ejpg.html -->
+<!-- source html: file/4/4a/ns6%3A%E9%AD%94%E7%90%86%E6%B2%99BB%E5%89%A7%E5%9C%BA%E6%9B%B2%E5%A5%87%E5%BD%A2%E8%B1%A1%2Ejpg.html -->
 
 曲奇
 

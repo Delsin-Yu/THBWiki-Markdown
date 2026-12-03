@@ -1,6 +1,6 @@
 # 文件:洛阳THP01_摊位图.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bb\ns6%3A%E6%B4%9B%E9%98%B3THP01_%E6%91%8A%E4%BD%8D%E5%9B%BE%2Ejpg.html -->
+<!-- source html: file/b/bb/ns6%3A%E6%B4%9B%E9%98%B3THP01_%E6%91%8A%E4%BD%8D%E5%9B%BE%2Ejpg.html -->
 
 洛阳东方线下活动
 

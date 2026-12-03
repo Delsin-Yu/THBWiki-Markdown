@@ -1,6 +1,6 @@
 # 文件:SHINE_SHINE预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ac\ns6%3ASHINE_SHINE%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/a/ac/ns6%3ASHINE_SHINE%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 せとらん | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:THD2绵月依姬.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c8\ns6%3ATHD2%E7%BB%B5%E6%9C%88%E4%BE%9D%E5%A7%AC%2Epng.html -->
+<!-- source html: file/c/c8/ns6%3ATHD2%E7%BB%B5%E6%9C%88%E4%BE%9D%E5%A7%AC%2Epng.html -->
 
 东方DOTS玩家社群
 

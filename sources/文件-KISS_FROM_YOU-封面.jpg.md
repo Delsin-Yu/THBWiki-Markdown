@@ -1,6 +1,6 @@
 # 文件:KISS_FROM_YOU?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9f\ns6%3AKISS_FROM_YOU%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/9/9f/ns6%3AKISS_FROM_YOU%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 同人志封面 | 封面图片 | 花夕星 | 葉々庵
 

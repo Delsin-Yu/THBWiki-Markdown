@@ -1,6 +1,6 @@
 # 文件:青文出版社LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\49\ns6%3A%E9%9D%92%E6%96%87%E5%87%BA%E7%89%88%E7%A4%BELOGO%2Ejpg.html -->
+<!-- source html: file/4/49/ns6%3A%E9%9D%92%E6%96%87%E5%87%BA%E7%89%88%E7%A4%BELOGO%2Ejpg.html -->
 
 企业LOGO | 青文出版社
 

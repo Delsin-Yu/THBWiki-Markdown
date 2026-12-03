@@ -1,6 +1,6 @@
 # 东方DOTS-Touhou_Defence_of_The_Shrines2(THD2)/蕾米莉亚·斯卡雷特
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\bf\ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E8%95%BE%E7%B1%B3%E8%8E%89%E4%BA%9A%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B9.html -->
+<!-- source html: main/b/bf/ns0%3A%E4%B8%9C%E6%96%B9DOTS-Touhou_Defence_of_The_Shrines2%28THD2%29%2F%E8%95%BE%E7%B1%B3%E8%8E%89%E4%BA%9A%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B9.html -->
 
 AvalonStudioOfficial
 
@@ -709,24 +709,28 @@ AvalonStudioOfficial
 ### 出门装备
 ```
 [](./文件-THD2衰人卡.png.md) [](./文件-THD2木盾.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2雾雨魔力瓶.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2元素秘法石.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2月曜秘石.png.md) [](./文件-THD2油库里之杖.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2八云间隙发生器.png.md) [](./文件-THD2巴瓦鲁幽魂之书.png.md) [](./文件-THD2魔法使的帽子.png.md) [](./文件-THD2不明的秒计时.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2破魔净灵札.png.md) [](./文件-THD2迷你八卦炉.png.md) [](./文件-THD2花毒的连衣裙.png.md)
+
 ```
 
 

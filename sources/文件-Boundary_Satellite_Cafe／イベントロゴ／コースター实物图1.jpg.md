@@ -1,6 +1,6 @@
 # 文件:Boundary_Satellite_Cafe／イベントロゴ／コースター实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\75\ns6%3ABoundary_Satellite_Cafe%EF%BC%8F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%AD%E3%82%B4%EF%BC%8F%E3%82%B3%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/7/75/ns6%3ABoundary_Satellite_Cafe%EF%BC%8F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%AD%E3%82%B4%EF%BC%8F%E3%82%B3%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 Boundary_Satellite_Cafe | 周边预览图片
 

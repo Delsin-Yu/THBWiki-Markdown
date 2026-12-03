@@ -1,6 +1,6 @@
 # 文件:4gamer_36.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ae\ns6%3A4gamer_36%2Ejpeg.html -->
+<!-- source html: file/a/ae/ns6%3A4gamer_36%2Ejpeg.html -->
 
 东方永夜抄 | 采访
 

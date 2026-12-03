@@ -1,6 +1,6 @@
 # 文件:寿屋KOTOBUKIYA志上限定十六夜咲夜-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b4\ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYA%E5%BF%97%E4%B8%8A%E9%99%90%E5%AE%9A%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
+<!-- source html: file/b/b4/ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYA%E5%BF%97%E4%B8%8A%E9%99%90%E5%AE%9A%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
 
 十六夜咲夜 | 寿屋KOTOBUKIYA | 模型预览图片
 

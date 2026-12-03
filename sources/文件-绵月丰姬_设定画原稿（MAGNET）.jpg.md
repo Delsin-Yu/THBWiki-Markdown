@@ -1,6 +1,6 @@
 # 文件:绵月丰姬_设定画原稿（MAGNET）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d0\ns6%3A%E7%BB%B5%E6%9C%88%E4%B8%B0%E5%A7%AC_%E8%AE%BE%E5%AE%9A%E7%94%BB%E5%8E%9F%E7%A8%BF%EF%BC%88MAGNET%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/d/d0/ns6%3A%E7%BB%B5%E6%9C%88%E4%B8%B0%E5%A7%AC_%E8%AE%BE%E5%AE%9A%E7%94%BB%E5%8E%9F%E7%A8%BF%EF%BC%88MAGNET%EF%BC%89%2Ejpg.html -->
 
 ZUN绘 | 绵月丰姬
 

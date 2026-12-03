@@ -1,6 +1,6 @@
 # 歌词:LOVE?_LIKE?_LOVE!
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\40\ns512%3ALOVE%3F_LIKE%3F_LOVE%21.html -->
+<!-- source html: main/4/40/ns512%3ALOVE%3F_LIKE%3F_LOVE%21.html -->
 
 ALiCE'S_EMOTiON | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词
 

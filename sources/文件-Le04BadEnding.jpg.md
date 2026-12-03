@@ -1,6 +1,6 @@
 # 文件:Le04BadEnding.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d1\ns6%3ALe04BadEnding%2Ejpg.html -->
+<!-- source html: file/d/d1/ns6%3ALe04BadEnding%2Ejpg.html -->
 
 连缘天影战记
 

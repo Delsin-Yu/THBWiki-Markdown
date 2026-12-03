@@ -1,6 +1,6 @@
 # 文件:Re幻想乡论坛2023LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ee\ns6%3ARe%E5%B9%BB%E6%83%B3%E4%B9%A1%E8%AE%BA%E5%9D%9B2023LOGO%2Epng.html -->
+<!-- source html: file/e/ee/ns6%3ARe%E5%B9%BB%E6%83%B3%E4%B9%A1%E8%AE%BA%E5%9D%9B2023LOGO%2Epng.html -->
 
 幻想乡论坛 | 活动LOGO
 

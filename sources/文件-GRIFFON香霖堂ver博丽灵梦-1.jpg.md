@@ -1,6 +1,6 @@
 # 文件:GRIFFON香霖堂ver博丽灵梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4b\ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/4/4b/ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
 
 GRIFFON | 博丽灵梦 | 模型预览图片
 

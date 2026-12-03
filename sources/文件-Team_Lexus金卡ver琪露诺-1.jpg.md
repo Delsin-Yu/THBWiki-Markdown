@@ -1,6 +1,6 @@
 # 文件:Team_Lexus金卡ver琪露诺-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\67\ns6%3ATeam_Lexus%E9%87%91%E5%8D%A1ver%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
+<!-- source html: file/6/67/ns6%3ATeam_Lexus%E9%87%91%E5%8D%A1ver%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
 
 Team_Lexus | 模型预览图片 | 琪露诺
 

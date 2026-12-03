@@ -1,6 +1,6 @@
 # 文件:壁画に眠るbanner2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7f\ns6%3A%E5%A3%81%E7%94%BB%E3%81%AB%E7%9C%A0%E3%82%8Bbanner2%2Egif.html -->
+<!-- source html: file/7/7f/ns6%3A%E5%A3%81%E7%94%BB%E3%81%AB%E7%9C%A0%E3%82%8Bbanner2%2Egif.html -->
 
 壁画に眠る | 社团LOGO
 

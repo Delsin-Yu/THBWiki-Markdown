@@ -1,6 +1,6 @@
 # 文件:Max_Factoryfigma伊吹萃香-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2c\ns6%3AMax_Factoryfigma%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99-2%2Ejpg.html -->
+<!-- source html: file/2/2c/ns6%3AMax_Factoryfigma%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99-2%2Ejpg.html -->
 
 Max_Factory | 伊吹萃香 | 模型预览图片
 

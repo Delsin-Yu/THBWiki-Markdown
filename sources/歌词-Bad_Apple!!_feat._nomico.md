@@ -1,6 +1,6 @@
 # 歌词:Bad_Apple!!（Alstroemeria_Records）
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\5\5c\ns512%3ABad_Apple%21%21%EF%BC%88Alstroemeria_Records%EF%BC%89.html -->
+<!-- source html: main/5/5c/ns512%3ABad_Apple%21%21%EF%BC%88Alstroemeria_Records%EF%BC%89.html -->
 
 Alstroemeria_Records | Amateras_Records | COOL&CREATE | DiGiTAL_WiNG | IOSYS | SUPER_NOVA | ZYTOKINE | 使用Tabber解析器标签的页面 | 使用了翻译表的页面 | 日文歌词 | 有翻译的歌词 | 歌词 | 英文歌词 | 豚乙女 | 魂音泉
 

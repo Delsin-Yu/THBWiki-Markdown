@@ -1,6 +1,6 @@
 # 文件:LOST_BLESS_banner2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\59\ns6%3ALOST_BLESS_banner2%2Egif.html -->
+<!-- source html: file/5/59/ns6%3ALOST_BLESS_banner2%2Egif.html -->
 
 LOST_BLESS | 社团LOGO
 

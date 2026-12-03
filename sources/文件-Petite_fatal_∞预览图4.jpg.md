@@ -1,6 +1,6 @@
 # 文件:Petite_fatal_∞预览图4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e8\ns6%3APetite_fatal_%E2%88%9E%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
+<!-- source html: file/e/e8/ns6%3APetite_fatal_%E2%88%9E%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
 
 WIND_MAIL | 同人志预览图片
 

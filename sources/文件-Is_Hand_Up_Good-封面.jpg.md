@@ -1,6 +1,6 @@
 # 文件:Is_Hand_Up_Good?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3d\ns6%3AIs_Hand_Up_Good%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/3/3d/ns6%3AIs_Hand_Up_Good%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 专辑封面 | 封面图片 | 蒼青藍碧
 

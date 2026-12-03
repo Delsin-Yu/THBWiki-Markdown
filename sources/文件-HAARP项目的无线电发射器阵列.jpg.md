@@ -1,6 +1,6 @@
 # 文件:HAARP项目的无线电发射器阵列.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3AHAARP%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%97%A0%E7%BA%BF%E7%94%B5%E5%8F%91%E5%B0%84%E5%99%A8%E9%98%B5%E5%88%97%2Ejpg.html -->
+<!-- source html: file/4/4d/ns6%3AHAARP%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%97%A0%E7%BA%BF%E7%94%B5%E5%8F%91%E5%B0%84%E5%99%A8%E9%98%B5%E5%88%97%2Ejpg.html -->
 
 比那名居天子
 

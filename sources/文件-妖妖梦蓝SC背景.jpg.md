@@ -1,6 +1,6 @@
 # 文件:妖妖梦蓝SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a6\ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6%E8%93%9DSC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/a/a6/ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6%E8%93%9DSC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方妖妖梦
 

@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土藤原妹红-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\07\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2-1%2Ejpg.html -->
+<!-- source html: file/0/07/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A2-1%2Ejpg.html -->
 
 Good_Smile_Company | 模型预览图片 | 藤原妹红
 

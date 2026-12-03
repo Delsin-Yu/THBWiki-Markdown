@@ -1,6 +1,6 @@
 # 文件:雷伊招式南斗狂鹤翔舞（AC北斗神拳）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\90\ns6%3A%E9%9B%B7%E4%BC%8A%E6%8B%9B%E5%BC%8F%E5%8D%97%E6%96%97%E7%8B%82%E9%B9%A4%E7%BF%94%E8%88%9E%EF%BC%88AC%E5%8C%97%E6%96%97%E7%A5%9E%E6%8B%B3%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/9/90/ns6%3A%E9%9B%B7%E4%BC%8A%E6%8B%9B%E5%BC%8F%E5%8D%97%E6%96%97%E7%8B%82%E9%B9%A4%E7%BF%94%E8%88%9E%EF%BC%88AC%E5%8C%97%E6%96%97%E7%A5%9E%E6%8B%B3%EF%BC%89%2Ejpg.html -->
 
 射命丸文
 

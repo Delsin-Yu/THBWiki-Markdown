@@ -1,6 +1,6 @@
 # 文件:FumoOnly组委会／Flying_Fumo_Fantasy挂画预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b8\ns6%3AFumoOnly%E7%BB%84%E5%A7%94%E4%BC%9A%EF%BC%8FFlying_Fumo_Fantasy%E6%8C%82%E7%94%BB%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/b/b8/ns6%3AFumoOnly%E7%BB%84%E5%A7%94%E4%BC%9A%EF%BC%8FFlying_Fumo_Fantasy%E6%8C%82%E7%94%BB%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 FumoOnly组委会 | 周边预览图片
 

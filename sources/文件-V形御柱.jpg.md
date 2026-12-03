@@ -1,6 +1,6 @@
 # 文件:V形御柱.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9e\ns6%3AV%E5%BD%A2%E5%BE%A1%E6%9F%B1%2Ejpg.html -->
+<!-- source html: file/9/9e/ns6%3AV%E5%BD%A2%E5%BE%A1%E6%9F%B1%2Ejpg.html -->
 
 八坂神奈子
 

@@ -1,6 +1,6 @@
 # 文件:东方Project×太秦上洛祭「博丽神社～秋之祭2018」钥匙扣.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0b\ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97%E5%A4%AA%E7%A7%A6%E4%B8%8A%E6%B4%9B%E7%A5%AD%E3%80%8C%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%EF%BD%9E%E7%A7%8B%E4%B9%8B%E7%A5%AD2018%E3%80%8D%E9%92%A5%E5%8C%99%E6%89%A3%2Ejpg.html -->
+<!-- source html: file/0/0b/ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97%E5%A4%AA%E7%A7%A6%E4%B8%8A%E6%B4%9B%E7%A5%AD%E3%80%8C%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%EF%BD%9E%E7%A7%8B%E4%B9%8B%E7%A5%AD2018%E3%80%8D%E9%92%A5%E5%8C%99%E6%89%A3%2Ejpg.html -->
 
 东方Project×百货商场活动
 

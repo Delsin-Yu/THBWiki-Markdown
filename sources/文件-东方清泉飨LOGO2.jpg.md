@@ -1,6 +1,6 @@
 # 文件:东方清泉飨LOGO2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ab\ns6%3A%E4%B8%9C%E6%96%B9%E6%B8%85%E6%B3%89%E9%A3%A8LOGO2%2Ejpg.html -->
+<!-- source html: file/a/ab/ns6%3A%E4%B8%9C%E6%96%B9%E6%B8%85%E6%B3%89%E9%A3%A8LOGO2%2Ejpg.html -->
 
 东方清泉飨 | 活动LOGO
 

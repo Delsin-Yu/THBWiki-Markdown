@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色灵乌路空-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2c\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA-2%2Ejpg.html -->
+<!-- source html: file/2/2c/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 灵乌路空
 

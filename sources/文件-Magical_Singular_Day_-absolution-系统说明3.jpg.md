@@ -1,6 +1,6 @@
 # 文件:Magical_Singular_Day_-absolution-系统说明3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e6\ns6%3AMagical_Singular_Day_-absolution-%E7%B3%BB%E7%BB%9F%E8%AF%B4%E6%98%8E3%2Ejpg.html -->
+<!-- source html: file/e/e6/ns6%3AMagical_Singular_Day_-absolution-%E7%B3%BB%E7%BB%9F%E8%AF%B4%E6%98%8E3%2Ejpg.html -->
 
 リデラ
 

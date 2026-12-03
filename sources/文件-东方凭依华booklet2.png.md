@@ -1,6 +1,6 @@
 # 文件:东方凭依华booklet2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\32\ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8Ebooklet2%2Epng.html -->
+<!-- source html: file/3/32/ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8Ebooklet2%2Epng.html -->
 
 东方凭依华 | 官方游戏光盘扫图
 

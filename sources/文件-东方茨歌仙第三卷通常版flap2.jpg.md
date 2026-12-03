@@ -1,6 +1,6 @@
 # 文件:东方茨歌仙第三卷通常版flap2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\86\ns6%3A%E4%B8%9C%E6%96%B9%E8%8C%A8%E6%AD%8C%E4%BB%99%E7%AC%AC%E4%B8%89%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88flap2%2Ejpg.html -->
+<!-- source html: file/8/86/ns6%3A%E4%B8%9C%E6%96%B9%E8%8C%A8%E6%AD%8C%E4%BB%99%E7%AC%AC%E4%B8%89%E5%8D%B7%E9%80%9A%E5%B8%B8%E7%89%88flap2%2Ejpg.html -->
 
 东方茨歌仙
 

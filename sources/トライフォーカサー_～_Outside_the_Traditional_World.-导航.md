@@ -1,6 +1,6 @@
 # トライフォーカサー_～_Outside_the_Traditional_World./导航
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\a\aa\ns0%3A%E3%83%88%E3%83%A9%E3%82%A4%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AB%E3%82%B5%E3%83%BC_%EF%BD%9E_Outside_the_Traditional_World%2E%2F%E5%AF%BC%E8%88%AA.html -->
+<!-- source html: main/a/aa/ns0%3A%E3%83%88%E3%83%A9%E3%82%A4%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AB%E3%82%B5%E3%83%BC_%EF%BD%9E_Outside_the_Traditional_World%2E%2F%E5%AF%BC%E8%88%AA.html -->
 
 导航栏模板 | 東方邪星章製作チーム
 

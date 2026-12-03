@@ -1,6 +1,6 @@
 # 歌词:Wonder?!_(Put_Your_Hands_Up_Mix)
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\68\ns512%3AWonder%3F%21_%28Put_Your_Hands_Up_Mix%29.html -->
+<!-- source html: main/6/68/ns512%3AWonder%3F%21_%28Put_Your_Hands_Up_Mix%29.html -->
 
 Halozy | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词
 

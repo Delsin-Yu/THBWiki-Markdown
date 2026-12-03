@@ -1,6 +1,6 @@
 # 文件:warmth预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\df\ns6%3Awarmth%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/d/df/ns6%3Awarmth%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 ハラペーニョチップス | 同人志预览图片
 

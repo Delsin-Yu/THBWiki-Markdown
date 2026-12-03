@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色水桥帕露西-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f6\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E6%B0%B4%E6%A1%A5%E5%B8%95%E9%9C%B2%E8%A5%BF-1%2Ejpg.html -->
+<!-- source html: file/f/f6/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E6%B0%B4%E6%A1%A5%E5%B8%95%E9%9C%B2%E8%A5%BF-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 水桥帕露西
 

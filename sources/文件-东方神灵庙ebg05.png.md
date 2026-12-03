@@ -1,6 +1,6 @@
 # 文件:东方神灵庙ebg05.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3A%E4%B8%9C%E6%96%B9%E7%A5%9E%E7%81%B5%E5%BA%99ebg05%2Epng.html -->
+<!-- source html: file/e/ef/ns6%3A%E4%B8%9C%E6%96%B9%E7%A5%9E%E7%81%B5%E5%BA%99ebg05%2Epng.html -->
 
 东方神灵庙结局图
 

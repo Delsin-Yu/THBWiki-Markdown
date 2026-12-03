@@ -1,6 +1,6 @@
 # 文件:东方红楼梦LOGO.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\04\ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E6%A5%BC%E6%A2%A6LOGO%2Egif.html -->
+<!-- source html: file/0/04/ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E6%A5%BC%E6%A2%A6LOGO%2Egif.html -->
 
 东方红楼梦
 

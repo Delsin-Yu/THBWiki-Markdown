@@ -1,6 +1,6 @@
 # 文件:卯酉东海道booklet10-11.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\47\ns6%3A%E5%8D%AF%E9%85%89%E4%B8%9C%E6%B5%B7%E9%81%93booklet10-11%2Ejpg.html -->
+<!-- source html: file/4/47/ns6%3A%E5%8D%AF%E9%85%89%E4%B8%9C%E6%B5%B7%E9%81%93booklet10-11%2Ejpg.html -->
 
 卯酉东海道 | 官方CD光盘扫图
 

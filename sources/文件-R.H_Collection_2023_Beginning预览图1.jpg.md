@@ -1,6 +1,6 @@
 # 文件:R.H_Collection_2023_Beginning预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c8\ns6%3AR%2EH_Collection_2023_Beginning%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/c/c8/ns6%3AR%2EH_Collection_2023_Beginning%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 八寺発電所 | 同人志预览图片
 

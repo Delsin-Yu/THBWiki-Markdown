@@ -1,6 +1,6 @@
 # 文件:Max_Factoryfigma博丽灵梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\79\ns6%3AMax_Factoryfigma%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/7/79/ns6%3AMax_Factoryfigma%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
 
 Max_Factory | 博丽灵梦 | 模型预览图片
 

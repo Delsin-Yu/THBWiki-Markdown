@@ -1,6 +1,6 @@
 # 文件:GRIFFON例大祭限定色ver帕秋莉·诺蕾姬-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cd\ns6%3AGRIFFON%E4%BE%8B%E5%A4%A7%E7%A5%AD%E9%99%90%E5%AE%9A%E8%89%B2ver%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-1%2Ejpg.html -->
+<!-- source html: file/c/cd/ns6%3AGRIFFON%E4%BE%8B%E5%A4%A7%E7%A5%AD%E9%99%90%E5%AE%9A%E8%89%B2ver%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC-1%2Ejpg.html -->
 
 GRIFFON | 帕秋莉·诺蕾姬 | 模型预览图片
 

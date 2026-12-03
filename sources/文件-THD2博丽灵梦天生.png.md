@@ -1,6 +1,6 @@
 # 文件:THD2博丽灵梦天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e7\ns6%3ATHD2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/e/e7/ns6%3ATHD2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

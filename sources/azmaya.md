@@ -1,6 +1,6 @@
 # あずまあや
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\a\af\ns0%3A%E3%81%82%E3%81%9A%E3%81%BE%E3%81%82%E3%82%84.html -->
+<!-- source html: main/a/af/ns0%3A%E3%81%82%E3%81%9A%E3%81%BE%E3%81%82%E3%82%84.html -->
 
 东方关联人物 | 公式关联人物 | 同人画师 | 现实人物
 

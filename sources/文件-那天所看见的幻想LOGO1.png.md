@@ -1,6 +1,6 @@
 # 文件:那天所看见的幻想LOGO1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\20\ns6%3A%E9%82%A3%E5%A4%A9%E6%89%80%E7%9C%8B%E8%A7%81%E7%9A%84%E5%B9%BB%E6%83%B3LOGO1%2Epng.html -->
+<!-- source html: file/2/20/ns6%3A%E9%82%A3%E5%A4%A9%E6%89%80%E7%9C%8B%E8%A7%81%E7%9A%84%E5%B9%BB%E6%83%B3LOGO1%2Epng.html -->
 
 活动LOGO | 那天所看见的幻想
 

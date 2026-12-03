@@ -1,6 +1,6 @@
 # 文件:东方四国祭banner1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2c\ns6%3A%E4%B8%9C%E6%96%B9%E5%9B%9B%E5%9B%BD%E7%A5%ADbanner1%2Ejpg.html -->
+<!-- source html: file/2/2c/ns6%3A%E4%B8%9C%E6%96%B9%E5%9B%9B%E5%9B%BD%E7%A5%ADbanner1%2Ejpg.html -->
 
 东方四国祭 | 活动Banner
 

@@ -1,6 +1,6 @@
 # 文件:姉妹LoveLevel！签名板.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fb\ns6%3A%E5%A7%89%E5%A6%B9LoveLevel%EF%BC%81%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
+<!-- source html: file/f/fb/ns6%3A%E5%A7%89%E5%A6%B9LoveLevel%EF%BC%81%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
 
 乃屋 | 特典图片
 

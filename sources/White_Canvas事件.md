@@ -1,6 +1,6 @@
 # White_Canvas事件
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\62\ns0%3AWhite_Canvas%E4%BA%8B%E4%BB%B6.html -->
+<!-- source html: main/6/62/ns0%3AWhite_Canvas%E4%BA%8B%E4%BB%B6.html -->
 
 东方相关事件
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFONfiguttoEX色ver十六夜咲夜-1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7a\ns6%3AGRIFFONfiguttoEX%E8%89%B2ver%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-1%2Epng.html -->
+<!-- source html: file/7/7a/ns6%3AGRIFFONfiguttoEX%E8%89%B2ver%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-1%2Epng.html -->
 
 GRIFFON | 十六夜咲夜 | 模型预览图片
 

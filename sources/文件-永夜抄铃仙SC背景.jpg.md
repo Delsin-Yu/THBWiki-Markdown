@@ -1,6 +1,6 @@
 # 文件:永夜抄铃仙SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\93\ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E9%93%83%E4%BB%99SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/9/93/ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E9%93%83%E4%BB%99SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方永夜抄
 

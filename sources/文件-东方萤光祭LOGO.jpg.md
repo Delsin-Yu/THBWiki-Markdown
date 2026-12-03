@@ -1,6 +1,6 @@
 # 文件:东方萤光祭LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a4\ns6%3A%E4%B8%9C%E6%96%B9%E8%90%A4%E5%85%89%E7%A5%ADLOGO%2Ejpg.html -->
+<!-- source html: file/a/a4/ns6%3A%E4%B8%9C%E6%96%B9%E8%90%A4%E5%85%89%E7%A5%ADLOGO%2Ejpg.html -->
 
 东方萤光祭 | 活动LOGO
 

@@ -1,6 +1,6 @@
 # 文件:永夜抄灵梦SC背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\62\ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E7%81%B5%E6%A2%A6SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/6/62/ns6%3A%E6%B0%B8%E5%A4%9C%E6%8A%84%E7%81%B5%E6%A2%A6SC%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方永夜抄
 

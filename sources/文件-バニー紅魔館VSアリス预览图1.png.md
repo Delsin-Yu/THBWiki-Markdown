@@ -1,6 +1,6 @@
 # 文件:バニー紅魔館VSアリス预览图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a0\ns6%3A%E3%83%90%E3%83%8B%E3%83%BC%E7%B4%85%E9%AD%94%E9%A4%A8VS%E3%82%A2%E3%83%AA%E3%82%B9%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/a/a0/ns6%3A%E3%83%90%E3%83%8B%E3%83%BC%E7%B4%85%E9%AD%94%E9%A4%A8VS%E3%82%A2%E3%83%AA%E3%82%B9%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
 
 同人志预览图片 | 踏月
 

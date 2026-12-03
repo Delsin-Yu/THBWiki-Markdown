@@ -1,6 +1,6 @@
 # 文件:莲台野夜行cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3A%E8%8E%B2%E5%8F%B0%E9%87%8E%E5%A4%9C%E8%A1%8Ccover4%2Ejpg.html -->
+<!-- source html: file/c/ce/ns6%3A%E8%8E%B2%E5%8F%B0%E9%87%8E%E5%A4%9C%E8%A1%8Ccover4%2Ejpg.html -->
 
 官方CD光盘扫图 | 莲台野夜行
 

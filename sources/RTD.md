@@ -1,6 +1,6 @@
 # 金画輪
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\8\8d\ns0%3A%E9%87%91%E7%94%BB%E8%BC%AA.html -->
+<!-- source html: main/8/8d/ns0%3A%E9%87%91%E7%94%BB%E8%BC%AA.html -->
 
 金画輪 ，于 2011 年成立，主要制作 同人志 的日本同人社团，主催是 しろまきみずが，曾以 RTD 名义活动，当前状态为 活动
 

@@ -1,6 +1,6 @@
 # 文件:幻想再読YELLOW预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\76\ns6%3A%E5%B9%BB%E6%83%B3%E5%86%8D%E8%AA%ADYELLOW%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/7/76/ns6%3A%E5%B9%BB%E6%83%B3%E5%86%8D%E8%AA%ADYELLOW%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 ぜのさいど | 同人志预览图片
 

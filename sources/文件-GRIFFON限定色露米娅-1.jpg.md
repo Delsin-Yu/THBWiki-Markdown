@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色露米娅-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a7\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E9%9C%B2%E7%B1%B3%E5%A8%85-1%2Ejpg.html -->
+<!-- source html: file/a/a7/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E9%9C%B2%E7%B1%B3%E5%A8%85-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 露米娅
 

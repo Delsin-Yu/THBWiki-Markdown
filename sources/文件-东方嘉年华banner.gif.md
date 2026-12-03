@@ -1,6 +1,6 @@
 # 文件:东方嘉年华banner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\01\ns6%3A%E4%B8%9C%E6%96%B9%E5%98%89%E5%B9%B4%E5%8D%8Ebanner%2Egif.html -->
+<!-- source html: file/0/01/ns6%3A%E4%B8%9C%E6%96%B9%E5%98%89%E5%B9%B4%E5%8D%8Ebanner%2Egif.html -->
 
 东方嘉年华 | 活动Banner
 

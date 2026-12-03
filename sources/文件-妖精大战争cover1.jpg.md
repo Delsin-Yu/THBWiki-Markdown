@@ -1,6 +1,6 @@
 # 文件:妖精大战争cover1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b6\ns6%3A%E5%A6%96%E7%B2%BE%E5%A4%A7%E6%88%98%E4%BA%89cover1%2Ejpg.html -->
+<!-- source html: file/b/b6/ns6%3A%E5%A6%96%E7%B2%BE%E5%A4%A7%E6%88%98%E4%BA%89cover1%2Ejpg.html -->
 
 妖精大战争 | 官方游戏光盘扫图
 

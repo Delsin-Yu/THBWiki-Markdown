@@ -1,6 +1,6 @@
 # 文件:射命丸文_设定画（ZUN）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6e\ns6%3A%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88ZUN%EF%BC%89%2Epng.html -->
+<!-- source html: file/6/6e/ns6%3A%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88ZUN%EF%BC%89%2Epng.html -->
 
 ZUN绘 | 东方外来韦编 | 射命丸文 | 角色设定
 

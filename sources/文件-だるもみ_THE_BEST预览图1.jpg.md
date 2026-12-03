@@ -1,6 +1,6 @@
 # 文件:だるもみ_THE_BEST预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\ff\ns6%3A%E3%81%A0%E3%82%8B%E3%82%82%E3%81%BF_THE_BEST%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/f/ff/ns6%3A%E3%81%A0%E3%82%8B%E3%82%82%E3%81%BF_THE_BEST%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人志预览图片 | 見切り発車
 

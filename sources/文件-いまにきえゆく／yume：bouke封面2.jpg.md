@@ -1,6 +1,6 @@
 # 文件:いまにきえゆく／yume：bouke封面2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\42\ns6%3A%E3%81%84%E3%81%BE%E3%81%AB%E3%81%8D%E3%81%88%E3%82%86%E3%81%8F%EF%BC%8Fyume%EF%BC%9Abouke%E5%B0%81%E9%9D%A22%2Ejpg.html -->
+<!-- source html: file/4/42/ns6%3A%E3%81%84%E3%81%BE%E3%81%AB%E3%81%8D%E3%81%88%E3%82%86%E3%81%8F%EF%BC%8Fyume%EF%BC%9Abouke%E5%B0%81%E9%9D%A22%2Ejpg.html -->
 
 4989 | AzeLye
 

@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土琪露诺-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3f\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
+<!-- source html: file/3/3f/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E7%90%AA%E9%9C%B2%E8%AF%BA-1%2Ejpg.html -->
 
 Good_Smile_Company | 模型预览图片 | 琪露诺
 

@@ -1,6 +1,6 @@
 # 文件:thd2华扇万宝槌.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\00\ns6%3Athd2%E5%8D%8E%E6%89%87%E4%B8%87%E5%AE%9D%E6%A7%8C%2Epng.html -->
+<!-- source html: file/0/00/ns6%3Athd2%E5%8D%8E%E6%89%87%E4%B8%87%E5%AE%9D%E6%A7%8C%2Epng.html -->
 
 东方DOTS玩家社群
 

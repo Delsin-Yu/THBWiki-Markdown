@@ -1,6 +1,6 @@
 # 文件:成都THONLYLOGO3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3c\ns6%3A%E6%88%90%E9%83%BDTHONLYLOGO3%2Ejpg.html -->
+<!-- source html: file/3/3c/ns6%3A%E6%88%90%E9%83%BDTHONLYLOGO3%2Ejpg.html -->
 
 东方收获祭_Touhou_Harverst_Festival | 活动LOGO
 

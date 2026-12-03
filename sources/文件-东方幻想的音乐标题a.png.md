@@ -1,6 +1,6 @@
 # 文件:东方幻想的音乐标题a.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\86\ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E7%9A%84%E9%9F%B3%E4%B9%90%E6%A0%87%E9%A2%98a%2Epng.html -->
+<!-- source html: file/8/86/ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E7%9A%84%E9%9F%B3%E4%B9%90%E6%A0%87%E9%A2%98a%2Epng.html -->
 
 东方幻想的音乐 | 幻乐团官网
 

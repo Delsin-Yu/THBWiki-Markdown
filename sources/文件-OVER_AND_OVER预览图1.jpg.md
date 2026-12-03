@@ -1,6 +1,6 @@
 # 文件:OVER_AND_OVER预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e4\ns6%3AOVER_AND_OVER%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/e4/ns6%3AOVER_AND_OVER%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 EnHANCE_HEART | 同人志预览图片
 

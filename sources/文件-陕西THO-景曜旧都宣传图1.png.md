@@ -1,6 +1,6 @@
 # 文件:陕西THO-景曜旧都宣传图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\85\ns6%3A%E9%99%95%E8%A5%BFTHO-%E6%99%AF%E6%9B%9C%E6%97%A7%E9%83%BD%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/8/85/ns6%3A%E9%99%95%E8%A5%BFTHO-%E6%99%AF%E6%9B%9C%E6%97%A7%E9%83%BD%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Epng.html -->
 
 长乐未央
 

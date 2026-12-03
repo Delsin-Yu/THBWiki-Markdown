@@ -1,6 +1,6 @@
 # 文件:东方文果真报flap1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bf\ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E6%9E%9C%E7%9C%9F%E6%8A%A5flap1%2Ejpg.html -->
+<!-- source html: file/b/bf/ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E6%9E%9C%E7%9C%9F%E6%8A%A5flap1%2Ejpg.html -->
 
 东方文果真报
 

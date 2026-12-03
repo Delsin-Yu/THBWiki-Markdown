@@ -1,6 +1,6 @@
 # 文件:GRIFFON蜜瓜色伊吹萃香-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\97\ns6%3AGRIFFON%E8%9C%9C%E7%93%9C%E8%89%B2%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99-2%2Ejpg.html -->
+<!-- source html: file/9/97/ns6%3AGRIFFON%E8%9C%9C%E7%93%9C%E8%89%B2%E4%BC%8A%E5%90%B9%E8%90%83%E9%A6%99-2%2Ejpg.html -->
 
 GRIFFON | 伊吹萃香 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:东方Project×CURE_MAID_CAFÉ情人节也是东方Collaboration_Cafe插画.webp
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f3\ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97CURE_MAID_CAF%C3%89%E6%83%85%E4%BA%BA%E8%8A%82%E4%B9%9F%E6%98%AF%E4%B8%9C%E6%96%B9Collaboration_Cafe%E6%8F%92%E7%94%BB%2Ewebp.html -->
+<!-- source html: file/f/f3/ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97CURE_MAID_CAF%C3%89%E6%83%85%E4%BA%BA%E8%8A%82%E4%B9%9F%E6%98%AF%E4%B8%9C%E6%96%B9Collaboration_Cafe%E6%8F%92%E7%94%BB%2Ewebp.html -->
 
 东方Project×百货商场活动
 

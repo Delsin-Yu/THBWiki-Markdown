@@ -1,6 +1,6 @@
 # 文件:社绘录·卷二·Kaze_omoide预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8d\ns6%3A%E7%A4%BE%E7%BB%98%E5%BD%95%C2%B7%E5%8D%B7%E4%BA%8C%C2%B7Kaze_omoide%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/8/8d/ns6%3A%E7%A4%BE%E7%BB%98%E5%BD%95%C2%B7%E5%8D%B7%E4%BA%8C%C2%B7Kaze_omoide%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 KOCHIYA | 同人志预览图片
 

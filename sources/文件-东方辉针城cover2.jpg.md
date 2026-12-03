@@ -1,6 +1,6 @@
 # 文件:东方辉针城cover2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a6\ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E5%9F%8Ecover2%2Ejpg.html -->
+<!-- source html: file/a/a6/ns6%3A%E4%B8%9C%E6%96%B9%E8%BE%89%E9%92%88%E5%9F%8Ecover2%2Ejpg.html -->
 
 东方辉针城 | 官方游戏光盘扫图 | 官方游戏光盘说明书
 

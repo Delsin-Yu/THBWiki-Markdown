@@ -1,6 +1,6 @@
 # 文件:怪绮谈爱丽丝EX攻击.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\85\ns6%3A%E6%80%AA%E7%BB%AE%E8%B0%88%E7%88%B1%E4%B8%BD%E4%B8%9DEX%E6%94%BB%E5%87%BB%2Ejpeg.html -->
+<!-- source html: file/8/85/ns6%3A%E6%80%AA%E7%BB%AE%E8%B0%88%E7%88%B1%E4%B8%BD%E4%B8%9DEX%E6%94%BB%E5%87%BB%2Ejpeg.html -->
 
 东方怪绮谈
 

@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/键山雏
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\c\ca\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%94%AE%E5%B1%B1%E9%9B%8F.html -->
+<!-- source html: main/c/ca/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%94%AE%E5%B1%B1%E9%9B%8F.html -->
 
 东方DOTS玩家社群
 

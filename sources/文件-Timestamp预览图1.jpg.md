@@ -1,6 +1,6 @@
 # 文件:Timestamp预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2c\ns6%3ATimestamp%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/2/2c/ns6%3ATimestamp%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 下策者宣言 | 同人志预览图片
 

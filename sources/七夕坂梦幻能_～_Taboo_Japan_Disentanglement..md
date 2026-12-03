@@ -1,6 +1,6 @@
 # 七夕坂梦幻能
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\98\ns0%3A%E4%B8%83%E5%A4%95%E5%9D%82%E6%A2%A6%E5%B9%BB%E8%83%BD.html -->
+<!-- source html: main/9/98/ns0%3A%E4%B8%83%E5%A4%95%E5%9D%82%E6%A2%A6%E5%B9%BB%E8%83%BD.html -->
 
 官方专辑
 

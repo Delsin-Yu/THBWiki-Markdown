@@ -1,6 +1,6 @@
 # 文件:「Subterranean_Sun」（地灵殿2）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6c\ns6%3A%E3%80%8CSubterranean_Sun%E3%80%8D%EF%BC%88%E5%9C%B0%E7%81%B5%E6%AE%BF2%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/6/6c/ns6%3A%E3%80%8CSubterranean_Sun%E3%80%8D%EF%BC%88%E5%9C%B0%E7%81%B5%E6%AE%BF2%EF%BC%89%2Ejpg.html -->
 
 东方地灵殿 | 敌机符卡 | 灵乌路空
 

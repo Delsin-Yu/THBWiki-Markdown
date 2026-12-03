@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定2P色射命丸文-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9c\ns6%3AGRIFFON%E9%99%90%E5%AE%9A2P%E8%89%B2%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-2%2Ejpg.html -->
+<!-- source html: file/9/9c/ns6%3AGRIFFON%E9%99%90%E5%AE%9A2P%E8%89%B2%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-2%2Ejpg.html -->
 
 GRIFFON | 射命丸文 | 模型预览图片
 

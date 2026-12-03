@@ -1,6 +1,6 @@
 # 文件:4989banner3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b4\ns6%3A4989banner3%2Epng.html -->
+<!-- source html: file/b/b4/ns6%3A4989banner3%2Epng.html -->
 
 4989 | 社团LOGO
 

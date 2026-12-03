@@ -1,6 +1,6 @@
 # 文件:寿屋KOTOBUKIYA松倉ねむver博丽灵梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cc\ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYA%E6%9D%BE%E5%80%89%E3%81%AD%E3%82%80ver%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/c/cc/ns6%3A%E5%AF%BF%E5%B1%8BKOTOBUKIYA%E6%9D%BE%E5%80%89%E3%81%AD%E3%82%80ver%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
 
 博丽灵梦 | 寿屋KOTOBUKIYA | 模型预览图片
 

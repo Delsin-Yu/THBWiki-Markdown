@@ -1,6 +1,6 @@
 # 文件:东方心绮楼back2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\be\ns6%3A%E4%B8%9C%E6%96%B9%E5%BF%83%E7%BB%AE%E6%A5%BCback2%2Epng.html -->
+<!-- source html: file/b/be/ns6%3A%E4%B8%9C%E6%96%B9%E5%BF%83%E7%BB%AE%E6%A5%BCback2%2Epng.html -->
 
 东方心绮楼结局图
 

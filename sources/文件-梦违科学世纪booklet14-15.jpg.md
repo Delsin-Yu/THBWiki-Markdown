@@ -1,6 +1,6 @@
 # 文件:梦违科学世纪booklet14-15.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e1\ns6%3A%E6%A2%A6%E8%BF%9D%E7%A7%91%E5%AD%A6%E4%B8%96%E7%BA%AAbooklet14-15%2Ejpg.html -->
+<!-- source html: file/e/e1/ns6%3A%E6%A2%A6%E8%BF%9D%E7%A7%91%E5%AD%A6%E4%B8%96%E7%BA%AAbooklet14-15%2Ejpg.html -->
 
 官方CD光盘扫图 | 梦违科学世纪
 

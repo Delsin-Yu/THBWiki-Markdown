@@ -1,6 +1,6 @@
 # 文件:AMAKUNI志上限定比那名居天子-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d8\ns6%3AAMAKUNI%E5%BF%97%E4%B8%8A%E9%99%90%E5%AE%9A%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90-3%2Ejpg.html -->
+<!-- source html: file/d/d8/ns6%3AAMAKUNI%E5%BF%97%E4%B8%8A%E9%99%90%E5%AE%9A%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90-3%2Ejpg.html -->
 
 AMAKUNI | 模型预览图片 | 比那名居天子
 

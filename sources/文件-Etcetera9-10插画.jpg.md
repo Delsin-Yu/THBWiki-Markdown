@@ -1,6 +1,6 @@
 # 文件:Etcetera9-10插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ad\ns6%3AEtcetera9-10%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/a/ad/ns6%3AEtcetera9-10%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 Etcetera
 

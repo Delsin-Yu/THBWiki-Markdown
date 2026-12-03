@@ -1,6 +1,6 @@
 # 文件:Hunted_Hunter预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3e\ns6%3AHunted_Hunter%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/3/3e/ns6%3AHunted_Hunter%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 GRINP | 同人志预览图片
 

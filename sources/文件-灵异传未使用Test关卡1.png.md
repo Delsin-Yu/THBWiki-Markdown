@@ -1,6 +1,6 @@
 # 文件:灵异传未使用Test关卡1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fa\ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E6%9C%AA%E4%BD%BF%E7%94%A8Test%E5%85%B3%E5%8D%A11%2Epng.html -->
+<!-- source html: file/f/fa/ns6%3A%E7%81%B5%E5%BC%82%E4%BC%A0%E6%9C%AA%E4%BD%BF%E7%94%A8Test%E5%85%B3%E5%8D%A11%2Epng.html -->
 
 东方灵异传
 

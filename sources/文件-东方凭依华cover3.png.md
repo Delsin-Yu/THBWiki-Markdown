@@ -1,6 +1,6 @@
 # 文件:东方凭依华cover3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d8\ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8Ecover3%2Epng.html -->
+<!-- source html: file/d/d8/ns6%3A%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8Ecover3%2Epng.html -->
 
 东方凭依华 | 官方游戏光盘扫图
 

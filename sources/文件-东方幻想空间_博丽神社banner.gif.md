@@ -1,6 +1,6 @@
 # 文件:东方幻想空间_博丽神社banner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\61\ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E7%A9%BA%E9%97%B4_%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BEbanner%2Egif.html -->
+<!-- source html: file/6/61/ns6%3A%E4%B8%9C%E6%96%B9%E5%B9%BB%E6%83%B3%E7%A9%BA%E9%97%B4_%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BEbanner%2Egif.html -->
 
 上海爱丽丝幻乐团 | 幻乐团官网
 

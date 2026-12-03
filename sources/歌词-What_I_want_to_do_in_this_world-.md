@@ -1,6 +1,6 @@
 # 歌词:What_I_want_to_do_in_this_world?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\02\ns512%3AWhat_I_want_to_do_in_this_world%3F.html -->
+<!-- source html: main/0/02/ns512%3AWhat_I_want_to_do_in_this_world%3F.html -->
 
 C-CLAYS | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 英文歌词
 

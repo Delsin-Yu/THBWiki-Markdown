@@ -1,6 +1,6 @@
 # 文件:Kazami_Yuka.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\73\ns6%3AKazami_Yuka%2Epng.html -->
+<!-- source html: file/7/73/ns6%3AKazami_Yuka%2Epng.html -->
 
 幽香
 

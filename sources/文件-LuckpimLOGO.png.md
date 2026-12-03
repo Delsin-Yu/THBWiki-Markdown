@@ -1,6 +1,6 @@
 # 文件:LuckpimLOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8f\ns6%3ALuckpimLOGO%2Epng.html -->
+<!-- source html: file/8/8f/ns6%3ALuckpimLOGO%2Epng.html -->
 
 Luckpim | 企业LOGO
 

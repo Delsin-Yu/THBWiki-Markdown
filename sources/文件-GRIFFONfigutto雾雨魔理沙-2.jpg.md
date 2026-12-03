@@ -1,6 +1,6 @@
 # 文件:GRIFFONfigutto雾雨魔理沙-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ed\ns6%3AGRIFFONfigutto%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
+<!-- source html: file/e/ed/ns6%3AGRIFFONfigutto%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 雾雨魔理沙
 

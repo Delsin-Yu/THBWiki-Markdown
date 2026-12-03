@@ -1,6 +1,6 @@
 # 文件:thd2华扇熊灵.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7e\ns6%3Athd2%E5%8D%8E%E6%89%87%E7%86%8A%E7%81%B5%2Epng.html -->
+<!-- source html: file/7/7e/ns6%3Athd2%E5%8D%8E%E6%89%87%E7%86%8A%E7%81%B5%2Epng.html -->
 
 东方DOTS玩家社群
 

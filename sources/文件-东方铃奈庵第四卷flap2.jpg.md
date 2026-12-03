@@ -1,6 +1,6 @@
 # 文件:东方铃奈庵第四卷flap2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f4\ns6%3A%E4%B8%9C%E6%96%B9%E9%93%83%E5%A5%88%E5%BA%B5%E7%AC%AC%E5%9B%9B%E5%8D%B7flap2%2Ejpg.html -->
+<!-- source html: file/f/f4/ns6%3A%E4%B8%9C%E6%96%B9%E9%93%83%E5%A5%88%E5%BA%B5%E7%AC%AC%E5%9B%9B%E5%8D%B7flap2%2Ejpg.html -->
 
 东方铃奈庵
 

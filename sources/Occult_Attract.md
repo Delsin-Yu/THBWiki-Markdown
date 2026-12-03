@@ -1,11 +1,12 @@
 # 灵异任你选
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\1a\ns0%3A%E7%81%B5%E5%BC%82%E4%BB%BB%E4%BD%A0%E9%80%89.html -->
+<!-- source html: main/1/1a/ns0%3A%E7%81%B5%E5%BC%82%E4%BB%BB%E4%BD%A0%E9%80%89.html -->
 
 由 あきやまうに 创作的官方曲目，原名 オカルトアラカルト
 
 本页是关于东方Project  
  **原作音乐** 的词条
+
 ## 目录
 
 - [1 基本信息](#基本信息)
@@ -36,11 +37,13 @@
 
 
 
+
 ## 基本信息
 
 <table><tbody><tr><td style="width:120px"><b>曲名</b></td><td style="width:320px">オカルトアラカルト</td></tr><tr><td><b>译名</b></td><td>灵异任你选</td></tr><tr><td><b>英文译名</b></td><td>Occult à la Carte</td></tr><tr><td><b>作曲</b></td><td><a href="./あきやまうに.md" title="あきやまうに">あきやまうに</a></td></tr><tr><th style="text-align: left;"><b>类型</b></th><td>新曲</td></tr></tbody></table>
 
 灵异任你选（曲目） - 由 あきやまうに 创作的官方曲目，原名 オカルトアラカルト
+
 ## 出现作品
 
 <table>
@@ -54,10 +57,13 @@
 </tbody></table>
 
 
+
 ## 音乐文件
+
 ### 深秘乐曲集
 
 <table><tbody><tr class="mw-empty-elt"></tr><tr><td width="100"><b>官方MIDI</b></td><td>无官方MIDI</td></tr><tr><td><b>MP3格式</b></td><td><a href="./文件-TFM-007a_04.mp3.md" title="文件:TFM-007a 04.mp3">TFM-007a_04.mp3</a><br><audio src="https://upload.thwiki.cc/1/1f/TFM-007a_04.mp3" loop="" controls="" preload="none"></audio></td></tr><tr><td><b>源文件格式</b></td><td>track04.cda（CD）</td></tr><tr><td><b>音轨时长</b></td><td>3:34</td></tr></tbody></table>
+
 
 
 ### 东方外来韦编弐
@@ -65,19 +71,25 @@
 <table><tbody><tr class="mw-empty-elt"></tr><tr><td width="100"><b>官方MIDI</b></td><td>无官方MIDI</td></tr><tr><td><b>MP3格式</b></td><td><a href="./文件-SCoOW02_01.mp3.md" title="文件:SCoOW02 01.mp3">SCoOW02_01.mp3</a><br><audio src="https://upload.thwiki.cc/5/5b/SCoOW02_01.mp3" loop="" controls="" preload="none"></audio></td></tr><tr><td><b>源文件格式</b></td><td>track01.cda（CD）</td></tr><tr><td><b>音轨时长</b></td><td>3:38</td></tr></tbody></table>
 
 
+
 ### 深秘乐曲集·补
 
 <table><tbody><tr class="mw-empty-elt"></tr><tr><td width="100"><b>官方MIDI</b></td><td>无官方MIDI</td></tr><tr><td><b>MP3格式</b></td><td><a href="./文件-TFM-008_04.mp3.md" title="文件:TFM-008 04.mp3">TFM-008_04.mp3</a><br><audio src="https://upload.thwiki.cc/a/a0/TFM-008_04.mp3" loop="" controls="" preload="none"></audio></td></tr><tr><td><b>源文件格式</b></td><td>track04.cda（CD）</td></tr><tr><td><b>音轨时长</b></td><td>3:33</td></tr></tbody></table>
 
 
+
 ## 说明文本
+
 ### 东方外来韦编弐
 「深秘录」中的关卡曲子「」的改编曲。  
 在例大祭的PV和试玩台中都使用了。虽然节拍相同，  
 但多亏了にいむ先生的吉他让人感觉更为激烈了。  
 &lt;comment from [あきやまうに](./あきやまうに.md)&gt;
+
 ## 其他资料
+
 ### 乐理资讯
+
 ### 分析考据
   
  **オカルトアラカルト**  灵异任你选
@@ -97,6 +109,7 @@
 
 - オカルトアトラクト（Occult Attract）
   - 改编自“オカルトアラカルト”（灵异任你选）。
+
 
 
 ### 二次同人数据

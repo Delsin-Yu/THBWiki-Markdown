@@ -1,6 +1,6 @@
 # 文件:假面骑士BLACK.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b5\ns6%3A%E5%81%87%E9%9D%A2%E9%AA%91%E5%A3%ABBLACK%2Ejpg.html -->
+<!-- source html: file/b/b5/ns6%3A%E5%81%87%E9%9D%A2%E9%AA%91%E5%A3%ABBLACK%2Ejpg.html -->
 
 圣白莲
 

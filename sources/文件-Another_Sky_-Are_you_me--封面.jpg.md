@@ -1,6 +1,6 @@
 # 文件:Another_Sky_-Are_you_me?-封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3AAnother_Sky_-Are_you_me%3F-%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/5/5b/ns6%3AAnother_Sky_-Are_you_me%3F-%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 专辑封面 | 封面图片 | 船底船長室
 

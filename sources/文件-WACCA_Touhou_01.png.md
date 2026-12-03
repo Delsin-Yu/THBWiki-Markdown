@@ -1,6 +1,6 @@
 # 文件:WACCA_Touhou_01.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3AWACCA_Touhou_01%2Epng.html -->
+<!-- source html: file/4/4d/ns6%3AWACCA_Touhou_01%2Epng.html -->
 
 Marvelous
 

@@ -1,6 +1,6 @@
 # 文件:Elex_Media_KomputindoLOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c8\ns6%3AElex_Media_KomputindoLOGO%2Ejpg.html -->
+<!-- source html: file/c/c8/ns6%3AElex_Media_KomputindoLOGO%2Ejpg.html -->
 
 Elex_Media_Komputindo | 企业LOGO
 

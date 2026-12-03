@@ -1,6 +1,6 @@
 # 文件:pd采访_7.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\66\ns6%3Apd%E9%87%87%E8%AE%BF_7%2Ejpg.html -->
+<!-- source html: file/6/66/ns6%3Apd%E9%87%87%E8%AE%BF_7%2Ejpg.html -->
 
 D.N.A. | JYUNYA | Play,Doujin! | Ruw | ZUN | 伊东章成 | 采访 | 響谷ゆろ
 

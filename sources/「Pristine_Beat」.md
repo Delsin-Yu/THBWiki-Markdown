@@ -1,6 +1,6 @@
 # Pristine_Beat
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\df\ns0%3APristine_Beat.html -->
+<!-- source html: main/d/df/ns0%3APristine_Beat.html -->
 
 官方符卡
 

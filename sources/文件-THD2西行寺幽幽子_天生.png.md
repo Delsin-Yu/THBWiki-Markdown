@@ -1,6 +1,6 @@
 # 文件:THD2西行寺幽幽子_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\13\ns6%3ATHD2%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/1/13/ns6%3ATHD2%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 THD2
 

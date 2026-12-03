@@ -1,6 +1,6 @@
 # 文件:灵烈传奴隶商人组GoodEnding3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1c\ns6%3A%E7%81%B5%E7%83%88%E4%BC%A0%E5%A5%B4%E9%9A%B6%E5%95%86%E4%BA%BA%E7%BB%84GoodEnding3%2Epng.html -->
+<!-- source html: file/1/1c/ns6%3A%E7%81%B5%E7%83%88%E4%BC%A0%E5%A5%B4%E9%9A%B6%E5%95%86%E4%BA%BA%E7%BB%84GoodEnding3%2Epng.html -->
 
 トリック・ノスタルジー
 

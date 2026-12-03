@@ -1,6 +1,6 @@
 # 文件:东方紫香花（CD）BK004.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ad\ns6%3A%E4%B8%9C%E6%96%B9%E7%B4%AB%E9%A6%99%E8%8A%B1%EF%BC%88CD%EF%BC%89BK004%2Ejpg.html -->
+<!-- source html: file/a/ad/ns6%3A%E4%B8%9C%E6%96%B9%E7%B4%AB%E9%A6%99%E8%8A%B1%EF%BC%88CD%EF%BC%89BK004%2Ejpg.html -->
 
 东方紫香花
 

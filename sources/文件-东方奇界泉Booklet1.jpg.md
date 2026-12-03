@@ -1,6 +1,6 @@
 # 文件:东方奇界泉Booklet1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a2\ns6%3A%E4%B8%9C%E6%96%B9%E5%A5%87%E7%95%8C%E6%B3%89Booklet1%2Ejpg.html -->
+<!-- source html: file/a/a2/ns6%3A%E4%B8%9C%E6%96%B9%E5%A5%87%E7%95%8C%E6%B3%89Booklet1%2Ejpg.html -->
 
 スタジオネネム
 

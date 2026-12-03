@@ -1,6 +1,6 @@
 # 文件:CosLily!!预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3ACosLily%21%21%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/4/4d/ns6%3ACosLily%21%21%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 同人志预览图片 | 夢見里
 

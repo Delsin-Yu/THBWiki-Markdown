@@ -1,6 +1,6 @@
 # 文件:smw.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3Asmw%2Epng.html -->
+<!-- source html: file/3/38/ns6%3Asmw%2Epng.html -->
 
 帮助文档
 

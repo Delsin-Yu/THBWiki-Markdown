@@ -1,6 +1,6 @@
 # 文件:东方蓬莱祭banner1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fe\ns6%3A%E4%B8%9C%E6%96%B9%E8%93%AC%E8%8E%B1%E7%A5%ADbanner1%2Ejpg.html -->
+<!-- source html: file/f/fe/ns6%3A%E4%B8%9C%E6%96%B9%E8%93%AC%E8%8E%B1%E7%A5%ADbanner1%2Ejpg.html -->
 
 东方蓬莱祭 | 活动LOGO
 

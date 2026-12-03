@@ -1,6 +1,6 @@
 # 文件:东方深秘录cover3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3A%E4%B8%9C%E6%96%B9%E6%B7%B1%E7%A7%98%E5%BD%95cover3%2Ejpg.html -->
+<!-- source html: file/5/53/ns6%3A%E4%B8%9C%E6%96%B9%E6%B7%B1%E7%A7%98%E5%BD%95cover3%2Ejpg.html -->
 
 东方深秘录 | 官方游戏光盘扫图
 

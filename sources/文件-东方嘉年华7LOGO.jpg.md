@@ -1,11 +1,12 @@
 # 文件:东方嘉年华7LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8e\ns6%3A%E4%B8%9C%E6%96%B9%E5%98%89%E5%B9%B4%E5%8D%8E7LOGO%2Ejpg.html -->
+<!-- source html: file/8/8e/ns6%3A%E4%B8%9C%E6%96%B9%E5%98%89%E5%B9%B4%E5%8D%8E7LOGO%2Ejpg.html -->
 
 东方嘉年华 | 活动LOGO
 
 ```
 源地址：[[1]](http://technetium.jp/toho-carnival/imege/logo_TC07.jpg)
+
 ```
 
 

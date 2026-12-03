@@ -1,6 +1,6 @@
 # 文件:八云馆Yakumobar／角色日书签预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\93\ns6%3A%E5%85%AB%E4%BA%91%E9%A6%86Yakumobar%EF%BC%8F%E8%A7%92%E8%89%B2%E6%97%A5%E4%B9%A6%E7%AD%BE%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/9/93/ns6%3A%E5%85%AB%E4%BA%91%E9%A6%86Yakumobar%EF%BC%8F%E8%A7%92%E8%89%B2%E6%97%A5%E4%B9%A6%E7%AD%BE%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 八云馆Yakumobar | 周边预览图片
 

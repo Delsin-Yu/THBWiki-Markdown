@@ -1,6 +1,6 @@
 # 文件:shooting_star（H2O）预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b1\ns6%3Ashooting_star%EF%BC%88H2O%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/b/b1/ns6%3Ashooting_star%EF%BC%88H2O%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 H2O | 同人志预览图片
 

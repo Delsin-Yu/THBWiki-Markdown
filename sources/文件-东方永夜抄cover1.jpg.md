@@ -1,6 +1,6 @@
 # 文件:东方永夜抄cover1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c0\ns6%3A%E4%B8%9C%E6%96%B9%E6%B0%B8%E5%A4%9C%E6%8A%84cover1%2Ejpg.html -->
+<!-- source html: file/c/c0/ns6%3A%E4%B8%9C%E6%96%B9%E6%B0%B8%E5%A4%9C%E6%8A%84cover1%2Ejpg.html -->
 
 东方永夜抄 | 官方游戏光盘扫图
 

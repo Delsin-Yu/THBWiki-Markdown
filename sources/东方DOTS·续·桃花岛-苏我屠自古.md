@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/苏我屠自古
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\03\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8B%8F%E6%88%91%E5%B1%A0%E8%87%AA%E5%8F%A4.html -->
+<!-- source html: main/0/03/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8B%8F%E6%88%91%E5%B1%A0%E8%87%AA%E5%8F%A4.html -->
 
 东方DOTS玩家社群
 

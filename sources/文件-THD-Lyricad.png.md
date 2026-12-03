@@ -1,6 +1,6 @@
 # 文件:THD-Lyricad.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ea\ns6%3ATHD-Lyricad%2Epng.html -->
+<!-- source html: file/e/ea/ns6%3ATHD-Lyricad%2Epng.html -->
 
 东方DOTS制作组
 

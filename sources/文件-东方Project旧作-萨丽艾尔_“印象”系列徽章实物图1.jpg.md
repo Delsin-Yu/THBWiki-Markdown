@@ -1,6 +1,6 @@
 # 文件:东方Project旧作-萨丽艾尔_“印象”系列徽章实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\54\ns6%3A%E4%B8%9C%E6%96%B9Project%E6%97%A7%E4%BD%9C-%E8%90%A8%E4%B8%BD%E8%89%BE%E5%B0%94_%E2%80%9C%E5%8D%B0%E8%B1%A1%E2%80%9D%E7%B3%BB%E5%88%97%E5%BE%BD%E7%AB%A0%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/5/54/ns6%3A%E4%B8%9C%E6%96%B9Project%E6%97%A7%E4%BD%9C-%E8%90%A8%E4%B8%BD%E8%89%BE%E5%B0%94_%E2%80%9C%E5%8D%B0%E8%B1%A1%E2%80%9D%E7%B3%BB%E5%88%97%E5%BE%BD%E7%AB%A0%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 异想少女秘语集
 

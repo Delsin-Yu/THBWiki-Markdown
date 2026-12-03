@@ -1,6 +1,6 @@
 # 文件:幻想履历标题b.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\78\ns6%3A%E5%B9%BB%E6%83%B3%E5%B1%A5%E5%8E%86%E6%A0%87%E9%A2%98b%2Egif.html -->
+<!-- source html: file/7/78/ns6%3A%E5%B9%BB%E6%83%B3%E5%B1%A5%E5%8E%86%E6%A0%87%E9%A2%98b%2Egif.html -->
 
 幻乐团官网 | 幻想履历
 

@@ -1,6 +1,6 @@
 # 文件:东方求闻史纪WhiteCanvas特典2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f5\ns6%3A%E4%B8%9C%E6%96%B9%E6%B1%82%E9%97%BB%E5%8F%B2%E7%BA%AAWhiteCanvas%E7%89%B9%E5%85%B82%2Ejpg.html -->
+<!-- source html: file/f/f5/ns6%3A%E4%B8%9C%E6%96%B9%E6%B1%82%E9%97%BB%E5%8F%B2%E7%BA%AAWhiteCanvas%E7%89%B9%E5%85%B82%2Ejpg.html -->
 
 WhiteCanvas特典 | 东方求闻史纪
 

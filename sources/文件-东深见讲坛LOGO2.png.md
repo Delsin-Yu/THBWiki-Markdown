@@ -1,6 +1,6 @@
 # 文件:东深见讲坛LOGO2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9d\ns6%3A%E4%B8%9C%E6%B7%B1%E8%A7%81%E8%AE%B2%E5%9D%9BLOGO2%2Epng.html -->
+<!-- source html: file/9/9d/ns6%3A%E4%B8%9C%E6%B7%B1%E8%A7%81%E8%AE%B2%E5%9D%9BLOGO2%2Epng.html -->
 
 东深见讲坛 | 活动LOGO
 

@@ -1,6 +1,6 @@
 # 文件:Pink_Company东方超变形古明地觉-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\91\ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89-2%2Ejpg.html -->
+<!-- source html: file/9/91/ns6%3APink_Company%E4%B8%9C%E6%96%B9%E8%B6%85%E5%8F%98%E5%BD%A2%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89-2%2Ejpg.html -->
 
 Pink_Company | 古明地觉 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 歌词:ぐる☆ネーション
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\e\ec\ns512%3A%E3%81%90%E3%82%8B%E2%98%86%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.html -->
+<!-- source html: main/e/ec/ns512%3A%E3%81%90%E3%82%8B%E2%98%86%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.html -->
 
 使用了翻译表的页面 | 日文歌词 | 森羅万象 | 歌词 | 没有翻译的歌词
 

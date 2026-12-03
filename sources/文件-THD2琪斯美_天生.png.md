@@ -1,6 +1,6 @@
 # 文件:THD2琪斯美_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a0\ns6%3ATHD2%E7%90%AA%E6%96%AF%E7%BE%8E_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/a/a0/ns6%3ATHD2%E7%90%AA%E6%96%AF%E7%BE%8E_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

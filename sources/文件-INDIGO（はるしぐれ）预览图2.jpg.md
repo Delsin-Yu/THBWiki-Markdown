@@ -1,6 +1,6 @@
 # 文件:INDIGO（はるしぐれ）预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\82\ns6%3AINDIGO%EF%BC%88%E3%81%AF%E3%82%8B%E3%81%97%E3%81%90%E3%82%8C%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/8/82/ns6%3AINDIGO%EF%BC%88%E3%81%AF%E3%82%8B%E3%81%97%E3%81%90%E3%82%8C%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 はるしぐれ | 同人志预览图片
 

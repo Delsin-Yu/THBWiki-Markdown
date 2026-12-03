@@ -1,6 +1,6 @@
 # 文件:THD-Renkoe.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\76\ns6%3ATHD-Renkoe%2Ejpg.html -->
+<!-- source html: file/7/76/ns6%3ATHD-Renkoe%2Ejpg.html -->
 
 东方DOTS制作组
 

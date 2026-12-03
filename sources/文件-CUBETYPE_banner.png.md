@@ -1,6 +1,6 @@
 # 文件:CUBETYPE_banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\30\ns6%3ACUBETYPE_banner%2Epng.html -->
+<!-- source html: file/3/30/ns6%3ACUBETYPE_banner%2Epng.html -->
 
 CUBETYPE | 社团LOGO
 

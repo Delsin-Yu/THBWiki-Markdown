@@ -1,6 +1,6 @@
 # 文件:GRIFFON大德紫ver丰聪耳神子-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6b\ns6%3AGRIFFON%E5%A4%A7%E5%BE%B7%E7%B4%ABver%E4%B8%B0%E8%81%AA%E8%80%B3%E7%A5%9E%E5%AD%90-1%2Ejpg.html -->
+<!-- source html: file/6/6b/ns6%3AGRIFFON%E5%A4%A7%E5%BE%B7%E7%B4%ABver%E4%B8%B0%E8%81%AA%E8%80%B3%E7%A5%9E%E5%AD%90-1%2Ejpg.html -->
 
 GRIFFON | 丰聪耳神子 | 模型预览图片
 

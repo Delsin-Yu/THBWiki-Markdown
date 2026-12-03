@@ -1,6 +1,6 @@
 # 文件:鏡花水月-もっと!?不思議の幻想郷originalsoundtrack-封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b0\ns6%3A%E9%8F%A1%E8%8A%B1%E6%B0%B4%E6%9C%88-%E3%82%82%E3%81%A3%E3%81%A8%21%3F%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AE%E5%B9%BB%E6%83%B3%E9%83%B7originalsoundtrack-%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/b/b0/ns6%3A%E9%8F%A1%E8%8A%B1%E6%B0%B4%E6%9C%88-%E3%82%82%E3%81%A3%E3%81%A8%21%3F%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AE%E5%B9%BB%E6%83%B3%E9%83%B7originalsoundtrack-%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 AQUA_STYLE | 专辑封面 | 封面图片
 

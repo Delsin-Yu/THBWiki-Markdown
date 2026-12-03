@@ -1,6 +1,6 @@
 # 文件:东方三月精O第三卷spine.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d6\ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEO%E7%AC%AC%E4%B8%89%E5%8D%B7spine%2Ejpg.html -->
+<!-- source html: file/d/d6/ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEO%E7%AC%AC%E4%B8%89%E5%8D%B7spine%2Ejpg.html -->
 
 东方三月精_～_Oriental_Sacred_Place.
 

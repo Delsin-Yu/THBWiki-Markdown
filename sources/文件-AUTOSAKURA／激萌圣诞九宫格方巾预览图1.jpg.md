@@ -1,6 +1,6 @@
 # 文件:AUTOSAKURA／激萌圣诞九宫格方巾预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\94\ns6%3AAUTOSAKURA%EF%BC%8F%E6%BF%80%E8%90%8C%E5%9C%A3%E8%AF%9E%E4%B9%9D%E5%AE%AB%E6%A0%BC%E6%96%B9%E5%B7%BE%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/9/94/ns6%3AAUTOSAKURA%EF%BC%8F%E6%BF%80%E8%90%8C%E5%9C%A3%E8%AF%9E%E4%B9%9D%E5%AE%AB%E6%A0%BC%E6%96%B9%E5%B7%BE%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 AUTOSAKURA | 周边预览图片
 

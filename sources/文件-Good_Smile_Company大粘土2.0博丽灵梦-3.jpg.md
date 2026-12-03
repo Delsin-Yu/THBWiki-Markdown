@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土2.0博丽灵梦-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ad\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F2%2E0%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-3%2Ejpg.html -->
+<!-- source html: file/a/ad/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F2%2E0%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-3%2Ejpg.html -->
 
 Good_Smile_Company | 博丽灵梦 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定透明色八云紫-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\30\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E9%80%8F%E6%98%8E%E8%89%B2%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
+<!-- source html: file/3/30/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E9%80%8F%E6%98%8E%E8%89%B2%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
 
 GRIFFON | 八云紫 | 模型预览图片
 

@@ -1,14 +1,11 @@
 # 文件:DFMbanner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\95\ns6%3ADFMbanner%2Egif.html -->
+<!-- source html: file/9/95/ns6%3ADFMbanner%2Egif.html -->
 
 DFM | 社团LOGO
 
 
 ## 文件说明
-
-
-
 
 ---
 

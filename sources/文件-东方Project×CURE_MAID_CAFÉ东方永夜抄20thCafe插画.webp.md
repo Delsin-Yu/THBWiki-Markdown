@@ -1,6 +1,6 @@
 # 文件:东方Project×CURE_MAID_CAFÉ东方永夜抄20thCafe插画.webp
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e2\ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97CURE_MAID_CAF%C3%89%E4%B8%9C%E6%96%B9%E6%B0%B8%E5%A4%9C%E6%8A%8420thCafe%E6%8F%92%E7%94%BB%2Ewebp.html -->
+<!-- source html: file/e/e2/ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97CURE_MAID_CAF%C3%89%E4%B8%9C%E6%96%B9%E6%B0%B8%E5%A4%9C%E6%8A%8420thCafe%E6%8F%92%E7%94%BB%2Ewebp.html -->
 
 东方Project×百货商场活动
 

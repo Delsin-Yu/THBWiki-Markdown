@@ -1,11 +1,12 @@
 # 文件:东方多宴祭LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c3\ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%9A%E5%AE%B4%E7%A5%ADLOGO%2Epng.html -->
+<!-- source html: file/c/c3/ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%9A%E5%AE%B4%E7%A5%ADLOGO%2Epng.html -->
 
 东方多宴祭 | 活动LOGO
 
 ```
 源地址：[[1]](http://taensai.hanamizake.com/img/titleb.png)
+
 ```
 
 

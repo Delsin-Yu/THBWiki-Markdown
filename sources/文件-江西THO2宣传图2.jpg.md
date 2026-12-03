@@ -1,6 +1,6 @@
 # 文件:江西THO2宣传图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3A%E6%B1%9F%E8%A5%BFTHO2%E5%AE%A3%E4%BC%A0%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/c/ce/ns6%3A%E6%B1%9F%E8%A5%BFTHO2%E5%AE%A3%E4%BC%A0%E5%9B%BE2%2Ejpg.html -->
 
 江西THO-梦违赣鄱荟萃
 

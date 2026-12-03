@@ -1,6 +1,6 @@
 # 文件:WHITE_OUT预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a4\ns6%3AWHITE_OUT%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/a/a4/ns6%3AWHITE_OUT%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 ちどりあし | 同人志预览图片
 

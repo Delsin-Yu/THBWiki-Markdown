@@ -1,6 +1,6 @@
 # 文件:骊驹早鬼（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a5\ns6%3A%E9%AA%8A%E9%A9%B9%E6%97%A9%E9%AC%BC%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/a/a5/ns6%3A%E9%AA%8A%E9%A9%B9%E6%97%A9%E9%AC%BC%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

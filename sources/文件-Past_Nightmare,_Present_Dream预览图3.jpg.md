@@ -1,6 +1,6 @@
 # 文件:Past_Nightmare,_Present_Dream预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5d\ns6%3APast_Nightmare%2C_Present_Dream%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/5/5d/ns6%3APast_Nightmare%2C_Present_Dream%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 きたのさと信号場 | 同人志预览图片
 

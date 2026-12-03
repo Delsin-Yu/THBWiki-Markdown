@@ -1,6 +1,6 @@
 # 文件:永远亭长廊（永夜抄六B面）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0f\ns6%3A%E6%B0%B8%E8%BF%9C%E4%BA%AD%E9%95%BF%E5%BB%8A%EF%BC%88%E6%B0%B8%E5%A4%9C%E6%8A%84%E5%85%ADB%E9%9D%A2%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/0/0f/ns6%3A%E6%B0%B8%E8%BF%9C%E4%BA%AD%E9%95%BF%E5%BB%8A%EF%BC%88%E6%B0%B8%E5%A4%9C%E6%8A%84%E5%85%ADB%E9%9D%A2%EF%BC%89%2Ejpg.html -->
 
 东方永夜抄 | 永远亭
 

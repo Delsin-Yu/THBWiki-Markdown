@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/八云蓝
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\d\d4\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%85%AB%E4%BA%91%E8%93%9D.html -->
+<!-- source html: main/d/d4/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%85%AB%E4%BA%91%E8%93%9D.html -->
 
 东方DOTS玩家社群
 
@@ -835,24 +835,28 @@
 ### 出门装备
 ```
 [](./文件-THD2爱人卡.png.md) [](./文件-THD2秘银戒指.png.md) [](./文件-THD2雾雨魔力瓶.png.md) [](./文件-THD2思兼生命药.png.md)
+
 ```
 
 
 ### 前期装备
 ```
 [](./文件-THD2元素秘法石.png.md) [](./文件-THD2魔法使扫把.png.md)
+
 ```
 
 
 ### 核心装备
 ```
 [](./文件-THD2冰精跳跃装置.png.md) [](./文件-THD2奇迹之星.png.md) [](./文件-THD2香霖的礼服.png.md) [](./文件-THD2岗哨守卫.png.md) [](./文件-THD2侦查守卫.png.md)
+
 ```
 
 
 ### 可选装备
 ```
 [](./文件-THD2油库里之杖.png.md) [](./文件-THD2魔法使的帽子.png.md) [](./文件-THD2碎骨笛.png.md) [](./文件-THD2思兼生命智慧.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2速融的核聚变棒.png.md) [](./文件-THD2月面之弓弦.png.md) [](./文件-THD2魔人经卷.png.md)
+
 ```
 
 

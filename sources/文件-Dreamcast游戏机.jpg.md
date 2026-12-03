@@ -1,6 +1,6 @@
 # 文件:Dreamcast游戏机.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b3\ns6%3ADreamcast%E6%B8%B8%E6%88%8F%E6%9C%BA%2Ejpg.html -->
+<!-- source html: file/b/b3/ns6%3ADreamcast%E6%B8%B8%E6%88%8F%E6%9C%BA%2Ejpg.html -->
 
 西行寺幽幽子
 

@@ -1,6 +1,6 @@
 # 文件:沈阳THO4_摊位图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f0\ns6%3A%E6%B2%88%E9%98%B3THO4_%E6%91%8A%E4%BD%8D%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/f/f0/ns6%3A%E6%B2%88%E9%98%B3THO4_%E6%91%8A%E4%BD%8D%E5%9B%BE1%2Ejpg.html -->
 
 東方冴樂凜
 

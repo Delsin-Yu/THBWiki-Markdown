@@ -1,6 +1,6 @@
 # 文件:ability_thdots_nazrin05.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\58\ns6%3Aability_thdots_nazrin05%2Epng.html -->
+<!-- source html: file/5/58/ns6%3Aability_thdots_nazrin05%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:THD2藤原妹红2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3ATHD2%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A22%2Egif.html -->
+<!-- source html: file/3/38/ns6%3ATHD2%E8%97%A4%E5%8E%9F%E5%A6%B9%E7%BA%A22%2Egif.html -->
 
 THD2
 

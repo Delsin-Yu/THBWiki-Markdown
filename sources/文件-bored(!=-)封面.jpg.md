@@ -1,6 +1,6 @@
 # 文件:bored(!=?)封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\94\ns6%3Abored%28%21%3D%3F%29%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/9/94/ns6%3Abored%28%21%3D%3F%29%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 Pearls_Before_Swine | 专辑封面 | 封面图片
 

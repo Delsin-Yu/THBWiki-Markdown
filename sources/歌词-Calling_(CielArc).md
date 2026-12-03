@@ -1,6 +1,6 @@
 # 歌词:Calling（CielArc）
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b1\ns512%3ACalling%EF%BC%88CielArc%EF%BC%89.html -->
+<!-- source html: main/b/b1/ns512%3ACalling%EF%BC%88CielArc%EF%BC%89.html -->
 
 CielArc | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 英文歌词
 

@@ -1,6 +1,6 @@
 # 文件:My_Friend1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9a\ns6%3AMy_Friend1%2Ejpg.html -->
+<!-- source html: file/9/9a/ns6%3AMy_Friend1%2Ejpg.html -->
 
 My_Friend
 

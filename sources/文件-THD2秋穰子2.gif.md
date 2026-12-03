@@ -1,6 +1,6 @@
 # 文件:THD2秋穰子2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\cb\ns6%3ATHD2%E7%A7%8B%E7%A9%B0%E5%AD%902%2Egif.html -->
+<!-- source html: file/c/cb/ns6%3ATHD2%E7%A7%8B%E7%A9%B0%E5%AD%902%2Egif.html -->
 
 AvalonStudioOfficial
 

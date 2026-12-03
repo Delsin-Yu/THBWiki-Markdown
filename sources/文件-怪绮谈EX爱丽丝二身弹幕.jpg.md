@@ -1,6 +1,6 @@
 # 文件:怪绮谈EX爱丽丝二身弹幕.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\96\ns6%3A%E6%80%AA%E7%BB%AE%E8%B0%88EX%E7%88%B1%E4%B8%BD%E4%B8%9D%E4%BA%8C%E8%BA%AB%E5%BC%B9%E5%B9%95%2Ejpg.html -->
+<!-- source html: file/9/96/ns6%3A%E6%80%AA%E7%BB%AE%E8%B0%88EX%E7%88%B1%E4%B8%BD%E4%B8%9D%E4%BA%8C%E8%BA%AB%E5%BC%B9%E5%B9%95%2Ejpg.html -->
 
 东风谷早苗
 

@@ -1,6 +1,6 @@
 # 文件:CielArc／Everlasting／オリジナルＴシャツ预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\ff\ns6%3ACielArc%EF%BC%8FEverlasting%EF%BC%8F%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%EF%BC%B4%E3%82%B7%E3%83%A3%E3%83%84%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/f/ff/ns6%3ACielArc%EF%BC%8FEverlasting%EF%BC%8F%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%EF%BC%B4%E3%82%B7%E3%83%A3%E3%83%84%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 CielArc | 周边预览图片
 

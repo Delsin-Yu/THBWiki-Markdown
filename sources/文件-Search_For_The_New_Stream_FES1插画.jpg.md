@@ -1,6 +1,6 @@
 # 文件:Search_For_The_New_Stream_FES1插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fe\ns6%3ASearch_For_The_New_Stream_FES1%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/f/fe/ns6%3ASearch_For_The_New_Stream_FES1%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 Search_For_The_New_Stream_FES
 

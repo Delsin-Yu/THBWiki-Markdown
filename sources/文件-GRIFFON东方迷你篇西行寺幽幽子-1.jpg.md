@@ -1,6 +1,6 @@
 # 文件:GRIFFON东方迷你篇西行寺幽幽子-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1e\ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-1%2Ejpg.html -->
+<!-- source html: file/1/1e/ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%90-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 西行寺幽幽子
 

@@ -1,6 +1,6 @@
 # 文件:东方Inspire动画.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ee\ns6%3A%E4%B8%9C%E6%96%B9Inspire%E5%8A%A8%E7%94%BB%2Epng.html -->
+<!-- source html: file/e/ee/ns6%3A%E4%B8%9C%E6%96%B9Inspire%E5%8A%A8%E7%94%BB%2Epng.html -->
 
 Super东方投稿祭
 

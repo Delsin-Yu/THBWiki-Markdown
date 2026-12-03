@@ -1,6 +1,6 @@
 # 文件:AQUAMARINE古明地觉-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\31\ns6%3AAQUAMARINE%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89-1%2Ejpg.html -->
+<!-- source html: file/3/31/ns6%3AAQUAMARINE%E5%8F%A4%E6%98%8E%E5%9C%B0%E8%A7%89-1%2Ejpg.html -->
 
 AQUAMARINE | 古明地觉 | 模型预览图片
 

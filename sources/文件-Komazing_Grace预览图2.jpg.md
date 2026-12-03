@@ -1,6 +1,6 @@
 # 文件:Komazing_Grace预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\07\ns6%3AKomazing_Grace%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/0/07/ns6%3AKomazing_Grace%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 az | 同人志预览图片
 

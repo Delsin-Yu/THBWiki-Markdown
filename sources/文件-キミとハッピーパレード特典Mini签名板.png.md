@@ -1,6 +1,6 @@
 # 文件:キミとハッピーパレード特典Mini签名板.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b1\ns6%3A%E3%82%AD%E3%83%9F%E3%81%A8%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Epng.html -->
+<!-- source html: file/b/b1/ns6%3A%E3%82%AD%E3%83%9F%E3%81%A8%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Epng.html -->
 
 KirororO | 特典图片
 

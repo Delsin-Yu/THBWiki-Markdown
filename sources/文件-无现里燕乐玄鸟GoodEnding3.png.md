@@ -1,6 +1,6 @@
 # 文件:无现里燕乐玄鸟GoodEnding3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\11\ns6%3A%E6%97%A0%E7%8E%B0%E9%87%8C%E7%87%95%E4%B9%90%E7%8E%84%E9%B8%9FGoodEnding3%2Epng.html -->
+<!-- source html: file/1/11/ns6%3A%E6%97%A0%E7%8E%B0%E9%87%8C%E7%87%95%E4%B9%90%E7%8E%84%E9%B8%9FGoodEnding3%2Epng.html -->
 
 トリック・ノスタルジー | 连缘无现里
 

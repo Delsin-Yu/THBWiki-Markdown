@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定2P色ver红色雾雨魔理沙-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2d\ns6%3AGRIFFON%E9%99%90%E5%AE%9A2P%E8%89%B2ver%E7%BA%A2%E8%89%B2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
+<!-- source html: file/2/2d/ns6%3AGRIFFON%E9%99%90%E5%AE%9A2P%E8%89%B2ver%E7%BA%A2%E8%89%B2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 雾雨魔理沙
 

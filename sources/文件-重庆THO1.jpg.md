@@ -1,6 +1,6 @@
 # 文件:重庆THO1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9f\ns6%3A%E9%87%8D%E5%BA%86THO1%2Ejpg.html -->
+<!-- source html: file/9/9f/ns6%3A%E9%87%8D%E5%BA%86THO1%2Ejpg.html -->
 
 雾之异变
 

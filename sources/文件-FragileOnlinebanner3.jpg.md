@@ -1,6 +1,6 @@
 # 文件:FragileOnlinebanner3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5c\ns6%3AFragileOnlinebanner3%2Ejpg.html -->
+<!-- source html: file/5/5c/ns6%3AFragileOnlinebanner3%2Ejpg.html -->
 
 FragileOnline | 社团LOGO
 

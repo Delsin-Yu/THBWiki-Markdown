@@ -1,6 +1,6 @@
 # 文件:Carchariasbanner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\df\ns6%3ACarchariasbanner%2Epng.html -->
+<!-- source html: file/d/df/ns6%3ACarchariasbanner%2Epng.html -->
 
 Carcharias | 社团LOGO
 

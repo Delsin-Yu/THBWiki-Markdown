@@ -1,6 +1,6 @@
 # 文件:东方projectSTG基础百科图1-2-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7c\ns6%3A%E4%B8%9C%E6%96%B9projectSTG%E5%9F%BA%E7%A1%80%E7%99%BE%E7%A7%91%E5%9B%BE1-2-2%2Ejpg.html -->
+<!-- source html: file/7/7c/ns6%3A%E4%B8%9C%E6%96%B9projectSTG%E5%9F%BA%E7%A1%80%E7%99%BE%E7%A7%91%E5%9B%BE1-2-2%2Ejpg.html -->
 
 东方projectSTG基础百科
 

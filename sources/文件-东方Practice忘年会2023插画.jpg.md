@@ -1,6 +1,6 @@
 # 文件:东方Practice忘年会2023插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5a\ns6%3A%E4%B8%9C%E6%96%B9Practice%E5%BF%98%E5%B9%B4%E4%BC%9A2023%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/5/5a/ns6%3A%E4%B8%9C%E6%96%B9Practice%E5%BF%98%E5%B9%B4%E4%BC%9A2023%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 东方Practice
 

@@ -1,6 +1,6 @@
 # 文件:幻想侵入logo.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\65\ns6%3A%E5%B9%BB%E6%83%B3%E4%BE%B5%E5%85%A5logo%2Ejpg.html -->
+<!-- source html: file/6/65/ns6%3A%E5%B9%BB%E6%83%B3%E4%BE%B5%E5%85%A5logo%2Ejpg.html -->
 
 幻想侵入 | 社团LOGO
 

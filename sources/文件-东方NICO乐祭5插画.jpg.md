@@ -1,6 +1,6 @@
 # 文件:东方NICO乐祭5插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\39\ns6%3A%E4%B8%9C%E6%96%B9NICO%E4%B9%90%E7%A5%AD5%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/3/39/ns6%3A%E4%B8%9C%E6%96%B9NICO%E4%B9%90%E7%A5%AD5%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 东方NICO乐祭
 

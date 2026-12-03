@@ -1,6 +1,6 @@
 # 文件:东方三月精O2（CD）cover.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\59\ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEO2%EF%BC%88CD%EF%BC%89cover%2Ejpg.html -->
+<!-- source html: file/5/59/ns6%3A%E4%B8%9C%E6%96%B9%E4%B8%89%E6%9C%88%E7%B2%BEO2%EF%BC%88CD%EF%BC%89cover%2Ejpg.html -->
 
 东方三月精_～_Oriental_Sacred_Place. | 官方CD光盘扫图
 

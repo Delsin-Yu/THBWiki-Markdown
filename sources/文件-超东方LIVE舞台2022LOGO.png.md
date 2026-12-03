@@ -1,6 +1,6 @@
 # 文件:超东方LIVE舞台2022LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\74\ns6%3A%E8%B6%85%E4%B8%9C%E6%96%B9LIVE%E8%88%9E%E5%8F%B02022LOGO%2Epng.html -->
+<!-- source html: file/7/74/ns6%3A%E8%B6%85%E4%B8%9C%E6%96%B9LIVE%E8%88%9E%E5%8F%B02022LOGO%2Epng.html -->
 
 活动LOGO | 超东方LIVE舞台
 

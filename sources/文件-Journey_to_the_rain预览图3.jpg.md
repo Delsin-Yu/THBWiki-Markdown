@@ -1,6 +1,6 @@
 # 文件:Journey_to_the_rain预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ab\ns6%3AJourney_to_the_rain%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/a/ab/ns6%3AJourney_to_the_rain%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 ほかほか温もりお米ごはん | 同人志预览图片
 

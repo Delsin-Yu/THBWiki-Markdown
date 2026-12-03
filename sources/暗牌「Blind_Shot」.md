@@ -1,11 +1,10 @@
 # Blind_Shot
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\c\c8\ns0%3ABlind_Shot.html -->
+<!-- source html: main/c/c8/ns0%3ABlind_Shot.html -->
 
 乌蛇 | 连缘Project官方符牌
 
-本页是关于 **向[东方Project](./东方Project.md)  
-致敬、形式类似的作品** 的词条
+本页是关于 **向[东方Project](./东方Project.md) 致敬、形式类似的作品** 的词条
 
 <table>
 

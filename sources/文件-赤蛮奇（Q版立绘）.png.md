@@ -1,6 +1,6 @@
 # 文件:赤蛮奇（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\26\ns6%3A%E8%B5%A4%E8%9B%AE%E5%A5%87%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/2/26/ns6%3A%E8%B5%A4%E8%9B%AE%E5%A5%87%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

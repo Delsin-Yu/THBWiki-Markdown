@@ -1,6 +1,6 @@
 # 文件:THD2秋穰子.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b0\ns6%3ATHD2%E7%A7%8B%E7%A9%B0%E5%AD%90%2Epng.html -->
+<!-- source html: file/b/b0/ns6%3ATHD2%E7%A7%8B%E7%A9%B0%E5%AD%90%2Epng.html -->
 
 AvalonStudioOfficial
 

@@ -1,6 +1,6 @@
 # 文件:稀翁玉cover2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fe\ns6%3A%E7%A8%80%E7%BF%81%E7%8E%89cover2%2Epng.html -->
+<!-- source html: file/f/fe/ns6%3A%E7%A8%80%E7%BF%81%E7%8E%89cover2%2Epng.html -->
 
 稀翁玉
 

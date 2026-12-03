@@ -1,6 +1,6 @@
 # 文件:かえるさん☆ダ?KERO！封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\19\ns6%3A%E3%81%8B%E3%81%88%E3%82%8B%E3%81%95%E3%82%93%E2%98%86%E3%83%80%3FKERO%EF%BC%81%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/1/19/ns6%3A%E3%81%8B%E3%81%88%E3%82%8B%E3%81%95%E3%82%93%E2%98%86%E3%83%80%3FKERO%EF%BC%81%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 Siestail | 专辑封面 | 封面图片
 

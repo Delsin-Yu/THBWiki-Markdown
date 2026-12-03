@@ -1,6 +1,6 @@
 # 文件:七夕坂梦幻能disc.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4a\ns6%3A%E4%B8%83%E5%A4%95%E5%9D%82%E6%A2%A6%E5%B9%BB%E8%83%BDdisc%2Epng.html -->
+<!-- source html: file/4/4a/ns6%3A%E4%B8%83%E5%A4%95%E5%9D%82%E6%A2%A6%E5%B9%BB%E8%83%BDdisc%2Epng.html -->
 
 七夕坂梦幻能 | 官方CD光盘扫图
 

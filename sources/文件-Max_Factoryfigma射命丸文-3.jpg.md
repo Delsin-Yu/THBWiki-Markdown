@@ -1,6 +1,6 @@
 # 文件:Max_Factoryfigma射命丸文-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\13\ns6%3AMax_Factoryfigma%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-3%2Ejpg.html -->
+<!-- source html: file/1/13/ns6%3AMax_Factoryfigma%E5%B0%84%E5%91%BD%E4%B8%B8%E6%96%87-3%2Ejpg.html -->
 
 Max_Factory | 射命丸文 | 模型预览图片
 

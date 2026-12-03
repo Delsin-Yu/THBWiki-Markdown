@@ -1,6 +1,6 @@
 # 文件:东方红魔乡（冴月麟ver)end01.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\88\ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E9%AD%94%E4%B9%A1%EF%BC%88%E5%86%B4%E6%9C%88%E9%BA%9Fver%29end01%2Ejpg.html -->
+<!-- source html: file/8/88/ns6%3A%E4%B8%9C%E6%96%B9%E7%BA%A2%E9%AD%94%E4%B9%A1%EF%BC%88%E5%86%B4%E6%9C%88%E9%BA%9Fver%29end01%2Ejpg.html -->
 
 暗影凌萌
 

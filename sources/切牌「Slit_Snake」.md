@@ -1,11 +1,10 @@
 # Slit_Snake
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\38\ns0%3ASlit_Snake.html -->
+<!-- source html: main/3/38/ns0%3ASlit_Snake.html -->
 
 乌蛇 | 连缘Project官方符牌
 
-本页是关于 **向[东方Project](./东方Project.md)  
-致敬、形式类似的作品** 的词条
+本页是关于 **向[东方Project](./东方Project.md) 致敬、形式类似的作品** 的词条
 
 <table>
 

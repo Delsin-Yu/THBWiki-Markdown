@@ -1,6 +1,6 @@
 # 文件:S.L.C.ダイブ（Cypher）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\22\ns6%3AS%2EL%2EC%2E%E3%83%80%E3%82%A4%E3%83%96%EF%BC%88Cypher%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/2/22/ns6%3AS%2EL%2EC%2E%E3%83%80%E3%82%A4%E3%83%96%EF%BC%88Cypher%EF%BC%89%2Ejpg.html -->
 
 灵乌路空
 

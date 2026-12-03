@@ -1,6 +1,6 @@
 # 文件:《JOJO的奇妙冒险》中的镜中人.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\44\ns6%3A%E3%80%8AJOJO%E7%9A%84%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9%E3%80%8B%E4%B8%AD%E7%9A%84%E9%95%9C%E4%B8%AD%E4%BA%BA%2Ejpg.html -->
+<!-- source html: file/4/44/ns6%3A%E3%80%8AJOJO%E7%9A%84%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9%E3%80%8B%E4%B8%AD%E7%9A%84%E9%95%9C%E4%B8%AD%E4%BA%BA%2Ejpg.html -->
 
 鬼人正邪
 

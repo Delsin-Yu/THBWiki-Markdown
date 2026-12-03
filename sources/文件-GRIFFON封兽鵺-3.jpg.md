@@ -1,6 +1,6 @@
 # 文件:GRIFFON封兽鵺-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c0\ns6%3AGRIFFON%E5%B0%81%E5%85%BD%E9%B5%BA-3%2Ejpg.html -->
+<!-- source html: file/c/c0/ns6%3AGRIFFON%E5%B0%81%E5%85%BD%E9%B5%BA-3%2Ejpg.html -->
 
 GRIFFON | 封兽鵺 | 模型预览图片
 

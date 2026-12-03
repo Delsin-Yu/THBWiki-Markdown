@@ -1,6 +1,6 @@
 # 模板:Wide_image
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\other\e\ea\ns10%3AWide_image.html -->
+<!-- source html: other/e/ea/ns10%3AWide_image.html -->
 
 
 

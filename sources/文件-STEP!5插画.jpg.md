@@ -1,6 +1,6 @@
 # 文件:STEP!5插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3b\ns6%3ASTEP%215%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/3/3b/ns6%3ASTEP%215%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 STEP!
 

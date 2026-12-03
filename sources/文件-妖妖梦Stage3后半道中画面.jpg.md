@@ -1,6 +1,6 @@
 # 文件:妖妖梦Stage3后半道中画面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e6\ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6Stage3%E5%90%8E%E5%8D%8A%E9%81%93%E4%B8%AD%E7%94%BB%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/e/e6/ns6%3A%E5%A6%96%E5%A6%96%E6%A2%A6Stage3%E5%90%8E%E5%8D%8A%E9%81%93%E4%B8%AD%E7%94%BB%E9%9D%A2%2Ejpg.html -->
 
 东方妖妖梦
 

@@ -1,6 +1,6 @@
 # 文件:HHT_灵梦GE2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ae\ns6%3AHHT_%E7%81%B5%E6%A2%A6GE2%2Epng.html -->
+<!-- source html: file/a/ae/ns6%3AHHT_%E7%81%B5%E6%A2%A6GE2%2Epng.html -->
 
 原色空間
 

@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/因幡帝
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\bf\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%9B%A0%E5%B9%A1%E5%B8%9D.html -->
+<!-- source html: main/b/bf/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%9B%A0%E5%B9%A1%E5%B8%9D.html -->
 
 东方DOTS玩家社群
 

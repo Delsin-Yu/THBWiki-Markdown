@@ -1,6 +1,6 @@
 # 魔术Boom_Sorcery
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\1a\ns0%3A%E9%AD%94%E6%9C%AFBoom_Sorcery.html -->
+<!-- source html: main/1/1a/ns0%3A%E9%AD%94%E6%9C%AFBoom_Sorcery.html -->
 
 魔術Boom Sorcery ，于 2018 年成立，主要制作 同人志 的中国大陆同人社团，主催是 尽头，曾以 魔術炸彈 Sorcery 名义活动，当前状态为 活动
 

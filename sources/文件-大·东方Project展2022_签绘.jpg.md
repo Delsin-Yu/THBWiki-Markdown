@@ -1,6 +1,6 @@
 # 文件:大·东方Project展2022_签绘.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\44\ns6%3A%E5%A4%A7%C2%B7%E4%B8%9C%E6%96%B9Project%E5%B1%952022_%E7%AD%BE%E7%BB%98%2Ejpg.html -->
+<!-- source html: file/4/44/ns6%3A%E5%A4%A7%C2%B7%E4%B8%9C%E6%96%B9Project%E5%B1%952022_%E7%AD%BE%E7%BB%98%2Ejpg.html -->
 
 ZUN | 大·东方Project展
 

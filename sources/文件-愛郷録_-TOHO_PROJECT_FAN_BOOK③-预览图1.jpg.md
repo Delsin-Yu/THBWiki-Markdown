@@ -1,6 +1,6 @@
 # 文件:愛郷録_-TOHO_PROJECT_FAN_BOOK③-预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\56\ns6%3A%E6%84%9B%E9%83%B7%E9%8C%B2_-TOHO_PROJECT_FAN_BOOK%E2%91%A2-%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/5/56/ns6%3A%E6%84%9B%E9%83%B7%E9%8C%B2_-TOHO_PROJECT_FAN_BOOK%E2%91%A2-%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 オランジュ停留所 | 同人志预览图片
 

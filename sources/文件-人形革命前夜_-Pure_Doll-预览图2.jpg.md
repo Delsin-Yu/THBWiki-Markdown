@@ -1,6 +1,6 @@
 # 文件:人形革命前夜_-Pure_Doll-预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b0\ns6%3A%E4%BA%BA%E5%BD%A2%E9%9D%A9%E5%91%BD%E5%89%8D%E5%A4%9C_-Pure_Doll-%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/b/b0/ns6%3A%E4%BA%BA%E5%BD%A2%E9%9D%A9%E5%91%BD%E5%89%8D%E5%A4%9C_-Pure_Doll-%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 同人志预览图片 | 河外星系居酒屋 | 过气废萌社团
 

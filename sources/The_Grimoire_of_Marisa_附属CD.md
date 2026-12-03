@@ -1,6 +1,6 @@
 # The_Grimoire_of_Marisa/附属CD
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\16\ns0%3AThe_Grimoire_of_Marisa%2F%E9%99%84%E5%B1%9ECD.html -->
+<!-- source html: main/1/16/ns0%3AThe_Grimoire_of_Marisa%2F%E9%99%84%E5%B1%9ECD.html -->
 
 官方专辑
 

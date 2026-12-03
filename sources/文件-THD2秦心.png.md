@@ -1,6 +1,6 @@
 # 文件:THD2秦心.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\78\ns6%3ATHD2%E7%A7%A6%E5%BF%83%2Epng.html -->
+<!-- source html: file/7/78/ns6%3ATHD2%E7%A7%A6%E5%BF%83%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:Cure_Maid_Cafe博丽神社秋之祭2020插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\05\ns6%3ACure_Maid_Cafe%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E7%A7%8B%E4%B9%8B%E7%A5%AD2020%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/0/05/ns6%3ACure_Maid_Cafe%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%E7%A7%8B%E4%B9%8B%E7%A5%AD2020%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 东方Project×百货商场活动
 

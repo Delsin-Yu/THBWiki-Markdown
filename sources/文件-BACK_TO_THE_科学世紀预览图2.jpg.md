@@ -1,6 +1,6 @@
 # 文件:BACK_TO_THE_科学世紀预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f3\ns6%3ABACK_TO_THE_%E7%A7%91%E5%AD%A6%E4%B8%96%E7%B4%80%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/f/f3/ns6%3ABACK_TO_THE_%E7%A7%91%E5%AD%A6%E4%B8%96%E7%B4%80%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 ぜのさいど | 同人志预览图片
 

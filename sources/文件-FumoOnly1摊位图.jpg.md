@@ -1,6 +1,6 @@
 # 文件:FumoOnly1摊位图.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e0\ns6%3AFumoOnly1%E6%91%8A%E4%BD%8D%E5%9B%BE%2Ejpg.html -->
+<!-- source html: file/e/e0/ns6%3AFumoOnly1%E6%91%8A%E4%BD%8D%E5%9B%BE%2Ejpg.html -->
 
 FumoOnly
 

@@ -1,6 +1,6 @@
 # 文件:MCG天狗要塞00.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f8\ns6%3AMCG%E5%A4%A9%E7%8B%97%E8%A6%81%E5%A1%9E00%2Epng.html -->
+<!-- source html: file/f/f8/ns6%3AMCG%E5%A4%A9%E7%8B%97%E8%A6%81%E5%A1%9E00%2Epng.html -->
 
 MineCraft幻想乡
 

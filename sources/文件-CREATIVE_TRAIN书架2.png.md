@@ -1,6 +1,6 @@
 # 文件:CREATIVE_TRAIN书架2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\39\ns6%3ACREATIVE_TRAIN%E4%B9%A6%E6%9E%B62%2Epng.html -->
+<!-- source html: file/3/39/ns6%3ACREATIVE_TRAIN%E4%B9%A6%E6%9E%B62%2Epng.html -->
 
 ZUN
 

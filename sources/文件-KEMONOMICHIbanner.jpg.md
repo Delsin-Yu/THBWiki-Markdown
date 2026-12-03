@@ -1,6 +1,6 @@
 # 文件:KEMONOMICHIbanner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\71\ns6%3AKEMONOMICHIbanner%2Ejpg.html -->
+<!-- source html: file/7/71/ns6%3AKEMONOMICHIbanner%2Ejpg.html -->
 
 KEMONOMICHI | 社团LOGO
 

@@ -1,6 +1,6 @@
 # 文件:THD2博丽灵梦2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fc\ns6%3ATHD2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A62%2Egif.html -->
+<!-- source html: file/f/fc/ns6%3ATHD2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A62%2Egif.html -->
 
 THD2
 

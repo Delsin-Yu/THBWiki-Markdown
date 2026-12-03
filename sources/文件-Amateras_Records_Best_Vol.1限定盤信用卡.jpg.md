@@ -1,6 +1,6 @@
 # 文件:Amateras_Records_Best_Vol.1限定盤信用卡.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c6\ns6%3AAmateras_Records_Best_Vol%2E1%E9%99%90%E5%AE%9A%E7%9B%A4%E4%BF%A1%E7%94%A8%E5%8D%A1%2Ejpg.html -->
+<!-- source html: file/c/c6/ns6%3AAmateras_Records_Best_Vol%2E1%E9%99%90%E5%AE%9A%E7%9B%A4%E4%BF%A1%E7%94%A8%E5%8D%A1%2Ejpg.html -->
 
 Amateras_Records | 特典图片
 

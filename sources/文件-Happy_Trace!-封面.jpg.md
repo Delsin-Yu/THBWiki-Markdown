@@ -1,6 +1,6 @@
 # 文件:Happy_Trace!?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7c\ns6%3AHappy_Trace%21%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/7/7c/ns6%3AHappy_Trace%21%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 trainでGO!! | 同人志封面 | 封面图片
 

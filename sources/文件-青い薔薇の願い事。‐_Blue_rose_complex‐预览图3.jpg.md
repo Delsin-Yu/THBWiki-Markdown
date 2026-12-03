@@ -1,6 +1,6 @@
 # 文件:青い薔薇の願い事。‐_Blue_rose_complex‐预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\45\ns6%3A%E9%9D%92%E3%81%84%E8%96%94%E8%96%87%E3%81%AE%E9%A1%98%E3%81%84%E4%BA%8B%E3%80%82%E2%80%90_Blue_rose_complex%E2%80%90%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/4/45/ns6%3A%E9%9D%92%E3%81%84%E8%96%94%E8%96%87%E3%81%AE%E9%A1%98%E3%81%84%E4%BA%8B%E3%80%82%E2%80%90_Blue_rose_complex%E2%80%90%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 同人志预览图片 | 火豆式
 
@@ -8,6 +8,7 @@
 ## 摘要
 ```
 源地址：[蜜瓜](https://melonbooks.akamaized.net/user_data/packages/resize_image.php?image=212001165213c.jpg)
+
 ```
 
 

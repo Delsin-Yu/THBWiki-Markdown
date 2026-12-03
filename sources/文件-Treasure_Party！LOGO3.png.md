@@ -1,6 +1,6 @@
 # 文件:Treasure_Party！LOGO3.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0c\ns6%3ATreasure_Party%EF%BC%81LOGO3%2Epng.html -->
+<!-- source html: file/0/0c/ns6%3ATreasure_Party%EF%BC%81LOGO3%2Epng.html -->
 
 Treasure_Party！ | 活动LOGO
 

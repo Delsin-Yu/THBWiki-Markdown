@@ -1,6 +1,6 @@
 # 文件:HORI_LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\42\ns6%3AHORI_LOGO%2Epng.html -->
+<!-- source html: file/4/42/ns6%3AHORI_LOGO%2Epng.html -->
 
 HORI | 企业LOGO
 

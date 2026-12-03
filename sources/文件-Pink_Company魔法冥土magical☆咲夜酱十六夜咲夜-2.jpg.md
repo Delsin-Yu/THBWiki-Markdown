@@ -1,6 +1,6 @@
 # 文件:Pink_Company魔法冥土magical☆咲夜酱十六夜咲夜-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\02\ns6%3APink_Company%E9%AD%94%E6%B3%95%E5%86%A5%E5%9C%9Fmagical%E2%98%86%E5%92%B2%E5%A4%9C%E9%85%B1%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
+<!-- source html: file/0/02/ns6%3APink_Company%E9%AD%94%E6%B3%95%E5%86%A5%E5%9C%9Fmagical%E2%98%86%E5%92%B2%E5%A4%9C%E9%85%B1%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-2%2Ejpg.html -->
 
 Pink_Company | 十六夜咲夜 | 模型预览图片
 

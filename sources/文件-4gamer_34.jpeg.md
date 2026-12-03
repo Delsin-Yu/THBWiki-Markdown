@@ -1,6 +1,6 @@
 # 文件:4gamer_34.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3f\ns6%3A4gamer_34%2Ejpeg.html -->
+<!-- source html: file/3/3f/ns6%3A4gamer_34%2Ejpeg.html -->
 
 东方花映塚 | 采访
 

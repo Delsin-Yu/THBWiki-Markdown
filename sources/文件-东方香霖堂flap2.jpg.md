@@ -1,6 +1,6 @@
 # 文件:东方香霖堂flap2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\74\ns6%3A%E4%B8%9C%E6%96%B9%E9%A6%99%E9%9C%96%E5%A0%82flap2%2Ejpg.html -->
+<!-- source html: file/7/74/ns6%3A%E4%B8%9C%E6%96%B9%E9%A6%99%E9%9C%96%E5%A0%82flap2%2Ejpg.html -->
 
 东方香霖堂
 

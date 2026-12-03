@@ -1,6 +1,6 @@
 # 文件:猫耳zun&猫耳西村.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\83\ns6%3A%E7%8C%AB%E8%80%B3zun%26%E7%8C%AB%E8%80%B3%E8%A5%BF%E6%9D%91%2Epng.html -->
+<!-- source html: file/8/83/ns6%3A%E7%8C%AB%E8%80%B3zun%26%E7%8C%AB%E8%80%B3%E8%A5%BF%E6%9D%91%2Epng.html -->
 
 ZUN | niconico超会议 | 西村博之
 

@@ -1,6 +1,6 @@
 # 文件:东方艳阳抄LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f1\ns6%3A%E4%B8%9C%E6%96%B9%E8%89%B3%E9%98%B3%E6%8A%84LOGO%2Ejpg.html -->
+<!-- source html: file/f/f1/ns6%3A%E4%B8%9C%E6%96%B9%E8%89%B3%E9%98%B3%E6%8A%84LOGO%2Ejpg.html -->
 
 东方艳阳抄 | 活动LOGO
 

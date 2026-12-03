@@ -1,6 +1,6 @@
 # 文件:福建THONLY1-4.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4c\ns6%3A%E7%A6%8F%E5%BB%BATHONLY1-4%2Epng.html -->
+<!-- source html: file/4/4c/ns6%3A%E7%A6%8F%E5%BB%BATHONLY1-4%2Epng.html -->
 
 白鹭风茗
 

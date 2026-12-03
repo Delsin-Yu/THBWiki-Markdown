@@ -1,6 +1,6 @@
 # 文件:神主介绍标题b.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\57\ns6%3A%E7%A5%9E%E4%B8%BB%E4%BB%8B%E7%BB%8D%E6%A0%87%E9%A2%98b%2Epng.html -->
+<!-- source html: file/5/57/ns6%3A%E7%A5%9E%E4%B8%BB%E4%BB%8B%E7%BB%8D%E6%A0%87%E9%A2%98b%2Epng.html -->
 
 幻乐团官网 | 神主介绍
 

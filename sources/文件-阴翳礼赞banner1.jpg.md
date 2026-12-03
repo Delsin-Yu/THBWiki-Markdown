@@ -1,6 +1,6 @@
 # 文件:阴翳礼赞banner1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7d\ns6%3A%E9%98%B4%E7%BF%B3%E7%A4%BC%E8%B5%9Ebanner1%2Ejpg.html -->
+<!-- source html: file/7/7d/ns6%3A%E9%98%B4%E7%BF%B3%E7%A4%BC%E8%B5%9Ebanner1%2Ejpg.html -->
 
 活动Banner | 阴翳礼赞
 

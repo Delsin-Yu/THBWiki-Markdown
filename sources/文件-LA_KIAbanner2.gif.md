@@ -1,6 +1,6 @@
 # 文件:LA_KIAbanner2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\21\ns6%3ALA_KIAbanner2%2Egif.html -->
+<!-- source html: file/2/21/ns6%3ALA_KIAbanner2%2Egif.html -->
 
 LA_KIA | 社团LOGO
 

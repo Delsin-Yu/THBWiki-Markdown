@@ -1,6 +1,6 @@
 # 模板:Ambox
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\other\c\c8\ns10%3AAmbox.html -->
+<!-- source html: other/c/c8/ns10%3AAmbox.html -->
 
 
 

@@ -1,6 +1,6 @@
 # 言语的大魔法_～_Starry_Wisdom
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\f\f2\ns0%3A%E8%A8%80%E8%AF%AD%E7%9A%84%E5%A4%A7%E9%AD%94%E6%B3%95_%EF%BD%9E_Starry_Wisdom.html -->
+<!-- source html: main/f/f2/ns0%3A%E8%A8%80%E8%AF%AD%E7%9A%84%E5%A4%A7%E9%AD%94%E6%B3%95_%EF%BD%9E_Starry_Wisdom.html -->
 
 由 Wanwan 创作的东方风自作曲，原名 言ノ葉ノ大魔法　～ Starry Wisdom
 

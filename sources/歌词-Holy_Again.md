@@ -1,6 +1,6 @@
 # 歌词:Holy_Again
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\2\2e\ns512%3AHoly_Again.html -->
+<!-- source html: main/2/2e/ns512%3AHoly_Again.html -->
 
 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 発熱巫女～ず | 英文歌词
 

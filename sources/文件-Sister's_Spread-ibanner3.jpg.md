@@ -1,6 +1,6 @@
 # 文件:Sister's_Spread-ibanner3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d6\ns6%3ASister%27s_Spread-ibanner3%2Ejpg.html -->
+<!-- source html: file/d/d6/ns6%3ASister%27s_Spread-ibanner3%2Ejpg.html -->
 
 Sister's_Spread-i | 社团LOGO
 

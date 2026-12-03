@@ -1,6 +1,6 @@
 # 文件:THD2绵月丰姬_EX.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\96\ns6%3ATHD2%E7%BB%B5%E6%9C%88%E4%B8%B0%E5%A7%AC_EX%2Epng.html -->
+<!-- source html: file/9/96/ns6%3ATHD2%E7%BB%B5%E6%9C%88%E4%B8%B0%E5%A7%AC_EX%2Epng.html -->
 
 东方DOTS玩家社群
 

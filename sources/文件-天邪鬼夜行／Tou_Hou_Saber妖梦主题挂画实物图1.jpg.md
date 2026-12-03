@@ -1,6 +1,6 @@
 # 文件:天邪鬼夜行／Tou_Hou_Saber妖梦主题挂画实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3A%E5%A4%A9%E9%82%AA%E9%AC%BC%E5%A4%9C%E8%A1%8C%EF%BC%8FTou_Hou_Saber%E5%A6%96%E6%A2%A6%E4%B8%BB%E9%A2%98%E6%8C%82%E7%94%BB%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/ef/ns6%3A%E5%A4%A9%E9%82%AA%E9%AC%BC%E5%A4%9C%E8%A1%8C%EF%BC%8FTou_Hou_Saber%E5%A6%96%E6%A2%A6%E4%B8%BB%E9%A2%98%E6%8C%82%E7%94%BB%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 天邪鬼夜行
 

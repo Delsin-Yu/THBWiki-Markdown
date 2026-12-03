@@ -1,6 +1,6 @@
 # 文件:QUINTETbanner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\52\ns6%3AQUINTETbanner%2Ejpg.html -->
+<!-- source html: file/5/52/ns6%3AQUINTETbanner%2Ejpg.html -->
 
 QUINTET | 社团LOGO
 

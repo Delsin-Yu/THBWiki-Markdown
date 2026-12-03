@@ -1,6 +1,6 @@
 # 东方外来韦编/附属CD1
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\3\31\ns0%3A%E4%B8%9C%E6%96%B9%E5%A4%96%E6%9D%A5%E9%9F%A6%E7%BC%96%2F%E9%99%84%E5%B1%9ECD1.html -->
+<!-- source html: main/3/31/ns0%3A%E4%B8%9C%E6%96%B9%E5%A4%96%E6%9D%A5%E9%9F%A6%E7%BC%96%2F%E9%99%84%E5%B1%9ECD1.html -->
 
 官方专辑
 

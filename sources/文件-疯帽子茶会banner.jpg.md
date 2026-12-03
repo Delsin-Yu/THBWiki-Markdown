@@ -1,6 +1,6 @@
 # 文件:疯帽子茶会banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\63\ns6%3A%E7%96%AF%E5%B8%BD%E5%AD%90%E8%8C%B6%E4%BC%9Abanner%2Ejpg.html -->
+<!-- source html: file/6/63/ns6%3A%E7%96%AF%E5%B8%BD%E5%AD%90%E8%8C%B6%E4%BC%9Abanner%2Ejpg.html -->
 
 疯帽子茶会 | 社团LOGO
 

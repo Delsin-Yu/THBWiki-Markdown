@@ -1,6 +1,6 @@
 # 文件:Flying_Fumo_Fantasy预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e8\ns6%3AFlying_Fumo_Fantasy%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/e8/ns6%3AFlying_Fumo_Fantasy%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 FumoOnly组委会 | 同人志预览图片
 

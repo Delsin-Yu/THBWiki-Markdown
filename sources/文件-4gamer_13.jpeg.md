@@ -1,6 +1,6 @@
 # 文件:4gamer_13.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d1\ns6%3A4gamer_13%2Ejpeg.html -->
+<!-- source html: file/d/d1/ns6%3A4gamer_13%2Ejpeg.html -->
 
 东方红魔乡
 

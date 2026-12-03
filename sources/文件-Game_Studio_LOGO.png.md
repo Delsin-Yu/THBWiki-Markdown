@@ -1,6 +1,6 @@
 # 文件:Game_Studio_LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e3\ns6%3AGame_Studio_LOGO%2Epng.html -->
+<!-- source html: file/e/e3/ns6%3AGame_Studio_LOGO%2Epng.html -->
 
 Game_Studio | 企业LOGO
 

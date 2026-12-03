@@ -1,6 +1,6 @@
 # 文件:依神紫苑（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fb\ns6%3A%E4%BE%9D%E7%A5%9E%E7%B4%AB%E8%8B%91%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/f/fb/ns6%3A%E4%BE%9D%E7%A5%9E%E7%B4%AB%E8%8B%91%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

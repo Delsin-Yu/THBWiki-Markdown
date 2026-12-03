@@ -1,6 +1,6 @@
 # 文件:ZUN与Ki-san制作啤酒1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\56\ns6%3AZUN%E4%B8%8EKi-san%E5%88%B6%E4%BD%9C%E5%95%A4%E9%85%921%2Ejpg.html -->
+<!-- source html: file/5/56/ns6%3AZUN%E4%B8%8EKi-san%E5%88%B6%E4%BD%9C%E5%95%A4%E9%85%921%2Ejpg.html -->
 
 Ki-san | ZUN
 

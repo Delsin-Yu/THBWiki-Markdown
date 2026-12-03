@@ -1,6 +1,6 @@
 # 文件:Bococho-farmbanner4.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\54\ns6%3ABococho-farmbanner4%2Egif.html -->
+<!-- source html: file/5/54/ns6%3ABococho-farmbanner4%2Egif.html -->
 
 Bococho-farm | 社团LOGO
 

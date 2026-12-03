@@ -1,6 +1,6 @@
 # 文件:MineCraft幻想乡-祈华梦联动.jpeg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\12\ns6%3AMineCraft%E5%B9%BB%E6%83%B3%E4%B9%A1-%E7%A5%88%E5%8D%8E%E6%A2%A6%E8%81%94%E5%8A%A8%2Ejpeg.html -->
+<!-- source html: file/1/12/ns6%3AMineCraft%E5%B9%BB%E6%83%B3%E4%B9%A1-%E7%A5%88%E5%8D%8E%E6%A2%A6%E8%81%94%E5%8A%A8%2Ejpeg.html -->
 
 MineCraft幻想乡
 

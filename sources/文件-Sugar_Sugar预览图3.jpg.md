@@ -1,6 +1,6 @@
 # 文件:Sugar_Sugar预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fb\ns6%3ASugar_Sugar%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/f/fb/ns6%3ASugar_Sugar%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 せとらん | 同人志预览图片
 

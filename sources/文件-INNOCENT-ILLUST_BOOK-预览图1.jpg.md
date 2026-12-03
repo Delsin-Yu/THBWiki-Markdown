@@ -1,6 +1,6 @@
 # 文件:INNOCENT-ILLUST_BOOK-预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\8e\ns6%3AINNOCENT-ILLUST_BOOK-%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/8/8e/ns6%3AINNOCENT-ILLUST_BOOK-%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 みずいろシャボン | 同人志预览图片
 

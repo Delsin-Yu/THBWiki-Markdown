@@ -1,6 +1,6 @@
 # 文件:LUMINESCENCE（2014）预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a1\ns6%3ALUMINESCENCE%EF%BC%882014%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/a/a1/ns6%3ALUMINESCENCE%EF%BC%882014%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 EnHANCE_HEART | 同人志预览图片
 

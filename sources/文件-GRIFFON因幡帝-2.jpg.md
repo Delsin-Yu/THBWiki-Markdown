@@ -1,6 +1,6 @@
 # 文件:GRIFFON因幡帝-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3AGRIFFON%E5%9B%A0%E5%B9%A1%E5%B8%9D-2%2Ejpg.html -->
+<!-- source html: file/3/38/ns6%3AGRIFFON%E5%9B%A0%E5%B9%A1%E5%B8%9D-2%2Ejpg.html -->
 
 GRIFFON | 因幡帝 | 模型预览图片
 

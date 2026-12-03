@@ -1,6 +1,6 @@
 # 文件:东方Yaminabe动画.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6d\ns6%3A%E4%B8%9C%E6%96%B9Yaminabe%E5%8A%A8%E7%94%BB%2Egif.html -->
+<!-- source html: file/6/6d/ns6%3A%E4%B8%9C%E6%96%B9Yaminabe%E5%8A%A8%E7%94%BB%2Egif.html -->
 
 Super东方投稿祭
 

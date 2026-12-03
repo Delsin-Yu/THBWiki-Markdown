@@ -1,6 +1,6 @@
 # 文件:GRIFFON露米娅-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2e\ns6%3AGRIFFON%E9%9C%B2%E7%B1%B3%E5%A8%85-2%2Ejpg.html -->
+<!-- source html: file/2/2e/ns6%3AGRIFFON%E9%9C%B2%E7%B1%B3%E5%A8%85-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 露米娅
 

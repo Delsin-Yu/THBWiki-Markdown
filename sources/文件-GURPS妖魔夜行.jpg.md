@@ -1,6 +1,6 @@
 # 文件:GURPS妖魔夜行.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bf\ns6%3AGURPS%E5%A6%96%E9%AD%94%E5%A4%9C%E8%A1%8C%2Ejpg.html -->
+<!-- source html: file/b/bf/ns6%3AGURPS%E5%A6%96%E9%AD%94%E5%A4%9C%E8%A1%8C%2Ejpg.html -->
 
 露米娅
 

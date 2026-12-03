@@ -1,6 +1,6 @@
 # MOD
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\e\e1\ns0%3AMOD.html -->
+<!-- source html: main/e/e1/ns0%3AMOD.html -->
 
 2019年8月12日 由 岸田教団&THE明星ロケッツ 于 Comic Market 96 发布的全长同人专辑，曲目主要风格是 Rock、Jpop，分级为 一般向
 
@@ -9,7 +9,7 @@
 
 ## 专辑信息
 
-<table><tbody><tr><th colspan="3">基本信息</th></tr><tr><td class="cover-artwork-mobile" colspan="2"><a href="./文件-MOD封面.jpg.md" class="image" title="封面图片"><img alt="封面图片" src="https://upload.thwiki.cc/thumb/7/73/MOD%E5%B0%81%E9%9D%A2.jpg/252px-MOD%E5%B0%81%E9%9D%A2.jpg" decoding="async" loading="lazy" width="252" height="250" srcset="https://upload.thwiki.cc/thumb/7/73/MOD%E5%B0%81%E9%9D%A2.jpg/378px-MOD%E5%B0%81%E9%9D%A2.jpg 1.5x, https://upload.thwiki.cc/thumb/7/73/MOD%E5%B0%81%E9%9D%A2.jpg/504px-MOD%E5%B0%81%E9%9D%A2.jpg 2x" data-file-width="1429" data-file-height="1417"></a><div class="cover-char">角色：<a href="./雾雨魔理沙.md" title="雾雨魔理沙">雾雨魔理沙</a></div></td>
+<table><tbody><tr><th colspan="2">基本信息</th></tr><tr><td class="cover-artwork-mobile" colspan="2"><a href="./文件-MOD封面.jpg.md" class="image" title="封面图片"><img alt="封面图片" src="https://upload.thwiki.cc/thumb/7/73/MOD%E5%B0%81%E9%9D%A2.jpg/252px-MOD%E5%B0%81%E9%9D%A2.jpg" decoding="async" loading="lazy" width="252" height="250" srcset="https://upload.thwiki.cc/thumb/7/73/MOD%E5%B0%81%E9%9D%A2.jpg/378px-MOD%E5%B0%81%E9%9D%A2.jpg 1.5x, https://upload.thwiki.cc/thumb/7/73/MOD%E5%B0%81%E9%9D%A2.jpg/504px-MOD%E5%B0%81%E9%9D%A2.jpg 2x" data-file-width="1429" data-file-height="1417"></a><div class="cover-char">角色：<a href="./雾雨魔理沙.md" title="雾雨魔理沙">雾雨魔理沙</a></div></td>
 </tr><tr><td class="label">名称</td><td colspan="2"> MOD </td></tr><tr><td class="label">制作方</td><td><a href="./岸田教団&THE明星ロケッツ.md" title="岸田教団&amp;THE明星ロケッツ">岸田教団&amp;THE明星ロケッツ</a></td><td class="cover-artwork" rowspan="9" style="min-width:252px;"><a href="./文件-MOD封面.jpg.md" class="image" title="封面图片"><img alt="封面图片" src="https://upload.thwiki.cc/thumb/7/73/MOD%E5%B0%81%E9%9D%A2.jpg/252px-MOD%E5%B0%81%E9%9D%A2.jpg" decoding="async" loading="lazy" width="252" height="250" srcset="https://upload.thwiki.cc/thumb/7/73/MOD%E5%B0%81%E9%9D%A2.jpg/378px-MOD%E5%B0%81%E9%9D%A2.jpg 1.5x, https://upload.thwiki.cc/thumb/7/73/MOD%E5%B0%81%E9%9D%A2.jpg/504px-MOD%E5%B0%81%E9%9D%A2.jpg 2x" data-file-width="1429" data-file-height="1417"></a><div class="cover-char">角色：<a href="./雾雨魔理沙.md" title="雾雨魔理沙">雾雨魔理沙</a></div></td>
 </tr><tr><td class="label">首发日期</td><td>2019-08-12&#160;（<a href="/展会作品列表?e=Comic+Market%2396">Comic Market 96</a>）</td></tr><tr><td class="label">类型</td><td>全长</td></tr><tr><td class="label">分级指定</td><td>一般向</td></tr><tr><td class="label">碟数</td><td>1</td></tr><tr><td class="label">音轨数</td><td>7</td></tr><tr><td class="label">总时长</td><td>25:39</td></tr><tr><td class="label">风格类型</td><td>Rock，Jpop</td></tr><tr><td class="label">售价</td><td>会场售价：1000日元<br>通贩售价：1428日元</td></tr>
 <tr><td class="label">官网页面</td><td colspan="2"><a rel="nofollow" class="external free" href="http://kisidakyoudan.com/2019natsu.html">http://kisidakyoudan.com/2019natsu.html</a></td></tr></tbody></table>

@@ -1,6 +1,6 @@
 # 文件:TAITOLOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1d\ns6%3ATAITOLOGO%2Epng.html -->
+<!-- source html: file/1/1d/ns6%3ATAITOLOGO%2Epng.html -->
 
 企业LOGO | 太东
 

@@ -1,6 +1,6 @@
 # 文件:成都THO8.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e7\ns6%3A%E6%88%90%E9%83%BDTHO8%2Ejpg.html -->
+<!-- source html: file/e/e7/ns6%3A%E6%88%90%E9%83%BDTHO8%2Ejpg.html -->
 
 东方收获祭_Touhou_Harverst_Festival
 

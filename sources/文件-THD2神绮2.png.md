@@ -1,6 +1,6 @@
 # 文件:THD2神绮2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\44\ns6%3ATHD2%E7%A5%9E%E7%BB%AE2%2Epng.html -->
+<!-- source html: file/4/44/ns6%3ATHD2%E7%A5%9E%E7%BB%AE2%2Epng.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFON限定色洩矢诹访子-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7c\ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90-3%2Ejpg.html -->
+<!-- source html: file/7/7c/ns6%3AGRIFFON%E9%99%90%E5%AE%9A%E8%89%B2%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90-3%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 洩矢诹访子
 

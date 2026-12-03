@@ -1,6 +1,6 @@
 # 文件:Spring_in_full_bloom预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\da\ns6%3ASpring_in_full_bloom%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/d/da/ns6%3ASpring_in_full_bloom%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人志预览图片 | 春乃二式
 

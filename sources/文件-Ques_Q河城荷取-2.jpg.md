@@ -1,6 +1,6 @@
 # 文件:Ques_Q河城荷取-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\28\ns6%3AQues_Q%E6%B2%B3%E5%9F%8E%E8%8D%B7%E5%8F%96-2%2Ejpg.html -->
+<!-- source html: file/2/28/ns6%3AQues_Q%E6%B2%B3%E5%9F%8E%E8%8D%B7%E5%8F%96-2%2Ejpg.html -->
 
 Ques_Q | 模型预览图片 | 河城荷取
 

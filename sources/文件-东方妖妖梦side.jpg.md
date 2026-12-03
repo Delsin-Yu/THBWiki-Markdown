@@ -1,6 +1,6 @@
 # 文件:东方妖妖梦side.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\26\ns6%3A%E4%B8%9C%E6%96%B9%E5%A6%96%E5%A6%96%E6%A2%A6side%2Ejpg.html -->
+<!-- source html: file/2/26/ns6%3A%E4%B8%9C%E6%96%B9%E5%A6%96%E5%A6%96%E6%A2%A6side%2Ejpg.html -->
 
 东方妖妖梦 | 官方游戏光盘扫图
 

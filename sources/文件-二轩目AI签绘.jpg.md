@@ -1,6 +1,6 @@
 # 文件:二轩目AI签绘.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\aa\ns6%3A%E4%BA%8C%E8%BD%A9%E7%9B%AEAI%E7%AD%BE%E7%BB%98%2Ejpg.html -->
+<!-- source html: file/a/aa/ns6%3A%E4%BA%8C%E8%BD%A9%E7%9B%AEAI%E7%AD%BE%E7%BB%98%2Ejpg.html -->
 
 2軒目から始まるラジオ | ZUN绘
 

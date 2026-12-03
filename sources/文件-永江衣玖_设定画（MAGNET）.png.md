@@ -1,6 +1,6 @@
 # 文件:永江衣玖_设定画（MAGNET）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\da\ns6%3A%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88MAGNET%EF%BC%89%2Epng.html -->
+<!-- source html: file/d/da/ns6%3A%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88MAGNET%EF%BC%89%2Epng.html -->
 
 ZUN绘 | 永江衣玖
 

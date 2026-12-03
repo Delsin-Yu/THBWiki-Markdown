@@ -1,6 +1,6 @@
 # 文件:Siam_Inter_ComicsLOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6d\ns6%3ASiam_Inter_ComicsLOGO%2Ejpg.html -->
+<!-- source html: file/6/6d/ns6%3ASiam_Inter_ComicsLOGO%2Ejpg.html -->
 
 Siam_Inter_Comics | 企业LOGO
 

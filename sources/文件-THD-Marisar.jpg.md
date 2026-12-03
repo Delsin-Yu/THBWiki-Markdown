@@ -1,6 +1,6 @@
 # 文件:THD-Marisar.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fc\ns6%3ATHD-Marisar%2Ejpg.html -->
+<!-- source html: file/f/fc/ns6%3ATHD-Marisar%2Ejpg.html -->
 
 东方DOTS制作组
 

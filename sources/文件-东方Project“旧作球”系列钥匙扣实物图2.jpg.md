@@ -1,6 +1,6 @@
 # 文件:东方Project“旧作球”系列钥匙扣实物图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\20\ns6%3A%E4%B8%9C%E6%96%B9Project%E2%80%9C%E6%97%A7%E4%BD%9C%E7%90%83%E2%80%9D%E7%B3%BB%E5%88%97%E9%92%A5%E5%8C%99%E6%89%A3%E5%AE%9E%E7%89%A9%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/2/20/ns6%3A%E4%B8%9C%E6%96%B9Project%E2%80%9C%E6%97%A7%E4%BD%9C%E7%90%83%E2%80%9D%E7%B3%BB%E5%88%97%E9%92%A5%E5%8C%99%E6%89%A3%E5%AE%9E%E7%89%A9%E5%9B%BE2%2Ejpg.html -->
 
 周边预览图片 | 异想少女秘语集
 

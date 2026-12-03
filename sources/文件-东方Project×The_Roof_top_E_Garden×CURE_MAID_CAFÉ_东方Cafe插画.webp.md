@@ -1,6 +1,6 @@
 # 文件:东方Project×The_Roof_top_E_Garden×CURE_MAID_CAFÉ_东方Cafe插画.webp
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9a\ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97The_Roof_top_E_Garden%C3%97CURE_MAID_CAF%C3%89_%E4%B8%9C%E6%96%B9Cafe%E6%8F%92%E7%94%BB%2Ewebp.html -->
+<!-- source html: file/9/9a/ns6%3A%E4%B8%9C%E6%96%B9Project%C3%97The_Roof_top_E_Garden%C3%97CURE_MAID_CAF%C3%89_%E4%B8%9C%E6%96%B9Cafe%E6%8F%92%E7%94%BB%2Ewebp.html -->
 
 东方Project×百货商场活动
 

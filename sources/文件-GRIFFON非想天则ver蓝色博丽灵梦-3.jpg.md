@@ -1,6 +1,6 @@
 # 文件:GRIFFON非想天则ver蓝色博丽灵梦-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\27\ns6%3AGRIFFON%E9%9D%9E%E6%83%B3%E5%A4%A9%E5%88%99ver%E8%93%9D%E8%89%B2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-3%2Ejpg.html -->
+<!-- source html: file/2/27/ns6%3AGRIFFON%E9%9D%9E%E6%83%B3%E5%A4%A9%E5%88%99ver%E8%93%9D%E8%89%B2%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-3%2Ejpg.html -->
 
 GRIFFON | 博丽灵梦 | 模型预览图片
 

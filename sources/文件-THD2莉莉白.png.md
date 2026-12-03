@@ -1,6 +1,6 @@
 # 文件:THD2莉莉白.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3ATHD2%E8%8E%89%E8%8E%89%E7%99%BD%2Epng.html -->
+<!-- source html: file/c/ce/ns6%3ATHD2%E8%8E%89%E8%8E%89%E7%99%BD%2Epng.html -->
 
 东方DOTS玩家社群
 

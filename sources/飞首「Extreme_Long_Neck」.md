@@ -1,6 +1,6 @@
 # Extreme_Long_Neck
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\97\ns0%3AExtreme_Long_Neck.html -->
+<!-- source html: main/9/97/ns0%3AExtreme_Long_Neck.html -->
 
 官方符卡
 

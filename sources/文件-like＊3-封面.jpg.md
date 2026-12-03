@@ -1,6 +1,6 @@
 # 文件:like＊3?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4e\ns6%3Alike%EF%BC%8A3%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/4/4e/ns6%3Alike%EF%BC%8A3%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 同人志封面 | 天災族 | 封面图片
 

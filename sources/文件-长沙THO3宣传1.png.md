@@ -1,6 +1,6 @@
 # 文件:长沙THO3宣传1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1e\ns6%3A%E9%95%BF%E6%B2%99THO3%E5%AE%A3%E4%BC%A01%2Epng.html -->
+<!-- source html: file/1/1e/ns6%3A%E9%95%BF%E6%B2%99THO3%E5%AE%A3%E4%BC%A01%2Epng.html -->
 
 东方烛夜凝
 

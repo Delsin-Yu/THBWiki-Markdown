@@ -1,6 +1,6 @@
 # 東方奇界泉_～_Adventures_in_Inferno./雾雨魔理沙
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\8\82\ns0%3A%E6%9D%B1%E6%96%B9%E5%A5%87%E7%95%8C%E6%B3%89_%EF%BD%9E_Adventures_in_Inferno%2E%2F%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99.html -->
+<!-- source html: main/8/82/ns0%3A%E6%9D%B1%E6%96%B9%E5%A5%87%E7%95%8C%E6%B3%89_%EF%BD%9E_Adventures_in_Inferno%2E%2F%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99.html -->
 
 スタジオネネム | 使用了翻译表的页面
 
@@ -60,7 +60,7 @@
 
 ## Ending No. 02
 
-- <font color="Red"> **剧透提示:  *以下内容包含详细故事情节，请自行决定是否继续阅读* ** </font>
+- <font color="Red"> **剧透提示:  *以下内容包含详细故事情节，请自行决定是否继续阅读*** </font>
 
 
 

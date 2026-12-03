@@ -1,6 +1,6 @@
 # 文件:THD2小恶魔2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c0\ns6%3ATHD2%E5%B0%8F%E6%81%B6%E9%AD%942%2Epng.html -->
+<!-- source html: file/c/c0/ns6%3ATHD2%E5%B0%8F%E6%81%B6%E9%AD%942%2Epng.html -->
 
 东方DOTS玩家社群
 

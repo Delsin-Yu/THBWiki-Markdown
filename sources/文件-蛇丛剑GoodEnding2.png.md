@@ -1,6 +1,6 @@
 # 文件:蛇丛剑GoodEnding2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f4\ns6%3A%E8%9B%87%E4%B8%9B%E5%89%91GoodEnding2%2Epng.html -->
+<!-- source html: file/f/f4/ns6%3A%E8%9B%87%E4%B8%9B%E5%89%91GoodEnding2%2Epng.html -->
 
 トリック・ノスタルジー
 

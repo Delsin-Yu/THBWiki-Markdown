@@ -1,6 +1,6 @@
 # 文件:重庆THO夏樱异变LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9d\ns6%3A%E9%87%8D%E5%BA%86THO%E5%A4%8F%E6%A8%B1%E5%BC%82%E5%8F%98LOGO%2Epng.html -->
+<!-- source html: file/9/9d/ns6%3A%E9%87%8D%E5%BA%86THO%E5%A4%8F%E6%A8%B1%E5%BC%82%E5%8F%98LOGO%2Epng.html -->
 
 活动LOGO | 雾之异变
 

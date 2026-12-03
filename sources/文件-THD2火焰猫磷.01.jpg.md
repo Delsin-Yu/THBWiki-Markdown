@@ -1,6 +1,6 @@
 # 文件:THD2火焰猫磷.01.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\db\ns6%3ATHD2%E7%81%AB%E7%84%B0%E7%8C%AB%E7%A3%B7%2E01%2Ejpg.html -->
+<!-- source html: file/d/db/ns6%3ATHD2%E7%81%AB%E7%84%B0%E7%8C%AB%E7%A3%B7%2E01%2Ejpg.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:sukumo预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\99\ns6%3Asukumo%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/9/99/ns6%3Asukumo%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 同人志预览图片 | 更紗灯団
 

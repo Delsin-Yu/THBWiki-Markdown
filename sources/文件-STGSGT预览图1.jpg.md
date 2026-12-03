@@ -1,6 +1,6 @@
 # 文件:STGSGT预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\71\ns6%3ASTGSGT%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/7/71/ns6%3ASTGSGT%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 トリプルフォルト | 同人志预览图片
 
@@ -8,6 +8,7 @@
 ## 摘要
 ```
 源地址：[蜜瓜](https://melonbooks.akamaized.net/user_data/packages/resize_image.php?image=212001397230a.jpg)
+
 ```
 
 

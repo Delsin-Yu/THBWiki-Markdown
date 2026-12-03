@@ -1,6 +1,6 @@
 # 文件:Twilight_festaLOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\14\ns6%3ATwilight_festaLOGO%2Ejpg.html -->
+<!-- source html: file/1/14/ns6%3ATwilight_festaLOGO%2Ejpg.html -->
 
 Twilight_festa | 活动LOGO
 

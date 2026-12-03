@@ -1,6 +1,6 @@
 # 文件:Would_you_date_with_me?2预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\64\ns6%3AWould_you_date_with_me%3F2%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/6/64/ns6%3AWould_you_date_with_me%3F2%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 BON_VOYAGE | 同人志预览图片
 

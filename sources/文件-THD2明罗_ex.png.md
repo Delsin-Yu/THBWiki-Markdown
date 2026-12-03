@@ -1,6 +1,6 @@
 # 文件:THD2明罗_ex.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f7\ns6%3ATHD2%E6%98%8E%E7%BD%97_ex%2Epng.html -->
+<!-- source html: file/f/f7/ns6%3ATHD2%E6%98%8E%E7%BD%97_ex%2Epng.html -->
 
 东方DOTS玩家社群
 

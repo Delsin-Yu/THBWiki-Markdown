@@ -1,6 +1,6 @@
 # 文件:重庆THO4_插图2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c6\ns6%3A%E9%87%8D%E5%BA%86THO4_%E6%8F%92%E5%9B%BE2%2Epng.html -->
+<!-- source html: file/c/c6/ns6%3A%E9%87%8D%E5%BA%86THO4_%E6%8F%92%E5%9B%BE2%2Epng.html -->
 
 雾之异变
 

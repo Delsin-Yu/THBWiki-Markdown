@@ -1,6 +1,6 @@
 # 文件:THD2灵乌路空_02_new.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d0\ns6%3ATHD2%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA_02_new%2Epng.html -->
+<!-- source html: file/d/d0/ns6%3ATHD2%E7%81%B5%E4%B9%8C%E8%B7%AF%E7%A9%BA_02_new%2Epng.html -->
 
 东方DOTS玩家社群
 

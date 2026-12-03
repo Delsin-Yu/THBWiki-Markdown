@@ -1,6 +1,6 @@
 # 文件:济南THO海报1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3A%E6%B5%8E%E5%8D%97THO%E6%B5%B7%E6%8A%A51%2Ejpg.html -->
+<!-- source html: file/5/5b/ns6%3A%E6%B5%8E%E5%8D%97THO%E6%B5%B7%E6%8A%A51%2Ejpg.html -->
 
 东方清泉飨
 

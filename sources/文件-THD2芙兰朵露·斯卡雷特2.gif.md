@@ -1,6 +1,6 @@
 # 文件:THD2芙兰朵露·斯卡雷特2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\35\ns6%3ATHD2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B92%2Egif.html -->
+<!-- source html: file/3/35/ns6%3ATHD2%E8%8A%99%E5%85%B0%E6%9C%B5%E9%9C%B2%C2%B7%E6%96%AF%E5%8D%A1%E9%9B%B7%E7%89%B92%2Egif.html -->
 
 THD2
 

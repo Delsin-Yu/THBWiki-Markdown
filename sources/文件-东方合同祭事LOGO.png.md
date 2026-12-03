@@ -1,6 +1,6 @@
 # 文件:东方合同祭事LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\74\ns6%3A%E4%B8%9C%E6%96%B9%E5%90%88%E5%90%8C%E7%A5%AD%E4%BA%8BLOGO%2Epng.html -->
+<!-- source html: file/7/74/ns6%3A%E4%B8%9C%E6%96%B9%E5%90%88%E5%90%8C%E7%A5%AD%E4%BA%8BLOGO%2Epng.html -->
 
 Project-D | 东方合同祭事 | 活动LOGO
 

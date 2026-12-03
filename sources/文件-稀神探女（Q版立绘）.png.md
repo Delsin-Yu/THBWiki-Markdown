@@ -1,6 +1,6 @@
 # 文件:稀神探女（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3A%E7%A8%80%E7%A5%9E%E6%8E%A2%E5%A5%B3%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/5/53/ns6%3A%E7%A8%80%E7%A5%9E%E6%8E%A2%E5%A5%B3%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

@@ -1,6 +1,6 @@
 # 文件:幻梦集乐荟SP插画1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\65\ns6%3A%E5%B9%BB%E6%A2%A6%E9%9B%86%E4%B9%90%E8%8D%9FSP%E6%8F%92%E7%94%BB1%2Epng.html -->
+<!-- source html: file/6/65/ns6%3A%E5%B9%BB%E6%A2%A6%E9%9B%86%E4%B9%90%E8%8D%9FSP%E6%8F%92%E7%94%BB1%2Epng.html -->
 
 东方木棉宴
 

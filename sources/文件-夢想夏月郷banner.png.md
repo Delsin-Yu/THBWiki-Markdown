@@ -1,6 +1,6 @@
 # 文件:夢想夏月郷banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3A%E5%A4%A2%E6%83%B3%E5%A4%8F%E6%9C%88%E9%83%B7banner%2Epng.html -->
+<!-- source html: file/4/4d/ns6%3A%E5%A4%A2%E6%83%B3%E5%A4%8F%E6%9C%88%E9%83%B7banner%2Epng.html -->
 
 夢想夏月郷 | 社团LOGO
 

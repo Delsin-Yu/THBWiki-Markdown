@@ -1,6 +1,6 @@
 # 文件:THD2胡桃_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ed\ns6%3ATHD2%E8%83%A1%E6%A1%83_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/e/ed/ns6%3ATHD2%E8%83%A1%E6%A1%83_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

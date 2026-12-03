@@ -1,6 +1,6 @@
 # 文件:御阿礼祭Banner3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6b\ns6%3A%E5%BE%A1%E9%98%BF%E7%A4%BC%E7%A5%ADBanner3%2Ejpg.html -->
+<!-- source html: file/6/6b/ns6%3A%E5%BE%A1%E9%98%BF%E7%A4%BC%E7%A5%ADBanner3%2Ejpg.html -->
 
 御阿礼祭 | 活动Banner
 

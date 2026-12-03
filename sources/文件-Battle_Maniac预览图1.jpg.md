@@ -1,6 +1,6 @@
 # 文件:Battle_Maniac预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a7\ns6%3ABattle_Maniac%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/a/a7/ns6%3ABattle_Maniac%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 まろんスナイパー | 同人志预览图片
 

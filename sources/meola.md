@@ -1,6 +1,6 @@
 # 852話
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\60\ns0%3A852%E8%A9%B1.html -->
+<!-- source html: main/6/60/ns0%3A852%E8%A9%B1.html -->
 
 现实人物
 
@@ -9,7 +9,7 @@
 
 ## 基本信息
 
-<table><tbody><tr><th colspan="3">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> 852話 </td></tr><tr><td class="label"><b>别名</b></td><td>meola</td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;"><a href="./Draw_the_Emotional.md" title="Draw the Emotional">Draw the Emotional</a></div></td></tr><tr><td class="label"><b>职位</b></td><td>画师，作词，编曲</td></tr><tr><td class="label"><b>参与社团</b></td><td><a href="./Draw_the_Emotional.md" title="Draw the Emotional">Draw the Emotional</a> （作词）</td></tr><tr><td class="label"><b>个人页面</b></td><td><table border="0" cellspacing="0" cellpadding="0"><tbody><tr><td><b>Twitter</b></td><td><a rel="nofollow" class="external free" href="https://twitter.com/8co28">https://twitter.com/8co28</a></td></tr><tr><td><b>Pixiv</b></td><td><a rel="nofollow" class="external free" href="https://www.pixiv.net/users/31990">https://www.pixiv.net/users/31990</a></td></tr><tr><td><b>NicoMylist</b></td><td><a rel="nofollow" class="external free" href="https://www.nicovideo.jp/user/11592603/mylist/11529220">https://www.nicovideo.jp/user/11592603/mylist/11529220</a></td></tr></tbody></table></td></tr></tbody></table>
+<table><tbody><tr><th colspan="2">基本信息</th></tr><tr><td class="label"><b>名称</b></td><td> 852話 </td></tr><tr><td class="label"><b>别名</b></td><td>meola</td></tr><tr><td class="label"><b>所属社团</b></td><td><b>当前</b><div style="margin-left:2em;"><a href="./Draw_the_Emotional.md" title="Draw the Emotional">Draw the Emotional</a></div></td></tr><tr><td class="label"><b>职位</b></td><td>画师，作词，编曲</td></tr><tr><td class="label"><b>参与社团</b></td><td><a href="./Draw_the_Emotional.md" title="Draw the Emotional">Draw the Emotional</a> （作词）</td></tr><tr><td class="label"><b>个人页面</b></td><td><table border="0" cellspacing="0" cellpadding="0"><tbody><tr><td><b>Twitter</b></td><td><a rel="nofollow" class="external free" href="https://twitter.com/8co28">https://twitter.com/8co28</a></td></tr><tr><td><b>Pixiv</b></td><td><a rel="nofollow" class="external free" href="https://www.pixiv.net/users/31990">https://www.pixiv.net/users/31990</a></td></tr><tr><td><b>NicoMylist</b></td><td><a rel="nofollow" class="external free" href="https://www.nicovideo.jp/user/11592603/mylist/11529220">https://www.nicovideo.jp/user/11592603/mylist/11529220</a></td></tr></tbody></table></td></tr></tbody></table>
 
 852話（人物） - 现实人物
 

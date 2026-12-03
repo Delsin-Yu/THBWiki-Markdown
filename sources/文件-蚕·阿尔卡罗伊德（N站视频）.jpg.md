@@ -1,6 +1,6 @@
 # 文件:蚕·阿尔卡罗伊德（N站视频）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2a\ns6%3A%E8%9A%95%C2%B7%E9%98%BF%E5%B0%94%E5%8D%A1%E7%BD%97%E4%BC%8A%E5%BE%B7%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/2/2a/ns6%3A%E8%9A%95%C2%B7%E9%98%BF%E5%B0%94%E5%8D%A1%E7%BD%97%E4%BC%8A%E5%BE%B7%EF%BC%88N%E7%AB%99%E8%A7%86%E9%A2%91%EF%BC%89%2Ejpg.html -->
 
 色色堂 | 蚕·阿尔卡罗伊德
 

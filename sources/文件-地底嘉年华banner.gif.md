@@ -1,11 +1,12 @@
 # 文件:地底嘉年华banner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9d\ns6%3A%E5%9C%B0%E5%BA%95%E5%98%89%E5%B9%B4%E5%8D%8Ebanner%2Egif.html -->
+<!-- source html: file/9/9d/ns6%3A%E5%9C%B0%E5%BA%95%E5%98%89%E5%B9%B4%E5%8D%8Ebanner%2Egif.html -->
 
 地底嘉年华 | 活动Banner
 
 ```
 源地址：[[1]](http://chireisai.com/img/bn01.gif)
+
 ```
 
 

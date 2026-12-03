@@ -1,6 +1,6 @@
 # 文件:Merry_Mellow／咖啡厅联动风徽章_红魔乡篇预览图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\53\ns6%3AMerry_Mellow%EF%BC%8F%E5%92%96%E5%95%A1%E5%8E%85%E8%81%94%E5%8A%A8%E9%A3%8E%E5%BE%BD%E7%AB%A0_%E7%BA%A2%E9%AD%94%E4%B9%A1%E7%AF%87%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/5/53/ns6%3AMerry_Mellow%EF%BC%8F%E5%92%96%E5%95%A1%E5%8E%85%E8%81%94%E5%8A%A8%E9%A3%8E%E5%BE%BD%E7%AB%A0_%E7%BA%A2%E9%AD%94%E4%B9%A1%E7%AF%87%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
 
 Merry_Mellow | 周边预览图片
 

@@ -1,6 +1,6 @@
 # 文件:THD-Toziko.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9b\ns6%3ATHD-Toziko%2Ejpg.html -->
+<!-- source html: file/9/9b/ns6%3ATHD-Toziko%2Ejpg.html -->
 
 东方DOTS制作组
 

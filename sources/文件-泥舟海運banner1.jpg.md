@@ -1,6 +1,6 @@
 # 文件:泥舟海運banner1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1d\ns6%3A%E6%B3%A5%E8%88%9F%E6%B5%B7%E9%81%8Bbanner1%2Ejpg.html -->
+<!-- source html: file/1/1d/ns6%3A%E6%B3%A5%E8%88%9F%E6%B5%B7%E9%81%8Bbanner1%2Ejpg.html -->
 
 泥舟海運 | 社团LOGO
 

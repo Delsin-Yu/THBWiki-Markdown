@@ -1,6 +1,6 @@
 # 文件:NYA＝FUbanner2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2b\ns6%3ANYA%EF%BC%9DFUbanner2%2Ejpg.html -->
+<!-- source html: file/2/2b/ns6%3ANYA%EF%BC%9DFUbanner2%2Ejpg.html -->
 
 NYA＝FU | 社团LOGO
 

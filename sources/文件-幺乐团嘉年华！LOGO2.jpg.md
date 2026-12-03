@@ -1,11 +1,12 @@
 # 文件:幺乐团嘉年华！LOGO2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1e\ns6%3A%E5%B9%BA%E4%B9%90%E5%9B%A2%E5%98%89%E5%B9%B4%E5%8D%8E%EF%BC%81LOGO2%2Ejpg.html -->
+<!-- source html: file/1/1e/ns6%3A%E5%B9%BA%E4%B9%90%E5%9B%A2%E5%98%89%E5%B9%B4%E5%8D%8E%EF%BC%81LOGO2%2Ejpg.html -->
 
 幺乐团嘉年华！ | 活动LOGO
 
 ```
 源地址：[[1]](http://3.bp.blogspot.com/_pCc_xctmqlw/S8dqL7Uqn8I/AAAAAAAAACU/YnRwxr45M-Q/S660/bannershin.jpg)
+
 ```
 
 

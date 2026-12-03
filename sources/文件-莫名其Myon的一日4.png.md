@@ -1,11 +1,12 @@
 # 文件:莫名其Myon的一日4.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\98\ns6%3A%E8%8E%AB%E5%90%8D%E5%85%B6Myon%E7%9A%84%E4%B8%80%E6%97%A54%2Epng.html -->
+<!-- source html: file/9/98/ns6%3A%E8%8E%AB%E5%90%8D%E5%85%B6Myon%E7%9A%84%E4%B8%80%E6%97%A54%2Epng.html -->
 
 莫名其Myon的一日
 
 ```
 Illustration by さざなみみぉ（ねこのさけごと[[1]](http://art-s.moo.jp/)） 源地址：[[2]](http://gensami.web.fc2.com/sozai/top_youmu.png)
+
 ```
 
 

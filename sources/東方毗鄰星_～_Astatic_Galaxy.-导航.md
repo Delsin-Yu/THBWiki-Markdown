@@ -1,6 +1,6 @@
 # 東方毗鄰星_～_Astatic_Galaxy./导航
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\96\ns0%3A%E6%9D%B1%E6%96%B9%E6%AF%97%E9%84%B0%E6%98%9F_%EF%BD%9E_Astatic_Galaxy%2E%2F%E5%AF%BC%E8%88%AA.html -->
+<!-- source html: main/9/96/ns0%3A%E6%9D%B1%E6%96%B9%E6%AF%97%E9%84%B0%E6%98%9F_%EF%BD%9E_Astatic_Galaxy%2E%2F%E5%AF%BC%E8%88%AA.html -->
 
 导航栏模板 | 彣影杉
 

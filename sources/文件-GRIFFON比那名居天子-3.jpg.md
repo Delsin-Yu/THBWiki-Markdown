@@ -1,6 +1,6 @@
 # 文件:GRIFFON比那名居天子-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bf\ns6%3AGRIFFON%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90-3%2Ejpg.html -->
+<!-- source html: file/b/bf/ns6%3AGRIFFON%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90-3%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 比那名居天子
 

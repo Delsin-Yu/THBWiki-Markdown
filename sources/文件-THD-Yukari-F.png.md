@@ -1,6 +1,6 @@
 # 文件:THD-Yukari-F.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bb\ns6%3ATHD-Yukari-F%2Epng.html -->
+<!-- source html: file/b/bb/ns6%3ATHD-Yukari-F%2Epng.html -->
 
 东方DOTS制作组
 

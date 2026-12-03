@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/犬走椛
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\1\10\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%8A%AC%E8%B5%B0%E6%A4%9B.html -->
+<!-- source html: main/1/10/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E7%8A%AC%E8%B5%B0%E6%A4%9B.html -->
 
 东方DOTS玩家社群
 
@@ -713,6 +713,7 @@
 ### 出门装备
 ```
 [](./文件-THD2天狗护符.png.md) 
+
 ```
 
   
@@ -723,6 +724,7 @@
 ### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md)  [](./文件-THD2半灵练习剑.png.md)或[](./文件-THD2河童冲锋手枪.png.md)
+
 ```
 
   
@@ -733,6 +735,7 @@
 ### 核心装备
 ```
 [](./文件-THD2迅捷扫把.png.md)或[](./文件-THD2完美跳跃装置.png.md) [](./文件-THD2白楼剑.png.md)+[](./文件-THD2不明的秒计时.png.md)或[](./文件-THD2高科技相机.png.md)+[](./文件-THD2光龙雷云钻.png.md)
+
 ```
 
   
@@ -749,6 +752,7 @@
 ### 可选装备
 ```
 [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2楼观剑.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2莱瓦汀.png.md) [](./文件-THD2替身人偶.png.md) [](./文件-THD2龙星.png.md) [](./文件-THD2绯想剑.png.md)
+
 ```
 
 

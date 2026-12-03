@@ -1,6 +1,6 @@
 # 文件:浙江THONLY3摊位图.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e9\ns6%3A%E6%B5%99%E6%B1%9FTHONLY3%E6%91%8A%E4%BD%8D%E5%9B%BE%2Ejpg.html -->
+<!-- source html: file/e/e9/ns6%3A%E6%B5%99%E6%B1%9FTHONLY3%E6%91%8A%E4%BD%8D%E5%9B%BE%2Ejpg.html -->
 
 东方樱蝶梦
 

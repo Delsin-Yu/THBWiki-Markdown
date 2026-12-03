@@ -1,6 +1,6 @@
 # 文件:东方怪绮谈disc2b.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\38\ns6%3A%E4%B8%9C%E6%96%B9%E6%80%AA%E7%BB%AE%E8%B0%88disc2b%2Epng.html -->
+<!-- source html: file/3/38/ns6%3A%E4%B8%9C%E6%96%B9%E6%80%AA%E7%BB%AE%E8%B0%88disc2b%2Epng.html -->
 
 东方怪绮谈 | 官方游戏软盘扫图
 

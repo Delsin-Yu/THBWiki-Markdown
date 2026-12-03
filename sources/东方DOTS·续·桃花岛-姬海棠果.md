@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/姬海棠果
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\0\0f\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%A7%AC%E6%B5%B7%E6%A3%A0%E6%9E%9C.html -->
+<!-- source html: main/0/0f/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%A7%AC%E6%B5%B7%E6%A3%A0%E6%9E%9C.html -->
 
 东方DOTS玩家社群
 

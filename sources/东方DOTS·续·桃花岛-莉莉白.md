@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/莉莉白
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\8\8c\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8E%89%E8%8E%89%E7%99%BD.html -->
+<!-- source html: main/8/8c/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E8%8E%89%E8%8E%89%E7%99%BD.html -->
 
 东方DOTS玩家社群
 

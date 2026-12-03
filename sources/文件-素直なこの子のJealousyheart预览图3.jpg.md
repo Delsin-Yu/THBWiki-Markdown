@@ -1,6 +1,6 @@
 # 文件:素直なこの子のJealousyheart预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6b\ns6%3A%E7%B4%A0%E7%9B%B4%E3%81%AA%E3%81%93%E3%81%AE%E5%AD%90%E3%81%AEJealousyheart%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/6/6b/ns6%3A%E7%B4%A0%E7%9B%B4%E3%81%AA%E3%81%93%E3%81%AE%E5%AD%90%E3%81%AEJealousyheart%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 同人志预览图片 | 空色気分
 

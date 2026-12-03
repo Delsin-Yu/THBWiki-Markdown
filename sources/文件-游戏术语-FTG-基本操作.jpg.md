@@ -1,6 +1,6 @@
 # 文件:游戏术语-FTG-基本操作.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6e\ns6%3A%E6%B8%B8%E6%88%8F%E6%9C%AF%E8%AF%AD-FTG-%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C%2Ejpg.html -->
+<!-- source html: file/6/6e/ns6%3A%E6%B8%B8%E6%88%8F%E6%9C%AF%E8%AF%AD-FTG-%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C%2Ejpg.html -->
 
 游戏攻略
 

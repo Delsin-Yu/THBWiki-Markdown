@@ -1,6 +1,6 @@
 # 文件:DOS-V_POWER_REPORT_2003年04月号封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\42\ns6%3ADOS-V_POWER_REPORT_2003%E5%B9%B404%E6%9C%88%E5%8F%B7%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/4/42/ns6%3ADOS-V_POWER_REPORT_2003%E5%B9%B404%E6%9C%88%E5%8F%B7%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 东方妖妖梦
 

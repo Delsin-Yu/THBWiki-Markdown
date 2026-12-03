@@ -1,6 +1,6 @@
 # 東方紅輝心～Original_Soundtrack～PS4改訂版
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\b\b6\ns0%3A%E6%9D%B1%E6%96%B9%E7%B4%85%E8%BC%9D%E5%BF%83%EF%BD%9EOriginal_Soundtrack%EF%BD%9EPS4%E6%94%B9%E8%A8%82%E7%89%88.html -->
+<!-- source html: main/b/b6/ns0%3A%E6%9D%B1%E6%96%B9%E7%B4%85%E8%BC%9D%E5%BF%83%EF%BD%9EOriginal_Soundtrack%EF%BD%9EPS4%E6%94%B9%E8%A8%82%E7%89%88.html -->
 
 2016年5月8日 由 はちみつれもん 于 博丽神社例大祭13 发布的原声集同人专辑，曲目主要风格是 民族、Rock、游戏音乐，分级为 一般向
 

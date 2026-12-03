@@ -1,6 +1,6 @@
 # 文件:小春小径LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0b\ns6%3A%E5%B0%8F%E6%98%A5%E5%B0%8F%E5%BE%84LOGO%2Ejpg.html -->
+<!-- source html: file/0/0b/ns6%3A%E5%B0%8F%E6%98%A5%E5%B0%8F%E5%BE%84LOGO%2Ejpg.html -->
 
 Project-D | 小春小径 | 活动LOGO
 

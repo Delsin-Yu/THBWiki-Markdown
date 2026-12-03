@@ -1,6 +1,6 @@
 # 文件:九十九弁弁（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\46\ns6%3A%E4%B9%9D%E5%8D%81%E4%B9%9D%E5%BC%81%E5%BC%81%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/4/46/ns6%3A%E4%B9%9D%E5%8D%81%E4%B9%9D%E5%BC%81%E5%BC%81%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

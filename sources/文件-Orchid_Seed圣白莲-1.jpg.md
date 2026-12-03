@@ -1,6 +1,6 @@
 # 文件:Orchid_Seed圣白莲-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\ef\ns6%3AOrchid_Seed%E5%9C%A3%E7%99%BD%E8%8E%B2-1%2Ejpg.html -->
+<!-- source html: file/e/ef/ns6%3AOrchid_Seed%E5%9C%A3%E7%99%BD%E8%8E%B2-1%2Ejpg.html -->
 
 Orchid_Seed | 圣白莲 | 模型预览图片
 

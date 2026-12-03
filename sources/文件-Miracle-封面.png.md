@@ -1,6 +1,6 @@
 # 文件:Miracle?封面.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\60\ns6%3AMiracle%3F%E5%B0%81%E9%9D%A2%2Epng.html -->
+<!-- source html: file/6/60/ns6%3AMiracle%3F%E5%B0%81%E9%9D%A2%2Epng.html -->
 
 Colorful_Umbrella | 专辑封面 | 封面图片
 

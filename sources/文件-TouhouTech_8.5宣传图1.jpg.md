@@ -1,6 +1,6 @@
 # 文件:TouhouTech_8.5宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a4\ns6%3ATouhouTech_8%2E5%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/a/a4/ns6%3ATouhouTech_8%2E5%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 TouhouTech
 

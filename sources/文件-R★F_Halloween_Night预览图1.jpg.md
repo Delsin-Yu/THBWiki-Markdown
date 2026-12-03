@@ -1,6 +1,6 @@
 # 文件:R★F_Halloween_Night预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f4\ns6%3AR%E2%98%85F_Halloween_Night%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/f/f4/ns6%3AR%E2%98%85F_Halloween_Night%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 Cardenal | 同人志预览图片
 

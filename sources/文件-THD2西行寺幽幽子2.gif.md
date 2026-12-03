@@ -1,6 +1,6 @@
 # 文件:THD2西行寺幽幽子2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4c\ns6%3ATHD2%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%902%2Egif.html -->
+<!-- source html: file/4/4c/ns6%3ATHD2%E8%A5%BF%E8%A1%8C%E5%AF%BA%E5%B9%BD%E5%B9%BD%E5%AD%902%2Egif.html -->
 
 THD2
 

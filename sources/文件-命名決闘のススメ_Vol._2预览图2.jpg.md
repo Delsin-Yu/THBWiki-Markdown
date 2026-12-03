@@ -1,6 +1,6 @@
 # 文件:命名決闘のススメ_Vol._2预览图2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\63\ns6%3A%E5%91%BD%E5%90%8D%E6%B1%BA%E9%97%98%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1_Vol%2E_2%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
+<!-- source html: file/6/63/ns6%3A%E5%91%BD%E5%90%8D%E6%B1%BA%E9%97%98%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1_Vol%2E_2%E9%A2%84%E8%A7%88%E5%9B%BE2%2Ejpg.html -->
 
 Flypaper | 同人志预览图片
 

@@ -1,6 +1,6 @@
 # 文件:GRIFFON古明地恋-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\69\ns6%3AGRIFFON%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-2%2Ejpg.html -->
+<!-- source html: file/6/69/ns6%3AGRIFFON%E5%8F%A4%E6%98%8E%E5%9C%B0%E6%81%8B-2%2Ejpg.html -->
 
 GRIFFON | 古明地恋 | 模型预览图片
 

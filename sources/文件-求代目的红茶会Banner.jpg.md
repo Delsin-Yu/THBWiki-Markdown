@@ -1,6 +1,6 @@
 # 文件:求代目的红茶会Banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\19\ns6%3A%E6%B1%82%E4%BB%A3%E7%9B%AE%E7%9A%84%E7%BA%A2%E8%8C%B6%E4%BC%9ABanner%2Ejpg.html -->
+<!-- source html: file/1/19/ns6%3A%E6%B1%82%E4%BB%A3%E7%9B%AE%E7%9A%84%E7%BA%A2%E8%8C%B6%E4%BC%9ABanner%2Ejpg.html -->
 
 求代目的红茶会 | 活动Banner
 

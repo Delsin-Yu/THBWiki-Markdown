@@ -1,6 +1,6 @@
 # 文件:幡紫龙cover2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\05\ns6%3A%E5%B9%A1%E7%B4%AB%E9%BE%99cover2%2Epng.html -->
+<!-- source html: file/0/05/ns6%3A%E5%B9%A1%E7%B4%AB%E9%BE%99cover2%2Epng.html -->
 
 幡紫龙
 

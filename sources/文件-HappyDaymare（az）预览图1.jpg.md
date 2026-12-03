@@ -1,6 +1,6 @@
 # 文件:HappyDaymare（az）预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\70\ns6%3AHappyDaymare%EF%BC%88az%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/7/70/ns6%3AHappyDaymare%EF%BC%88az%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 az | 同人志预览图片
 

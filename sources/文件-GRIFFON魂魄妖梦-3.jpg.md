@@ -1,6 +1,6 @@
 # 文件:GRIFFON魂魄妖梦-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\64\ns6%3AGRIFFON%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-3%2Ejpg.html -->
+<!-- source html: file/6/64/ns6%3AGRIFFON%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-3%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 魂魄妖梦
 

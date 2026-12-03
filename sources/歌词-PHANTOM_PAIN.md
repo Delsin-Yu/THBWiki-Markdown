@@ -1,6 +1,6 @@
 # 歌词:PHANTOM_PAIN
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\a\a1\ns512%3APHANTOM_PAIN.html -->
+<!-- source html: main/a/a1/ns512%3APHANTOM_PAIN.html -->
 
 ZYTOKINE | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 英文歌词
 

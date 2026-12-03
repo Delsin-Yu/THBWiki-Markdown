@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/露娜切露德.
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\c\cb\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%9C%B2%E5%A8%9C%E5%88%87%E9%9C%B2%E5%BE%B7%2E.html -->
+<!-- source html: main/c/cb/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%9C%B2%E5%A8%9C%E5%88%87%E9%9C%B2%E5%BE%B7%2E.html -->
 
 东方DOTS玩家社群
 

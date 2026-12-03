@@ -1,6 +1,6 @@
 # 文件:Boundary_Satellite_Cafe_banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dd\ns6%3ABoundary_Satellite_Cafe_banner%2Ejpg.html -->
+<!-- source html: file/d/dd/ns6%3ABoundary_Satellite_Cafe_banner%2Ejpg.html -->
 
 Boundary_Satellite_Cafe | 活动Banner
 

@@ -1,6 +1,6 @@
 # 模板:Fact
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\other\5\5d\ns10%3AFact.html -->
+<!-- source html: other/5/5d/ns10%3AFact.html -->
 
 
 

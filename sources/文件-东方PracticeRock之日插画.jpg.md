@@ -1,6 +1,6 @@
 # 文件:东方PracticeRock之日插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\25\ns6%3A%E4%B8%9C%E6%96%B9PracticeRock%E4%B9%8B%E6%97%A5%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/2/25/ns6%3A%E4%B8%9C%E6%96%B9PracticeRock%E4%B9%8B%E6%97%A5%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 东方Practice
 

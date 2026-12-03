@@ -1,6 +1,6 @@
 # 文件:野生ZUN作冴月麟2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6f\ns6%3A%E9%87%8E%E7%94%9FZUN%E4%BD%9C%E5%86%B4%E6%9C%88%E9%BA%9F2%2Epng.html -->
+<!-- source html: file/6/6f/ns6%3A%E9%87%8E%E7%94%9FZUN%E4%BD%9C%E5%86%B4%E6%9C%88%E9%BA%9F2%2Epng.html -->
 
 冴月麟
 

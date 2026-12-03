@@ -1,6 +1,6 @@
 # 文件:Treasure_Banquet！！_宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7f\ns6%3ATreasure_Banquet%EF%BC%81%EF%BC%81_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/7/7f/ns6%3ATreasure_Banquet%EF%BC%81%EF%BC%81_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 Treasure_Party！
 

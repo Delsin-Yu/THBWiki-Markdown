@@ -1,6 +1,6 @@
 # 文件:Ques_Q限定色风见幽香-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\95\ns6%3AQues_Q%E9%99%90%E5%AE%9A%E8%89%B2%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99-1%2Ejpg.html -->
+<!-- source html: file/9/95/ns6%3AQues_Q%E9%99%90%E5%AE%9A%E8%89%B2%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99-1%2Ejpg.html -->
 
 Ques_Q | 模型预览图片 | 风见幽香
 

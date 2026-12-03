@@ -1,6 +1,6 @@
 # 文件:THD2绵月丰姬_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\35\ns6%3ATHD2%E7%BB%B5%E6%9C%88%E4%B8%B0%E5%A7%AC_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/3/35/ns6%3ATHD2%E7%BB%B5%E6%9C%88%E4%B8%B0%E5%A7%AC_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

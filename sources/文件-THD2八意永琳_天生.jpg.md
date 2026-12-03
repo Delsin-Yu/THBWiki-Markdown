@@ -1,6 +1,6 @@
 # 文件:THD2八意永琳_天生.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f8\ns6%3ATHD2%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3_%E5%A4%A9%E7%94%9F%2Ejpg.html -->
+<!-- source html: file/f/f8/ns6%3ATHD2%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3_%E5%A4%A9%E7%94%9F%2Ejpg.html -->
 
 THD2
 

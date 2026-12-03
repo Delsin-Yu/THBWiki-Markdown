@@ -1,6 +1,6 @@
 # 文件:CTB汉化授权.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\61\ns6%3ACTB%E6%B1%89%E5%8C%96%E6%8E%88%E6%9D%83%2Epng.html -->
+<!-- source html: file/6/61/ns6%3ACTB%E6%B1%89%E5%8C%96%E6%8E%88%E6%9D%83%2Epng.html -->
 
 Ziel_graywords
 

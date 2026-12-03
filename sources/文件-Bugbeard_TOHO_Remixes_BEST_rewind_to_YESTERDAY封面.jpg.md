@@ -1,6 +1,6 @@
 # 文件:Bugbeard_TOHO_Remixes_BEST_rewind_to_YESTERDAY封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c8\ns6%3ABugbeard_TOHO_Remixes_BEST_rewind_to_YESTERDAY%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/c/c8/ns6%3ABugbeard_TOHO_Remixes_BEST_rewind_to_YESTERDAY%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 封面图片 | 没有被使用的封面文件
 

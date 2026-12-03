@@ -1,6 +1,6 @@
 # 文件:KADOKAWA_LOGO.svg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\11\ns6%3AKADOKAWA_LOGO%2Esvg.html -->
+<!-- source html: file/1/11/ns6%3AKADOKAWA_LOGO%2Esvg.html -->
 
 企业LOGO | 角川集团
 

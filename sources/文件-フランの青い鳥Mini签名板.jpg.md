@@ -1,6 +1,6 @@
 # 文件:フランの青い鳥Mini签名板.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\00\ns6%3A%E3%83%95%E3%83%A9%E3%83%B3%E3%81%AE%E9%9D%92%E3%81%84%E9%B3%A5Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
+<!-- source html: file/0/00/ns6%3A%E3%83%95%E3%83%A9%E3%83%B3%E3%81%AE%E9%9D%92%E3%81%84%E9%B3%A5Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
 
 CrerpSucre | 特典图片
 

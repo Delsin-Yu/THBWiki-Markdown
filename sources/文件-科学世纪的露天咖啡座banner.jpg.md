@@ -1,6 +1,6 @@
 # 文件:科学世纪的露天咖啡座banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\99\ns6%3A%E7%A7%91%E5%AD%A6%E4%B8%96%E7%BA%AA%E7%9A%84%E9%9C%B2%E5%A4%A9%E5%92%96%E5%95%A1%E5%BA%A7banner%2Ejpg.html -->
+<!-- source html: file/9/99/ns6%3A%E7%A7%91%E5%AD%A6%E4%B8%96%E7%BA%AA%E7%9A%84%E9%9C%B2%E5%A4%A9%E5%92%96%E5%95%A1%E5%BA%A7banner%2Ejpg.html -->
 
 活动Banner | 科学世纪的露天咖啡座
 

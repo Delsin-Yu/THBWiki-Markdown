@@ -1,6 +1,6 @@
 # 文件:风神录Ex面场景.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\09\ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95Ex%E9%9D%A2%E5%9C%BA%E6%99%AF%2Epng.html -->
+<!-- source html: file/0/09/ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95Ex%E9%9D%A2%E5%9C%BA%E6%99%AF%2Epng.html -->
 
 东方风神录 | 游戏关卡标题
 

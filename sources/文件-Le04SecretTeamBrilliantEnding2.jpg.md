@@ -1,6 +1,6 @@
 # 文件:Le04SecretTeamBrilliantEnding2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b9\ns6%3ALe04SecretTeamBrilliantEnding2%2Ejpg.html -->
+<!-- source html: file/b/b9/ns6%3ALe04SecretTeamBrilliantEnding2%2Ejpg.html -->
 
 连缘天影战记
 

@@ -1,6 +1,6 @@
 # 文件:モーザン倶楽部banner4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3A%E3%83%A2%E3%83%BC%E3%82%B6%E3%83%B3%E5%80%B6%E6%A5%BD%E9%83%A8banner4%2Ejpg.html -->
+<!-- source html: file/c/ce/ns6%3A%E3%83%A2%E3%83%BC%E3%82%B6%E3%83%B3%E5%80%B6%E6%A5%BD%E9%83%A8banner4%2Ejpg.html -->
 
 モーザン倶楽部 | 社团LOGO
 

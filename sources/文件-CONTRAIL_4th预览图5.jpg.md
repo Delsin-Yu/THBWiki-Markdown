@@ -1,6 +1,6 @@
 # 文件:CONTRAIL_4th预览图5.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\3d\ns6%3ACONTRAIL_4th%E9%A2%84%E8%A7%88%E5%9B%BE5%2Ejpg.html -->
+<!-- source html: file/3/3d/ns6%3ACONTRAIL_4th%E9%A2%84%E8%A7%88%E5%9B%BE5%2Ejpg.html -->
 
 EnHANCE_HEART | 同人志预览图片
 

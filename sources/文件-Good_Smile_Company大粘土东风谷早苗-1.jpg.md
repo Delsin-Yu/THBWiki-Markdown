@@ -1,6 +1,6 @@
 # 文件:Good_Smile_Company大粘土东风谷早苗-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d4\ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-1%2Ejpg.html -->
+<!-- source html: file/d/d4/ns6%3AGood_Smile_Company%E5%A4%A7%E7%B2%98%E5%9C%9F%E4%B8%9C%E9%A3%8E%E8%B0%B7%E6%97%A9%E8%8B%97-1%2Ejpg.html -->
 
 Good_Smile_Company | 东风谷早苗 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:東方錠異変特典Mini签名板.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9c\ns6%3A%E6%9D%B1%E6%96%B9%E9%8C%A0%E7%95%B0%E5%A4%89%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
+<!-- source html: file/9/9c/ns6%3A%E6%9D%B1%E6%96%B9%E9%8C%A0%E7%95%B0%E5%A4%89%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E6%9D%BF%2Ejpg.html -->
 
 ALISON航空 | 特典图片
 

@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/露米娅
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\a\a0\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%9C%B2%E7%B1%B3%E5%A8%85.html -->
+<!-- source html: main/a/a0/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%9C%B2%E7%B1%B3%E5%A8%85.html -->
 
 东方DOTS玩家社群
 
@@ -717,6 +717,7 @@
 ### 出门装备
 ```
 [](./文件-THD2红魔符文.png.md) [](./文件-THD2四叶草.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2爱人卡.png.md) [](./文件-THD2好人卡.png.md)
+
 ```
 
   
@@ -733,6 +734,7 @@
 ### 前期装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2博丽供奉箱.png.md)
+
 ```
 
   
@@ -749,6 +751,7 @@
 ### 核心装备
 ```
 [](./文件-THD2格斗扫把.png.md) [](./文件-THD2念缚灵的船勾.png.md) [](./文件-THD2龙星.png.md)
+
 ```
 
   
@@ -769,6 +772,7 @@
 ### 可选装备
 ```
 [](./文件-THD2花毒的连衣裙.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2月兔粉碎巨刃.png.md) [](./文件-THD2博丽神社护身符.png.md) [](./文件-THD2魔人经卷.png.md) [](./文件-THD2神枪冈格尼尔.png.md) [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2死神之大镰刀.png.md) [](./文件-THD2绯想剑.png.md)
+
 ```
 
   

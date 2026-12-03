@@ -1,6 +1,6 @@
 # 文件:东方文花帖（书籍）inside_cover2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\be\ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96%EF%BC%88%E4%B9%A6%E7%B1%8D%EF%BC%89inside_cover2%2Ejpg.html -->
+<!-- source html: file/b/be/ns6%3A%E4%B8%9C%E6%96%B9%E6%96%87%E8%8A%B1%E5%B8%96%EF%BC%88%E4%B9%A6%E7%B1%8D%EF%BC%89inside_cover2%2Ejpg.html -->
 
 东方文花帖（书籍）
 

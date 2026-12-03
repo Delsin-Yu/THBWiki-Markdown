@@ -1,6 +1,6 @@
 # 文件:东方四国祭LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f3\ns6%3A%E4%B8%9C%E6%96%B9%E5%9B%9B%E5%9B%BD%E7%A5%ADLOGO%2Ejpg.html -->
+<!-- source html: file/f/f3/ns6%3A%E4%B8%9C%E6%96%B9%E5%9B%9B%E5%9B%BD%E7%A5%ADLOGO%2Ejpg.html -->
 
 东方四国祭 | 活动LOGO
 

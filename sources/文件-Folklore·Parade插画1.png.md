@@ -1,11 +1,12 @@
 # 文件:Folklore·Parade插画1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\22\ns6%3AFolklore%C2%B7Parade%E6%8F%92%E7%94%BB1%2Epng.html -->
+<!-- source html: file/2/22/ns6%3AFolklore%C2%B7Parade%E6%8F%92%E7%94%BB1%2Epng.html -->
 
 Folklore·Parade
 
 ```
 Illustration by [閑古鳥茶園（ぽて）](http://hp1ptmr.nigamushi.net/) 源地址：[[1]](http://folklore-parade.org/wp-content/uploads/2016/12/cropped-1950-850-4.png)
+
 ```
 
 

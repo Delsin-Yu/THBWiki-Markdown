@@ -1,6 +1,6 @@
 # 文件:THD2宫古芳香2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3ATHD2%E5%AE%AB%E5%8F%A4%E8%8A%B3%E9%A6%992%2Epng.html -->
+<!-- source html: file/5/5b/ns6%3ATHD2%E5%AE%AB%E5%8F%A4%E8%8A%B3%E9%A6%992%2Epng.html -->
 
 东方DOTS玩家社群
 

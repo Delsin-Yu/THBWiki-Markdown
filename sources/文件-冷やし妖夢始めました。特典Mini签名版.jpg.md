@@ -1,6 +1,6 @@
 # 文件:冷やし妖夢始めました。特典Mini签名版.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\56\ns6%3A%E5%86%B7%E3%82%84%E3%81%97%E5%A6%96%E5%A4%A2%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E7%89%88%2Ejpg.html -->
+<!-- source html: file/5/56/ns6%3A%E5%86%B7%E3%82%84%E3%81%97%E5%A6%96%E5%A4%A2%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E7%89%B9%E5%85%B8Mini%E7%AD%BE%E5%90%8D%E7%89%88%2Ejpg.html -->
 
 ねこのさけごと | 特典图片
 

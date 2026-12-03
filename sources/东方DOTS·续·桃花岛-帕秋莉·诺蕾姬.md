@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/帕秋莉·诺蕾姬
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\2\29\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC.html -->
+<!-- source html: main/2/29/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E5%B8%95%E7%A7%8B%E8%8E%89%C2%B7%E8%AF%BA%E8%95%BE%E5%A7%AC.html -->
 
 东方DOTS玩家社群
 
@@ -2761,6 +2761,7 @@ EERWER1(2)FFRWDRFREDRWWREFRQRQERQWRQDRQQRDDRWFR
  以金元素为主要加点的姆Q流派。多用于团队缺少廉价输出时加点使用，以水银剧毒（水金）和陨石（金土）为中心的一套爆发流加点,其次生命收割者(金木)也有着不俗的伤害 而且CD短，可以用来在残血的适合进行K头或击杀炮车或其他敌方生物；金属疲劳的伤害在前期也有不错的收益（但除非是机动性极低并且没用控制或保命的机体，个人建议最好不要拿来先手，在第一套日符打出去之后来根据敌方血量进行残血收割）  
   
 
+
 ```
 
   
@@ -2821,6 +2822,7 @@ EERWER1(2)FFRWDRFREDRWWREFRQRQERQWRQDRQQRDDRWFR
 ```
  以火转金流：也就是所谓的火系帕秋莉≈火卡（和火卡不同的是，你点火没有天火）多常用于中单姆Q的加点。不同于前面的主金流，火卡一般出山时间为20min多左右 也就是说以多刷为主，如果无法保证前期队友野区打架能拿到头，建议不要去帮忙，以稳定自己节奏为中心，20min后让队友以你为中心带领团队打架。  
   
+
 
 ```
 

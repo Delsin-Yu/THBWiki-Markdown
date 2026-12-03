@@ -1,6 +1,6 @@
 # 文件:TouhouTech_1_Monterrey_宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3ATouhouTech_1_Monterrey_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/4/4d/ns6%3ATouhouTech_1_Monterrey_%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 TouhouTech
 

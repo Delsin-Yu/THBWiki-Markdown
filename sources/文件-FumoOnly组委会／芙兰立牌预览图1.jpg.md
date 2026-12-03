@@ -1,6 +1,6 @@
 # 文件:FumoOnly组委会／芙兰立牌预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e5\ns6%3AFumoOnly%E7%BB%84%E5%A7%94%E4%BC%9A%EF%BC%8F%E8%8A%99%E5%85%B0%E7%AB%8B%E7%89%8C%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/e/e5/ns6%3AFumoOnly%E7%BB%84%E5%A7%94%E4%BC%9A%EF%BC%8F%E8%8A%99%E5%85%B0%E7%AB%8B%E7%89%8C%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 FumoOnly组委会 | 周边预览图片
 

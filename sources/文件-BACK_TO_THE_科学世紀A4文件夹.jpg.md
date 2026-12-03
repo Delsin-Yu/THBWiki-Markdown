@@ -1,6 +1,6 @@
 # 文件:BACK_TO_THE_科学世紀A4文件夹.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\bf\ns6%3ABACK_TO_THE_%E7%A7%91%E5%AD%A6%E4%B8%96%E7%B4%80A4%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
+<!-- source html: file/b/bf/ns6%3ABACK_TO_THE_%E7%A7%91%E5%AD%A6%E4%B8%96%E7%B4%80A4%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
 
 ぜのさいど | 特典图片
 

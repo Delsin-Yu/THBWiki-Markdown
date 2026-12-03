@@ -1,6 +1,6 @@
 # 机械马戏团_～_Reverie
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\4a\ns0%3A%E6%9C%BA%E6%A2%B0%E9%A9%AC%E6%88%8F%E5%9B%A2_%EF%BD%9E_Reverie.html -->
+<!-- source html: main/4/4a/ns0%3A%E6%9C%BA%E6%A2%B0%E9%A9%AC%E6%88%8F%E5%9B%A2_%EF%BD%9E_Reverie.html -->
 
 由 ZUN 创作的官方曲目，原名 機械サーカス　～ Reverie
 

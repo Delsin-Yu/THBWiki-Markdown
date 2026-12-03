@@ -1,6 +1,6 @@
 # 二色莲花蝶_～_Ancients
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\9\99\ns0%3A%E4%BA%8C%E8%89%B2%E8%8E%B2%E8%8A%B1%E8%9D%B6_%EF%BD%9E_Ancients.html -->
+<!-- source html: main/9/99/ns0%3A%E4%BA%8C%E8%89%B2%E8%8E%B2%E8%8A%B1%E8%9D%B6_%EF%BD%9E_Ancients.html -->
 
 由 ZUN 创作的官方曲目，原名 二色蓮花蝶　～ Ancients
 

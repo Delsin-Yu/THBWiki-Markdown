@@ -1,6 +1,6 @@
 # 文件:THD2八坂神奈子2.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b1\ns6%3ATHD2%E5%85%AB%E5%9D%82%E7%A5%9E%E5%A5%88%E5%AD%902%2Egif.html -->
+<!-- source html: file/b/b1/ns6%3ATHD2%E5%85%AB%E5%9D%82%E7%A5%9E%E5%A5%88%E5%AD%902%2Egif.html -->
 
 THD2
 

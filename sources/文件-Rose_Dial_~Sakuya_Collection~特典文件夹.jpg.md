@@ -1,6 +1,6 @@
 # 文件:Rose_Dial_~Sakuya_Collection~特典文件夹.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e8\ns6%3ARose_Dial_%7ESakuya_Collection%7E%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
+<!-- source html: file/e/e8/ns6%3ARose_Dial_%7ESakuya_Collection%7E%E7%89%B9%E5%85%B8%E6%96%87%E4%BB%B6%E5%A4%B9%2Ejpg.html -->
 
 MONEけしごむ
 

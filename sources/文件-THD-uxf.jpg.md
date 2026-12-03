@@ -1,6 +1,6 @@
 # 文件:THD-uxf.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a4\ns6%3ATHD-uxf%2Ejpg.html -->
+<!-- source html: file/a/a4/ns6%3ATHD-uxf%2Ejpg.html -->
 
 东方DOTS制作组
 

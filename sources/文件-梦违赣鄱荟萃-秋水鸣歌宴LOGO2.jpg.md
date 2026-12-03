@@ -1,6 +1,6 @@
 # 文件:梦违赣鄱荟萃-秋水鸣歌宴LOGO2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\dc\ns6%3A%E6%A2%A6%E8%BF%9D%E8%B5%A3%E9%84%B1%E8%8D%9F%E8%90%83-%E7%A7%8B%E6%B0%B4%E9%B8%A3%E6%AD%8C%E5%AE%B4LOGO2%2Ejpg.html -->
+<!-- source html: file/d/dc/ns6%3A%E6%A2%A6%E8%BF%9D%E8%B5%A3%E9%84%B1%E8%8D%9F%E8%90%83-%E7%A7%8B%E6%B0%B4%E9%B8%A3%E6%AD%8C%E5%AE%B4LOGO2%2Ejpg.html -->
 
 江西THO-梦违赣鄱荟萃 | 活动LOGO
 

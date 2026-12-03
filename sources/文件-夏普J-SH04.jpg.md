@@ -1,6 +1,6 @@
 # 文件:夏普J-SH04.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\66\ns6%3A%E5%A4%8F%E6%99%AEJ-SH04%2Ejpg.html -->
+<!-- source html: file/6/66/ns6%3A%E5%A4%8F%E6%99%AEJ-SH04%2Ejpg.html -->
 
 射命丸文
 

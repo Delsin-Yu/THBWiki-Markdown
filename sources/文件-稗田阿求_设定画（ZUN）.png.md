@@ -1,6 +1,6 @@
 # 文件:稗田阿求_设定画（ZUN）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4f\ns6%3A%E7%A8%97%E7%94%B0%E9%98%BF%E6%B1%82_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88ZUN%EF%BC%89%2Epng.html -->
+<!-- source html: file/4/4f/ns6%3A%E7%A8%97%E7%94%B0%E9%98%BF%E6%B1%82_%E8%AE%BE%E5%AE%9A%E7%94%BB%EF%BC%88ZUN%EF%BC%89%2Epng.html -->
 
 ZUN绘 | 东方外来韦编 | 稗田阿求 | 角色设定
 

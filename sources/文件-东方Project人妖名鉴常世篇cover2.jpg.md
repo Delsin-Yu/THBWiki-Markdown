@@ -1,6 +1,6 @@
 # 文件:东方Project人妖名鉴常世篇cover2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c3\ns6%3A%E4%B8%9C%E6%96%B9Project%E4%BA%BA%E5%A6%96%E5%90%8D%E9%89%B4%E5%B8%B8%E4%B8%96%E7%AF%87cover2%2Ejpg.html -->
+<!-- source html: file/c/c3/ns6%3A%E4%B8%9C%E6%96%B9Project%E4%BA%BA%E5%A6%96%E5%90%8D%E9%89%B4%E5%B8%B8%E4%B8%96%E7%AF%87cover2%2Ejpg.html -->
 
 东方Project人妖名鉴
 

@@ -1,6 +1,6 @@
 # 文件:轻工赤染／和纸胶带补完策划：蓝mama与摩mama实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\98\ns6%3A%E8%BD%BB%E5%B7%A5%E8%B5%A4%E6%9F%93%EF%BC%8F%E5%92%8C%E7%BA%B8%E8%83%B6%E5%B8%A6%E8%A1%A5%E5%AE%8C%E7%AD%96%E5%88%92%EF%BC%9A%E8%93%9Dmama%E4%B8%8E%E6%91%A9mama%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/9/98/ns6%3A%E8%BD%BB%E5%B7%A5%E8%B5%A4%E6%9F%93%EF%BC%8F%E5%92%8C%E7%BA%B8%E8%83%B6%E5%B8%A6%E8%A1%A5%E5%AE%8C%E7%AD%96%E5%88%92%EF%BC%9A%E8%93%9Dmama%E4%B8%8E%E6%91%A9mama%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 轻工赤染
 

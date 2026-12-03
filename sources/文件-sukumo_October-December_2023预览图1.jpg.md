@@ -1,6 +1,6 @@
 # 文件:sukumo_October-December_2023预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d2\ns6%3Asukumo_October-December_2023%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/d/d2/ns6%3Asukumo_October-December_2023%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 同人志预览图片 | 更紗灯団
 

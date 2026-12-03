@@ -1,6 +1,6 @@
 # Active_Gaming_Media
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\2\27\ns0%3AActive_Gaming_Media.html -->
+<!-- source html: main/2/27/ns0%3AActive_Gaming_Media.html -->
 
 株式会社アクティブゲーミングメディア，股份有限公司（株式会社）
 

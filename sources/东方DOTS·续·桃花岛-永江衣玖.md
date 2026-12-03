@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/永江衣玖
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\4c\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96.html -->
+<!-- source html: main/4/4c/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96.html -->
 
 东方DOTS玩家社群
 
@@ -948,6 +948,7 @@
 ### 出门装备
 ```
 [](./文件-THD2爱人卡.png.md) [](./文件-THD2妖精护符.png.md) [](./文件-THD2思兼生命药.png.md) [](./文件-THD2四叶草.png.md)
+
 ```
 
   
@@ -962,6 +963,7 @@
 ### 前期装备
 ```
 [](./文件-THD2博丽供奉箱.png.md) [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2封魔针.png.md)
+
 ```
 
   
@@ -997,6 +999,7 @@
 ### 可选装备
 ```
 [](./文件-THD2恶魔的乳牙.png.md) [](./文件-THD2楼观剑.png.md) [](./文件-THD2风神羽翼.png.md) [](./文件-THD2真实割夺之刃.png.md) [](./文件-THD2亡灵送行提灯.png.md) [](./文件-THD2神枪冈格尼尔.png.md)
+
 ```
 
   

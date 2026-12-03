@@ -1,6 +1,6 @@
 # 文件:GRIFFON寅丸星-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\72\ns6%3AGRIFFON%E5%AF%85%E4%B8%B8%E6%98%9F-3%2Ejpg.html -->
+<!-- source html: file/7/72/ns6%3AGRIFFON%E5%AF%85%E4%B8%B8%E6%98%9F-3%2Ejpg.html -->
 
 GRIFFON | 寅丸星 | 模型预览图片
 

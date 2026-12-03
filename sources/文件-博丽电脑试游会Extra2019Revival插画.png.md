@@ -1,6 +1,6 @@
 # 文件:博丽电脑试游会Extra2019Revival插画.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\be\ns6%3A%E5%8D%9A%E4%B8%BD%E7%94%B5%E8%84%91%E8%AF%95%E6%B8%B8%E4%BC%9AExtra2019Revival%E6%8F%92%E7%94%BB%2Epng.html -->
+<!-- source html: file/b/be/ns6%3A%E5%8D%9A%E4%B8%BD%E7%94%B5%E8%84%91%E8%AF%95%E6%B8%B8%E4%BC%9AExtra2019Revival%E6%8F%92%E7%94%BB%2Epng.html -->
 
 博丽电脑试游会
 

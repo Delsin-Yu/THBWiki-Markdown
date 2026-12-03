@@ -1,6 +1,6 @@
 # 文件:GRIFFON花映塚蓝色ver风见幽香-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a1\ns6%3AGRIFFON%E8%8A%B1%E6%98%A0%E5%A1%9A%E8%93%9D%E8%89%B2ver%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99-1%2Ejpg.html -->
+<!-- source html: file/a/a1/ns6%3AGRIFFON%E8%8A%B1%E6%98%A0%E5%A1%9A%E8%93%9D%E8%89%B2ver%E9%A3%8E%E8%A7%81%E5%B9%BD%E9%A6%99-1%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 风见幽香
 

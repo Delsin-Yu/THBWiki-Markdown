@@ -1,6 +1,6 @@
 # 文件:KirororO／旗袍红魔馆立牌钥匙扣预览图4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b1\ns6%3AKirororO%EF%BC%8F%E6%97%97%E8%A2%8D%E7%BA%A2%E9%AD%94%E9%A6%86%E7%AB%8B%E7%89%8C%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
+<!-- source html: file/b/b1/ns6%3AKirororO%EF%BC%8F%E6%97%97%E8%A2%8D%E7%BA%A2%E9%AD%94%E9%A6%86%E7%AB%8B%E7%89%8C%E9%92%A5%E5%8C%99%E6%89%A3%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
 
 KirororO | 周边预览图片 | 流星计划
 

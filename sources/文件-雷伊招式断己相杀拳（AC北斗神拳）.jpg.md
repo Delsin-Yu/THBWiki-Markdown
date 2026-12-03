@@ -1,6 +1,6 @@
 # 文件:雷伊招式断己相杀拳（AC北斗神拳）.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ab\ns6%3A%E9%9B%B7%E4%BC%8A%E6%8B%9B%E5%BC%8F%E6%96%AD%E5%B7%B1%E7%9B%B8%E6%9D%80%E6%8B%B3%EF%BC%88AC%E5%8C%97%E6%96%97%E7%A5%9E%E6%8B%B3%EF%BC%89%2Ejpg.html -->
+<!-- source html: file/a/ab/ns6%3A%E9%9B%B7%E4%BC%8A%E6%8B%9B%E5%BC%8F%E6%96%AD%E5%B7%B1%E7%9B%B8%E6%9D%80%E6%8B%B3%EF%BC%88AC%E5%8C%97%E6%96%97%E7%A5%9E%E6%8B%B3%EF%BC%89%2Ejpg.html -->
 
 射命丸文
 

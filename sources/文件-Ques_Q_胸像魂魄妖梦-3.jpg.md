@@ -1,6 +1,6 @@
 # 文件:Ques_Q_胸像魂魄妖梦-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\19\ns6%3AQues_Q_%E8%83%B8%E5%83%8F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-3%2Ejpg.html -->
+<!-- source html: file/1/19/ns6%3AQues_Q_%E8%83%B8%E5%83%8F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6-3%2Ejpg.html -->
 
 Ques_Q | 模型预览图片 | 魂魄妖梦
 

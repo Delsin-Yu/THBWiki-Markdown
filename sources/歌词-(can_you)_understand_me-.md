@@ -1,6 +1,6 @@
 # 歌词:(can_you)_understand_me?
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\2\2d\ns512%3A%28can_you%29_understand_me%3F.html -->
+<!-- source html: main/2/2d/ns512%3A%28can_you%29_understand_me%3F.html -->
 
 ALiCE'S_EMOTiON | 使用了翻译表的页面 | 日文歌词 | 有翻译的歌词 | 歌词 | 英文歌词
 

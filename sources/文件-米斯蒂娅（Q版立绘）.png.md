@@ -1,6 +1,6 @@
 # 文件:米斯蒂娅（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\30\ns6%3A%E7%B1%B3%E6%96%AF%E8%92%82%E5%A8%85%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/3/30/ns6%3A%E7%B1%B3%E6%96%AF%E8%92%82%E5%A8%85%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

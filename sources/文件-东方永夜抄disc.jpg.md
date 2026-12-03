@@ -1,6 +1,6 @@
 # 文件:东方永夜抄disc.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fb\ns6%3A%E4%B8%9C%E6%96%B9%E6%B0%B8%E5%A4%9C%E6%8A%84disc%2Ejpg.html -->
+<!-- source html: file/f/fb/ns6%3A%E4%B8%9C%E6%96%B9%E6%B0%B8%E5%A4%9C%E6%8A%84disc%2Ejpg.html -->
 
 东方永夜抄 | 官方游戏光盘扫图 | 官方游戏碟面图
 

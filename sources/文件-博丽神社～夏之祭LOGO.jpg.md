@@ -1,6 +1,6 @@
 # 文件:博丽神社～夏之祭LOGO.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c1\ns6%3A%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%EF%BD%9E%E5%A4%8F%E4%B9%8B%E7%A5%ADLOGO%2Ejpg.html -->
+<!-- source html: file/c/c1/ns6%3A%E5%8D%9A%E4%B8%BD%E7%A5%9E%E7%A4%BE%EF%BD%9E%E5%A4%8F%E4%B9%8B%E7%A5%ADLOGO%2Ejpg.html -->
 
 东方Project×百货商场活动 | 博丽神社崇敬会
 

@@ -1,6 +1,6 @@
 # 文件:第三届赣t海报一宣.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\a2\ns6%3A%E7%AC%AC%E4%B8%89%E5%B1%8A%E8%B5%A3t%E6%B5%B7%E6%8A%A5%E4%B8%80%E5%AE%A3%2Ejpg.html -->
+<!-- source html: file/a/a2/ns6%3A%E7%AC%AC%E4%B8%89%E5%B1%8A%E8%B5%A3t%E6%B5%B7%E6%8A%A5%E4%B8%80%E5%AE%A3%2Ejpg.html -->
 
 江西THO-梦违赣鄱荟萃
 

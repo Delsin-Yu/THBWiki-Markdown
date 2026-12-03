@@ -1,6 +1,6 @@
 # 文件:东方投稿祭SP3企划募集.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\09\ns6%3A%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%ADSP3%E4%BC%81%E5%88%92%E5%8B%9F%E9%9B%86%2Epng.html -->
+<!-- source html: file/0/09/ns6%3A%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%ADSP3%E4%BC%81%E5%88%92%E5%8B%9F%E9%9B%86%2Epng.html -->
 
 Super东方投稿祭
 

@@ -1,6 +1,6 @@
 # 文件:Lost_Mythology预览图7.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3ALost_Mythology%E9%A2%84%E8%A7%88%E5%9B%BE7%2Epng.html -->
+<!-- source html: file/c/ce/ns6%3ALost_Mythology%E9%A2%84%E8%A7%88%E5%9B%BE7%2Epng.html -->
 
 airdrop | 同人志预览图片
 

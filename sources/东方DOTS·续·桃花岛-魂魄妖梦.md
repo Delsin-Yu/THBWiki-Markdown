@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/魂魄妖梦
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\c\c7\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6.html -->
+<!-- source html: main/c/c7/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E9%AD%82%E9%AD%84%E5%A6%96%E6%A2%A6.html -->
 
 东方DOTS玩家社群
 
@@ -852,6 +852,7 @@
 ### 前期装备
 ```
 [](./文件-THD2魔法使扫把.png.md) [](./文件-THD2天狗护符.png.md) [](./文件-THD2妖精护符.png.md) [](./文件-THD2妖精护符.png.md)
+
 ```
 
   
@@ -863,6 +864,7 @@
 ### 核心装备
 ```
 [](./文件-THD2迅捷扫把.png.md) [](./文件-THD2不明的秒计时.png.md) [](./文件-THD2龙星.png.md)或者[](./文件-THD2迅捷扫把.png.md) [](./文件-THD2光龙雷云钻.png.md) [](./文件-THD2龙星.png.md)
+
 ```
 
   

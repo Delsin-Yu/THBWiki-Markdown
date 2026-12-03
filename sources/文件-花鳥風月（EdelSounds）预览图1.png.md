@@ -1,6 +1,6 @@
 # 文件:花鳥風月（EdelSounds）预览图1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\9e\ns6%3A%E8%8A%B1%E9%B3%A5%E9%A2%A8%E6%9C%88%EF%BC%88EdelSounds%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
+<!-- source html: file/9/9e/ns6%3A%E8%8A%B1%E9%B3%A5%E9%A2%A8%E6%9C%88%EF%BC%88EdelSounds%EF%BC%89%E9%A2%84%E8%A7%88%E5%9B%BE1%2Epng.html -->
 
 EdelSounds | 同人志预览图片 | 月ノ鍵
 

@@ -1,6 +1,6 @@
 # 文件:内蒙古THP东方天顶吟游插画.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d5\ns6%3A%E5%86%85%E8%92%99%E5%8F%A4THP%E4%B8%9C%E6%96%B9%E5%A4%A9%E9%A1%B6%E5%90%9F%E6%B8%B8%E6%8F%92%E7%94%BB%2Ejpg.html -->
+<!-- source html: file/d/d5/ns6%3A%E5%86%85%E8%92%99%E5%8F%A4THP%E4%B8%9C%E6%96%B9%E5%A4%A9%E9%A1%B6%E5%90%9F%E6%B8%B8%E6%8F%92%E7%94%BB%2Ejpg.html -->
 
 北国幻想纪行
 

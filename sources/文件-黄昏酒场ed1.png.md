@@ -1,6 +1,6 @@
 # 文件:黄昏酒场ed1.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\da\ns6%3A%E9%BB%84%E6%98%8F%E9%85%92%E5%9C%BAed1%2Epng.html -->
+<!-- source html: file/d/da/ns6%3A%E9%BB%84%E6%98%8F%E9%85%92%E5%9C%BAed1%2Epng.html -->
 
 黄昏酒场 | 黄昏酒场结局图
 

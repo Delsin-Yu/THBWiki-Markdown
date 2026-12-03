@@ -1,6 +1,6 @@
 # 文件:东方神灵庙cover4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\da\ns6%3A%E4%B8%9C%E6%96%B9%E7%A5%9E%E7%81%B5%E5%BA%99cover4%2Ejpg.html -->
+<!-- source html: file/d/da/ns6%3A%E4%B8%9C%E6%96%B9%E7%A5%9E%E7%81%B5%E5%BA%99cover4%2Ejpg.html -->
 
 东方神灵庙 | 官方游戏光盘扫图
 

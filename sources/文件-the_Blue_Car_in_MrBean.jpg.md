@@ -1,6 +1,6 @@
 # 文件:the_Blue_Car_in_MrBean.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\02\ns6%3Athe_Blue_Car_in_MrBean%2Ejpg.html -->
+<!-- source html: file/0/02/ns6%3Athe_Blue_Car_in_MrBean%2Ejpg.html -->
 
 村纱水蜜
 

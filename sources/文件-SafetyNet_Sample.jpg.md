@@ -1,6 +1,6 @@
 # 文件:SafetyNet_Sample.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\5b\ns6%3ASafetyNet_Sample%2Ejpg.html -->
+<!-- source html: file/5/5b/ns6%3ASafetyNet_Sample%2Ejpg.html -->
 
 授权商业二次创作手机游戏
 

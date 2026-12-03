@@ -1,6 +1,6 @@
 # 文件:GRIFFON村纱水蜜-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ce\ns6%3AGRIFFON%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C-2%2Ejpg.html -->
+<!-- source html: file/c/ce/ns6%3AGRIFFON%E6%9D%91%E7%BA%B1%E6%B0%B4%E8%9C%9C-2%2Ejpg.html -->
 
 GRIFFON | 村纱水蜜 | 模型预览图片
 

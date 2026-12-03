@@ -1,6 +1,6 @@
 # 文件:丁礼田舞（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3A%E4%B8%81%E7%A4%BC%E7%94%B0%E8%88%9E%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/9/92/ns6%3A%E4%B8%81%E7%A4%BC%E7%94%B0%E8%88%9E%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

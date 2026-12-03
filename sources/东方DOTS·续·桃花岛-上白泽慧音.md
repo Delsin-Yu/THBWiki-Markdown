@@ -1,6 +1,6 @@
 # 东方DOTS·续·桃花岛/上白泽慧音
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\7\70\ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B3.html -->
+<!-- source html: main/7/70/ns0%3A%E4%B8%9C%E6%96%B9DOTS%C2%B7%E7%BB%AD%C2%B7%E6%A1%83%E8%8A%B1%E5%B2%9B%2F%E4%B8%8A%E7%99%BD%E6%B3%BD%E6%85%A7%E9%9F%B3.html -->
 
 东方DOTS玩家社群
 

@@ -1,6 +1,6 @@
 # 文件:AUTOSAKURA／圣诞快乐_珠光明信片预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\52\ns6%3AAUTOSAKURA%EF%BC%8F%E5%9C%A3%E8%AF%9E%E5%BF%AB%E4%B9%90_%E7%8F%A0%E5%85%89%E6%98%8E%E4%BF%A1%E7%89%87%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/5/52/ns6%3AAUTOSAKURA%EF%BC%8F%E5%9C%A3%E8%AF%9E%E5%BF%AB%E4%B9%90_%E7%8F%A0%E5%85%89%E6%98%8E%E4%BF%A1%E7%89%87%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 AUTOSAKURA | 周边预览图片
 

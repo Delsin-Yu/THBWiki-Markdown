@@ -1,6 +1,6 @@
 # 歌词:SURVIVAL_IN_RUINS
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\6\68\ns512%3ASURVIVAL_IN_RUINS.html -->
+<!-- source html: main/6/68/ns512%3ASURVIVAL_IN_RUINS.html -->
 
 ZYTOKINE | 使用Tabber解析器标签的页面 | 使用了翻译表的页面 | 日文歌词 | 歌词 | 没有翻译的歌词 | 英文歌词
 

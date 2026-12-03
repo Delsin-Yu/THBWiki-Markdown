@@ -1,6 +1,6 @@
 # 文件:Remilia_In_School_Vol.4预览图3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0d\ns6%3ARemilia_In_School_Vol%2E4%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
+<!-- source html: file/0/0d/ns6%3ARemilia_In_School_Vol%2E4%E9%A2%84%E8%A7%88%E5%9B%BE3%2Ejpg.html -->
 
 Cardenal | 同人志预览图片
 

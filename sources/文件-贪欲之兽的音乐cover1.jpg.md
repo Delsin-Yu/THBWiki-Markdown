@@ -1,6 +1,6 @@
 # 文件:贪欲之兽的音乐cover1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\92\ns6%3A%E8%B4%AA%E6%AC%B2%E4%B9%8B%E5%85%BD%E7%9A%84%E9%9F%B3%E4%B9%90cover1%2Ejpg.html -->
+<!-- source html: file/9/92/ns6%3A%E8%B4%AA%E6%AC%B2%E4%B9%8B%E5%85%BD%E7%9A%84%E9%9F%B3%E4%B9%90cover1%2Ejpg.html -->
 
 官方CD光盘扫图 | 贪欲之兽的音乐
 

@@ -1,6 +1,6 @@
 # 文件:东方LIVEBOXNEXT8.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0e\ns6%3A%E4%B8%9C%E6%96%B9LIVEBOXNEXT8%2Ejpg.html -->
+<!-- source html: file/0/0e/ns6%3A%E4%B8%9C%E6%96%B9LIVEBOXNEXT8%2Ejpg.html -->
 
 东方LIVEBOX
 

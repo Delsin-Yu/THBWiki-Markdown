@@ -1,6 +1,6 @@
 # 歌词:U.N._Owen_Was_Her?_feat._HIKO
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\main\4\4a\ns512%3AU%2EN%2E_Owen_Was_Her%3F_feat%2E_HIKO.html -->
+<!-- source html: main/4/4a/ns512%3AU%2EN%2E_Owen_Was_Her%3F_feat%2E_HIKO.html -->
 
 A-One | 使用了翻译表的页面 | 有翻译的歌词 | 歌词 | 英文歌词
 

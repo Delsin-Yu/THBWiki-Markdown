@@ -1,6 +1,6 @@
 # 文件:GRIFFON洩矢诹访子-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\1\1b\ns6%3AGRIFFON%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90-2%2Ejpg.html -->
+<!-- source html: file/1/1b/ns6%3AGRIFFON%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90-2%2Ejpg.html -->
 
 GRIFFON | 模型预览图片 | 洩矢诹访子
 

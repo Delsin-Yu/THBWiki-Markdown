@@ -1,6 +1,6 @@
 # 文件:例大祭in台湾插画3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f9\ns6%3A%E4%BE%8B%E5%A4%A7%E7%A5%ADin%E5%8F%B0%E6%B9%BE%E6%8F%92%E7%94%BB3%2Ejpg.html -->
+<!-- source html: file/f/f9/ns6%3A%E4%BE%8B%E5%A4%A7%E7%A5%ADin%E5%8F%B0%E6%B9%BE%E6%8F%92%E7%94%BB3%2Ejpg.html -->
 
 博丽神社例大祭 | 博丽神社例大祭_in_台湾
 

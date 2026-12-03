@@ -1,6 +1,6 @@
 # 文件:GRIFFON香霖堂ver十六夜咲夜-3.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\24\ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-3%2Ejpg.html -->
+<!-- source html: file/2/24/ns6%3AGRIFFON%E9%A6%99%E9%9C%96%E5%A0%82ver%E5%8D%81%E5%85%AD%E5%A4%9C%E5%92%B2%E5%A4%9C-3%2Ejpg.html -->
 
 GRIFFON | 十六夜咲夜 | 模型预览图片
 

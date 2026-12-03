@@ -1,6 +1,6 @@
 # 文件:尖端出版LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c0\ns6%3A%E5%B0%96%E7%AB%AF%E5%87%BA%E7%89%88LOGO%2Epng.html -->
+<!-- source html: file/c/c0/ns6%3A%E5%B0%96%E7%AB%AF%E5%87%BA%E7%89%88LOGO%2Epng.html -->
 
 企业LOGO | 尖端出版
 

@@ -1,11 +1,12 @@
 # 文件:Miracle_Days_2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\3\31\ns6%3AMiracle_Days_2%2Ejpg.html -->
+<!-- source html: file/3/31/ns6%3AMiracle_Days_2%2Ejpg.html -->
 
 Miracle_Days
 
 ```
 Illustration by 星野 蒼一朗（たまごやき[[1]](http://tamagoyakisio.seesaa.net/)） 源地址：[[2]](http://gensami.com/hp_sozai/image/2/top_miradei2.jpg)
+
 ```
 
 

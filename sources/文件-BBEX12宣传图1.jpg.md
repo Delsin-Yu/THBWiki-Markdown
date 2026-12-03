@@ -1,6 +1,6 @@
 # 文件:BBEX12宣传图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d8\ns6%3ABBEX12%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/d/d8/ns6%3ABBEX12%E5%AE%A3%E4%BC%A0%E5%9B%BE1%2Ejpg.html -->
 
 Bunbunmaru_EXTRA
 

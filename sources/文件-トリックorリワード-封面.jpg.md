@@ -1,6 +1,6 @@
 # 文件:トリックorリワード?封面.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\5\56\ns6%3A%E3%83%88%E3%83%AA%E3%83%83%E3%82%AFor%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
+<!-- source html: file/5/56/ns6%3A%E3%83%88%E3%83%AA%E3%83%83%E3%82%AFor%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89%3F%E5%B0%81%E9%9D%A2%2Ejpg.html -->
 
 同人志封面 | 封面图片 | 犬屋敷！
 

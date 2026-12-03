@@ -1,6 +1,6 @@
 # 文件:THD2比那名居天子.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b8\ns6%3ATHD2%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90%2Epng.html -->
+<!-- source html: file/b/b8/ns6%3ATHD2%E6%AF%94%E9%82%A3%E5%90%8D%E5%B1%85%E5%A4%A9%E5%AD%90%2Epng.html -->
 
 THD2
 

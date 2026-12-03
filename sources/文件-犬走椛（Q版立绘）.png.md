@@ -1,6 +1,6 @@
 # 文件:犬走椛（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\d0\ns6%3A%E7%8A%AC%E8%B5%B0%E6%A4%9B%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/d/d0/ns6%3A%E7%8A%AC%E8%B5%B0%E6%A4%9B%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

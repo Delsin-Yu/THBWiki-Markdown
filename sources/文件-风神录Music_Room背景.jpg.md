@@ -1,6 +1,6 @@
 # 文件:风神录Music_Room背景.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\a\ab\ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95Music_Room%E8%83%8C%E6%99%AF%2Ejpg.html -->
+<!-- source html: file/a/ab/ns6%3A%E9%A3%8E%E7%A5%9E%E5%BD%95Music_Room%E8%83%8C%E6%99%AF%2Ejpg.html -->
 
 东方风神录
 

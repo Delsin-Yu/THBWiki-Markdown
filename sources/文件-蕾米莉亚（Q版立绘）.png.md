@@ -1,6 +1,6 @@
 # 文件:蕾米莉亚（Q版立绘）.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\ca\ns6%3A%E8%95%BE%E7%B1%B3%E8%8E%89%E4%BA%9A%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
+<!-- source html: file/c/ca/ns6%3A%E8%95%BE%E7%B1%B3%E8%8E%89%E4%BA%9A%EF%BC%88Q%E7%89%88%E7%AB%8B%E7%BB%98%EF%BC%89%2Epng.html -->
 
 Wiki角色列表用图
 

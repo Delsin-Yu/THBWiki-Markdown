@@ -1,6 +1,6 @@
 # 文件:GRIFFON八意永琳-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b4\ns6%3AGRIFFON%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3-1%2Ejpg.html -->
+<!-- source html: file/b/b4/ns6%3AGRIFFON%E5%85%AB%E6%84%8F%E6%B0%B8%E7%90%B3-1%2Ejpg.html -->
 
 GRIFFON | 八意永琳 | 模型预览图片
 

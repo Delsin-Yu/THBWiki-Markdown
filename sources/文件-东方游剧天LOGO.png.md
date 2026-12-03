@@ -1,6 +1,6 @@
 # 文件:东方游剧天LOGO.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e6\ns6%3A%E4%B8%9C%E6%96%B9%E6%B8%B8%E5%89%A7%E5%A4%A9LOGO%2Epng.html -->
+<!-- source html: file/e/e6/ns6%3A%E4%B8%9C%E6%96%B9%E6%B8%B8%E5%89%A7%E5%A4%A9LOGO%2Epng.html -->
 
 东方游剧天 | 活动LOGO
 

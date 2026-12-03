@@ -1,6 +1,6 @@
 # 文件:T's_System博丽灵梦-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\fb\ns6%3AT%27s_System%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-2%2Ejpg.html -->
+<!-- source html: file/f/fb/ns6%3AT%27s_System%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-2%2Ejpg.html -->
 
 T's_System | 博丽灵梦 | 模型预览图片
 

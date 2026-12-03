@@ -1,6 +1,6 @@
 # 文件:Until_the_fall_dead1banner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0c\ns6%3AUntil_the_fall_dead1banner%2Epng.html -->
+<!-- source html: file/0/0c/ns6%3AUntil_the_fall_dead1banner%2Epng.html -->
 
 Until_the_fall_dead | 活动Banner
 

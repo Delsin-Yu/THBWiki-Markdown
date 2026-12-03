@@ -1,6 +1,6 @@
 # 文件:THD2永江衣玖.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c6\ns6%3ATHD2%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96%2Epng.html -->
+<!-- source html: file/c/c6/ns6%3ATHD2%E6%B0%B8%E6%B1%9F%E8%A1%A3%E7%8E%96%2Epng.html -->
 
 THD2
 

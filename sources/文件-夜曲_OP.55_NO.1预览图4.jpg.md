@@ -1,6 +1,6 @@
 # 文件:夜曲_OP.55_NO.1预览图4.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\23\ns6%3A%E5%A4%9C%E6%9B%B2_OP%2E55_NO%2E1%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
+<!-- source html: file/2/23/ns6%3A%E5%A4%9C%E6%9B%B2_OP%2E55_NO%2E1%E9%A2%84%E8%A7%88%E5%9B%BE4%2Ejpg.html -->
 
 同人志预览图片 | 梦幻泡影
 

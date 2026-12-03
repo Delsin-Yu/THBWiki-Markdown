@@ -1,6 +1,6 @@
 # 文件:GRIFFON东方迷你篇雾雨魔理沙-2.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\6\6a\ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Epng.html -->
+<!-- source html: file/6/6a/ns6%3AGRIFFON%E4%B8%9C%E6%96%B9%E8%BF%B7%E4%BD%A0%E7%AF%87%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Epng.html -->
 
 GRIFFON | 模型预览图片 | 雾雨魔理沙
 

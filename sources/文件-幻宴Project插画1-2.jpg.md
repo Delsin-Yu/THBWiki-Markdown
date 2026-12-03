@@ -1,6 +1,6 @@
 # 文件:幻宴Project插画1-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\d\de\ns6%3A%E5%B9%BB%E5%AE%B4Project%E6%8F%92%E7%94%BB1-2%2Ejpg.html -->
+<!-- source html: file/d/de/ns6%3A%E5%B9%BB%E5%AE%B4Project%E6%8F%92%E7%94%BB1-2%2Ejpg.html -->
 
 幻宴Project
 

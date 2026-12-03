@@ -1,6 +1,6 @@
 # 文件:Project.S2Banner.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\4d\ns6%3AProject%2ES2Banner%2Ejpg.html -->
+<!-- source html: file/4/4d/ns6%3AProject%2ES2Banner%2Ejpg.html -->
 
 Project.S | 活动Banner
 

@@ -1,6 +1,6 @@
 # 文件:东方天空璋side.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\4\46\ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%A9%E7%A9%BA%E7%92%8Bside%2Epng.html -->
+<!-- source html: file/4/46/ns6%3A%E4%B8%9C%E6%96%B9%E5%A4%A9%E7%A9%BA%E7%92%8Bside%2Epng.html -->
 
 东方天空璋 | 官方游戏光盘扫图
 

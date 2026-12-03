@@ -1,6 +1,6 @@
 # 文件:Tick_Tock_Rabbit博丽灵梦-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\0\0e\ns6%3ATick_Tock_Rabbit%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
+<!-- source html: file/0/0e/ns6%3ATick_Tock_Rabbit%E5%8D%9A%E4%B8%BD%E7%81%B5%E6%A2%A6-1%2Ejpg.html -->
 
 Tick_Tock_Rabbit | 博丽灵梦 | 模型预览图片
 

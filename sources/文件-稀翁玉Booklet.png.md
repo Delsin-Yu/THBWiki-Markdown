@@ -1,6 +1,6 @@
 # 文件:稀翁玉Booklet.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\e\e1\ns6%3A%E7%A8%80%E7%BF%81%E7%8E%89Booklet%2Epng.html -->
+<!-- source html: file/e/e1/ns6%3A%E7%A8%80%E7%BF%81%E7%8E%89Booklet%2Epng.html -->
 
 稀翁玉
 

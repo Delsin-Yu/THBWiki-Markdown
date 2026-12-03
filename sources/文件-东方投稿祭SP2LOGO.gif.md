@@ -1,6 +1,6 @@
 # 文件:东方投稿祭SP2LOGO.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b3\ns6%3A%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%ADSP2LOGO%2Egif.html -->
+<!-- source html: file/b/b3/ns6%3A%E4%B8%9C%E6%96%B9%E6%8A%95%E7%A8%BF%E7%A5%ADSP2LOGO%2Egif.html -->
 
 Super东方投稿祭 | 活动LOGO
 

@@ -1,6 +1,6 @@
 # 文件:AUTOSAKURA／小町乳业_便利贴实物图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\95\ns6%3AAUTOSAKURA%EF%BC%8F%E5%B0%8F%E7%94%BA%E4%B9%B3%E4%B8%9A_%E4%BE%BF%E5%88%A9%E8%B4%B4%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/9/95/ns6%3AAUTOSAKURA%EF%BC%8F%E5%B0%8F%E7%94%BA%E4%B9%B3%E4%B8%9A_%E4%BE%BF%E5%88%A9%E8%B4%B4%E5%AE%9E%E7%89%A9%E5%9B%BE1%2Ejpg.html -->
 
 AUTOSAKURA | 周边预览图片
 

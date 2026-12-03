@@ -1,6 +1,6 @@
 # 文件:eh?banner.gif
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\c\c9\ns6%3Aeh%3Fbanner%2Egif.html -->
+<!-- source html: file/c/c9/ns6%3Aeh%3Fbanner%2Egif.html -->
 
 eh？ | 社团LOGO
 

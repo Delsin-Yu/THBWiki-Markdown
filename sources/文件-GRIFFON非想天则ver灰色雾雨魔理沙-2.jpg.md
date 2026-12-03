@@ -1,6 +1,6 @@
 # 文件:GRIFFON非想天则ver灰色雾雨魔理沙-2.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\f\f0\ns6%3AGRIFFON%E9%9D%9E%E6%83%B3%E5%A4%A9%E5%88%99ver%E7%81%B0%E8%89%B2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
+<!-- source html: file/f/f0/ns6%3AGRIFFON%E9%9D%9E%E6%83%B3%E5%A4%A9%E5%88%99ver%E7%81%B0%E8%89%B2%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-2%2Ejpg.html -->
 
 GRIFFON非想天则ver | 模型预览图片 | 雾雨魔理沙
 

@@ -1,6 +1,6 @@
 # 文件:Anime_Weekend_Atlanta_ZUN绘天子.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\9\94\ns6%3AAnime_Weekend_Atlanta_ZUN%E7%BB%98%E5%A4%A9%E5%AD%90%2Ejpg.html -->
+<!-- source html: file/9/94/ns6%3AAnime_Weekend_Atlanta_ZUN%E7%BB%98%E5%A4%A9%E5%AD%90%2Ejpg.html -->
 
 ZUN绘 | 比那名居天子
 

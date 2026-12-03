@@ -1,6 +1,6 @@
 # 文件:T's_System八云紫-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\73\ns6%3AT%27s_System%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
+<!-- source html: file/7/73/ns6%3AT%27s_System%E5%85%AB%E4%BA%91%E7%B4%AB-1%2Ejpg.html -->
 
 T's_System | 八云紫 | 模型预览图片
 

@@ -1,6 +1,6 @@
 # 文件:魂音泉／十周年／TOSXタオル预览图1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\8\89\ns6%3A%E9%AD%82%E9%9F%B3%E6%B3%89%EF%BC%8F%E5%8D%81%E5%91%A8%E5%B9%B4%EF%BC%8FTOSX%E3%82%BF%E3%82%AA%E3%83%AB%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
+<!-- source html: file/8/89/ns6%3A%E9%AD%82%E9%9F%B3%E6%B3%89%EF%BC%8F%E5%8D%81%E5%91%A8%E5%B9%B4%EF%BC%8FTOSX%E3%82%BF%E3%82%AA%E3%83%AB%E9%A2%84%E8%A7%88%E5%9B%BE1%2Ejpg.html -->
 
 周边预览图片 | 魂音泉
 

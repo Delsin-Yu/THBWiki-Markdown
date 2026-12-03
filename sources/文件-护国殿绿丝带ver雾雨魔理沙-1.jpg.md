@@ -1,6 +1,6 @@
 # 文件:护国殿绿丝带ver雾雨魔理沙-1.jpg
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\7\7a\ns6%3A%E6%8A%A4%E5%9B%BD%E6%AE%BF%E7%BB%BF%E4%B8%9D%E5%B8%A6ver%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-1%2Ejpg.html -->
+<!-- source html: file/7/7a/ns6%3A%E6%8A%A4%E5%9B%BD%E6%AE%BF%E7%BB%BF%E4%B8%9D%E5%B8%A6ver%E9%9B%BE%E9%9B%A8%E9%AD%94%E7%90%86%E6%B2%99-1%2Ejpg.html -->
 
 护国殿 | 模型预览图片 | 雾雨魔理沙
 

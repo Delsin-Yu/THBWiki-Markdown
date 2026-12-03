@@ -1,6 +1,6 @@
 # 文件:THD2洩矢诹访子_天生.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\b\b3\ns6%3ATHD2%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90_%E5%A4%A9%E7%94%9F%2Epng.html -->
+<!-- source html: file/b/b3/ns6%3ATHD2%E6%B4%A9%E7%9F%A2%E8%AF%B9%E8%AE%BF%E5%AD%90_%E5%A4%A9%E7%94%9F%2Epng.html -->
 
 东方DOTS玩家社群
 

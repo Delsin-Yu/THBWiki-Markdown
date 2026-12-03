@@ -1,6 +1,6 @@
 # 文件:Prismriver_de_la_nuitbanner.png
 
-<!-- source html: G:\repos\THBWiki-Markdown-Builder\THBWikiMarkdown\Temp\file\2\2d\ns6%3APrismriver_de_la_nuitbanner%2Epng.html -->
+<!-- source html: file/2/2d/ns6%3APrismriver_de_la_nuitbanner%2Epng.html -->
 
 Prismriver_de_la_nuit | 社团LOGO
 
